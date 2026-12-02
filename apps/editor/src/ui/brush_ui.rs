@@ -44,22 +44,8 @@ impl Lab {
     pub(super) fn brush_controls(&mut self, ui: &mut egui::Ui, pending: bool) {
         self.read_brush_force(ui);
         design::section(ui, "Vector ink");
-        if self.art.pressure {
-            if let Some(force) = self.art.force {
-                design::summary(ui, format!("Pressure sample: {:.0}%", force * 100.));
-            } else if let Some(error) = &self.tablet.error {
-                design::hint(ui, error);
-            } else {
-                design::summary(ui, "Waiting for tablet pressure · mouse uses full width");
-            }
-        } else {
-            design::summary(
-                ui,
-                "Uniform pressure · optional tapers shape the stroke ends",
-            );
-        }
         ui.add_enabled_ui(!pending, |ui| {
-            ui.horizontal_wrapped(|ui| {
+            ui.menu_button("Ink presets", |ui| {
                 for label in ["Round ink", "Marker", "Tapered"] {
                     if ui.button(label).clicked() {
                         self.art.brush = match label {
@@ -78,24 +64,23 @@ impl Lab {
                             },
                             _ => InkStyle::default(),
                         };
+                        ui.close();
                     }
                 }
             });
-            design::property(ui, "Brush color", |ui| {
-                ui.color_edit_button_rgba_unmultiplied(&mut self.art.stroke_rgba)
-            });
-            design::number(
-                ui,
-                "Diameter",
-                &mut self.art.brush.diameter,
-                " px",
-                0.1..=200.,
-                0.2,
-            );
-            ui.checkbox(&mut self.art.pressure, "Use tablet pressure");
-            let mut minimum = self.art.brush.minimum * 100.;
-            if design::slider(ui, "Min pressure width", &mut minimum, 1. ..=100., "%").changed() {
-                self.art.brush.minimum = minimum / 100.;
+            if !self.desktop.enabled {
+                design::property(ui, "Brush color", |ui| {
+                    ui.color_edit_button_rgba_unmultiplied(&mut self.art.stroke_rgba)
+                });
+                design::number(
+                    ui,
+                    "Diameter",
+                    &mut self.art.brush.diameter,
+                    " px",
+                    0.1..=200.,
+                    0.2,
+                );
+                ui.checkbox(&mut self.art.pressure, "Use tablet pressure");
             }
             design::advanced(
                 ui,
@@ -109,6 +94,19 @@ impl Lab {
                     self.art.brush.smoothing * 100.
                 ),
                 |ui| {
+                    let mut minimum = self.art.brush.minimum * 100.;
+                    if design::slider(ui, "Min pressure width", &mut minimum, 1. ..=100., "%")
+                        .changed()
+                    {
+                        self.art.brush.minimum = minimum / 100.;
+                    }
+                    if self.art.pressure {
+                        if let Some(force) = self.art.force {
+                            design::summary(ui, format!("Tablet pressure {:.0}%", force * 100.));
+                        } else if let Some(error) = &self.tablet.error {
+                            design::hint(ui, error);
+                        }
+                    }
                     design::number(
                         ui,
                         "Response",
@@ -130,10 +128,6 @@ impl Lab {
                 },
             );
         });
-        design::hint(
-            ui,
-            "Draw ink or click for a dot. Amber previews are temporary. The finished stroke is editable filled vector artwork.",
-        );
     }
     pub(super) fn draw_ink_preview(
         &self,

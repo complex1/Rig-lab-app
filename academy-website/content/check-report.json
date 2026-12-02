@@ -1,9 +1,9 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "passed": true,
-  "checks": 72599,
+  "checks": 72627,
   "htmlPages": 156,
-  "localReferences": 32421,
+  "localReferences": 32428,
   "screenshots": 117,
   "nativeProjectStages": 63,
   "nativeRenderedPreviews": 21,
@@ -12,9 +12,9 @@
     "toolsDocumented": 24,
     "pages": 148,
     "authoredOptionRows": 645,
-    "controlOccurrences": 780,
-    "matchedOptionOccurrences": 285,
-    "workflowContextOccurrences": 495,
+    "controlOccurrences": 787,
+    "matchedOptionOccurrences": 279,
+    "workflowContextOccurrences": 508,
     "semanticLimitation": "Lexical control matching is a maintenance aid; workflow-context coverage is reported separately and must not be represented as a field-by-field proof."
   },
   "errors": []

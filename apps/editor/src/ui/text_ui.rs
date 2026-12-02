@@ -19,6 +19,7 @@ pub(super) struct TextUi {
     pub composing: bool,
     pub composition_source: Option<String>,
     pub editor_rect: Option<Rect>,
+    pub focus_editor: bool,
 }
 impl Lab {
     pub(super) fn cancel_text_composition(&mut self) {
@@ -145,6 +146,7 @@ impl Lab {
                 self.art.mode = art_ui::DrawMode::Text;
                 self.art.tab = 4;
                 self.choose_tool(Tool::Drawing);
+                self.focus_text_editor();
                 self.message = "Editing text preview. Finish applies once; Escape cancels. Enter adds a line in the text field.".into();
                 true
             }
@@ -181,6 +183,7 @@ impl Lab {
                 self.art.text.draft = Some(draft);
                 self.art.draft = vec![world_position];
                 self.art.tab = 4;
+                self.focus_text_editor();
                 self.message =
                     "Text preview placed. Edit its content and layout, then Finish.".into();
                 true
@@ -189,6 +192,15 @@ impl Lab {
                 self.message = error.to_string();
                 false
             }
+        }
+    }
+    fn focus_text_editor(&mut self) {
+        if self.desktop.enabled {
+            self.workspace
+                .prefs
+                .desktop
+                .open(super::panels::PanelId::Style);
+            self.art.text.focus_editor = true;
         }
     }
     pub(super) fn reshape_text(&mut self) {
@@ -407,7 +419,9 @@ impl Lab {
                 self.text_summary(ui, node);
                 ui.separator();
             }
-            if design::button(ui, design::Icon::Text, "New text · place on canvas", false).clicked()
+            if !self.desktop.enabled
+                && design::button(ui, design::Icon::Text, "New text · place on canvas", false)
+                    .clicked()
             {
                 self.art.text.source = TextSource::default();
                 self.art.mode = art_ui::DrawMode::Text;
@@ -494,6 +508,26 @@ impl Lab {
                 .id_salt("editable-text-content"),
         );
         self.art.text.editor_rect = Some(response.rect);
+        if std::mem::take(&mut self.art.text.focus_editor) {
+            response.request_focus();
+            if self
+                .art
+                .text
+                .draft
+                .as_ref()
+                .is_some_and(|draft| draft.existing.is_none())
+            {
+                let mut state =
+                    egui::text_edit::TextEditState::load(ui.ctx(), response.id).unwrap_or_default();
+                state
+                    .cursor
+                    .set_char_range(Some(egui::text::CCursorRange::two(
+                        egui::text::CCursor::new(0),
+                        egui::text::CCursor::new(self.art.text.source.text.chars().count()),
+                    )));
+                state.store(ui.ctx(), response.id);
+            }
+        }
         if response.has_focus() || response.lost_focus() {
             for event in ui.input(|i| i.events.clone()) {
                 if let egui::Event::Ime(event) = event {
@@ -596,19 +630,19 @@ impl Lab {
                 ui.selectable_value(&mut self.art.text.source.align, align, label);
             }
         });
-        let mut wrap = self.art.text.source.wrap_width.is_some();
-        if ui.checkbox(&mut wrap, "Wrap to width").changed() {
-            self.art.text.source.wrap_width = wrap.then_some(360.);
-        }
-        if let Some(width) = &mut self.art.text.source.wrap_width {
-            ui.add(egui::DragValue::new(width).range(1. ..=8192.).suffix(" px"));
-        }
         design::advanced(
             ui,
             "text-spacing",
-            "Spacing & font availability",
-            "Font sources and additional spacing",
+            "Layout and fonts",
+            "Wrap, spacing and font sources",
             |ui| {
+                let mut wrap = self.art.text.source.wrap_width.is_some();
+                if ui.checkbox(&mut wrap, "Wrap to width").changed() {
+                    self.art.text.source.wrap_width = wrap.then_some(360.);
+                }
+                if let Some(width) = &mut self.art.text.source.wrap_width {
+                    ui.add(egui::DragValue::new(width).range(1. ..=8192.).suffix(" px"));
+                }
                 ui.horizontal_wrapped(|ui| {
                     ui.label("Line height");
                     ui.add(
@@ -713,7 +747,7 @@ impl Lab {
             }
             design::hint(
                 ui,
-                "Set the text and font, then click the canvas to place its top-left layout origin. Finish applies; Cancel/Escape discards the preview. Change existing text color in Properties.",
+                "Click the canvas to place text, then type. Finish applies the preview.",
             );
         }
     }

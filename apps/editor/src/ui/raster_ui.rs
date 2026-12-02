@@ -76,12 +76,13 @@ impl Lab {
                         }
                     }
                 });
-            ui.horizontal_wrapped(|ui| {
+            ui.menu_button("Paint layer options", |ui| {
                 if ui
                     .add_enabled(self.setup, egui::Button::new("New paint layer"))
                     .clicked()
                 {
                     self.create_raster_layer();
+                    ui.close();
                 }
                 if ui
                     .add_enabled(
@@ -93,6 +94,13 @@ impl Lab {
                 {
                     self.history.commit();
                     self.edit("Clear raster pixels", RasterEdit::Clear { node }.into());
+                    ui.close();
+                }
+                if let Some(id) = self.art.raster.target
+                    && ui.button("Edit mesh…").clicked()
+                {
+                    self.open_raster_mesh(id);
+                    ui.close();
                 }
             });
         });
@@ -117,38 +125,34 @@ impl Lab {
                 "Raster brush"
             },
         );
-        design::summary(
-            ui,
-            if self.art.pressure {
-                self.art.force.map_or_else(
-                    || "Waiting for tablet pressure · mouse uses full width".to_string(),
-                    |v| format!("Pressure sample: {:.0}%", v * 100.),
-                )
-            } else {
-                "Uniform pressure · full brush width".into()
-            },
-        );
-        if let Some(error) = &self.tablet.error {
-            design::hint(ui, error);
-        }
         ui.add_enabled_ui(!pending,|ui| {
-            ui.horizontal_wrapped(|ui| {
+            ui.menu_button("Brush presets", |ui| {
                 for preset in ["Hard round","Soft round","Grain","Canvas"] {
                     if ui.button(preset).clicked() {
                         let b=&mut self.art.raster.brush;
                         b.hardness=if preset=="Soft round" {0.1} else {0.85};
                         b.flow=match preset {"Soft round"|"Canvas"=>0.25,"Grain"=>0.2,_=>1.};
                         b.texture=match preset {"Grain"=>RasterTexture::Grain,"Canvas"=>RasterTexture::Canvas,_=>RasterTexture::Solid};
+                        ui.close();
                     }
                 }
             });
-            if self.art.mode==DrawMode::RasterPaint {design::property(ui,"Paint color",|ui|ui.color_edit_button_rgba_unmultiplied(&mut self.art.raster.brush.color));}
-            design::number(ui,"Diameter",&mut self.art.raster.brush.diameter," px",1. ..=512.,0.5);
+            if !self.desktop.enabled {
+                if self.art.mode==DrawMode::RasterPaint {design::property(ui,"Paint color",|ui|ui.color_edit_button_rgba_unmultiplied(&mut self.art.raster.brush.color));}
+                design::number(ui,"Diameter",&mut self.art.raster.brush.diameter," px",1. ..=512.,0.5);
+                ui.checkbox(&mut self.art.pressure,"Use tablet pressure");
+            }
             for (label,value) in [("Hardness",&mut self.art.raster.brush.hardness),("Flow per dab",&mut self.art.raster.brush.flow)] {
                 let mut p=*value*100.; if design::slider(ui,label,&mut p,0. ..=100.,"%").changed() {*value=p/100.;}
             }
-            ui.checkbox(&mut self.art.pressure,"Use tablet pressure");
             design::advanced(ui,"raster-brush-advanced","Pressure, texture & blend",format!("{:?} · {:?}",self.art.raster.brush.texture,self.art.raster.brush.blend),|ui| {
+                if self.art.pressure {
+                    if let Some(force) = self.art.force {
+                        design::summary(ui, format!("Tablet pressure {:.0}%", force * 100.));
+                    } else if let Some(error) = &self.tablet.error {
+                        design::hint(ui, error);
+                    }
+                }
                 let mut min=self.art.raster.brush.minimum*100.;
                 if design::slider(ui,"Min pressure width",&mut min,5. ..=100.,"%").changed() {self.art.raster.brush.minimum=min/100.;}
                 let mut spacing=self.art.raster.brush.spacing*100.;
@@ -164,11 +168,6 @@ impl Lab {
                 design::hint(ui,"Grain and Canvas are deterministic procedural textures. Flow accumulates per dab. Erasing reduces alpha on this layer only.");
             });
         });
-        if let Some(id) = self.art.raster.target
-            && ui.button("Rig this paint layer with a mesh").clicked()
-        {
-            self.open_raster_mesh(id);
-        }
         if let Some(node) = self
             .art
             .raster
@@ -202,11 +201,6 @@ impl Lab {
             if let Some(limit) = &d.limit {
                 design::hint(ui, limit);
             }
-        } else {
-            design::hint(
-                ui,
-                "Select a paint layer, then drag or click for a dot. Release commits one stroke; Escape cancels. Pending pixels are absent from saves and exports.",
-            );
         }
     }
     pub(super) fn create_raster_layer(&mut self) -> bool {

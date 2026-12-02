@@ -1,7 +1,7 @@
 {
-  "version": "0.33.0",
+  "version": "0.34.0",
   "reviewedOn": "2026-12-02",
-  "scope": "Source-reviewed tool and workflow content, including W2 tabbed docking, stable sizing, explicit canvas fit, view restoration, floating recovery and named layouts. Exact authored option matches and broader workflow-context matches remain separately reported. This baseline is a stale-content/new-control gate, not a proof of every dynamic UI state.",
+  "scope": "Source-reviewed manual for the current tools, workspace and action workflow. Reviewed 0.34 shortcut discovery and dispatch, contextual drawing controls, selection properties, and reusable action and clip views. Exact authored option matches and broader workflow-context matches are reported separately.",
   "sourceFiles": [
     {
       "path": "apps/editor/src/audio_import.rs",
@@ -155,8 +155,8 @@
     },
     {
       "path": "apps/editor/src/ui/art_ui.rs",
-      "sha256": "2b3cb6669fa6b96716bd408474588afc5365b58f78e5f9049dece78ad93f50dc",
-      "lines": 1307
+      "sha256": "da33d8daad7a0bb72ba623018067c2e142729305c0f6f896e17f51995fb9ea3f",
+      "lines": 1308
     },
     {
       "path": "apps/editor/src/ui/assets_audit.rs",
@@ -175,18 +175,18 @@
     },
     {
       "path": "apps/editor/src/ui/brush_ui.rs",
-      "sha256": "5556a2c34a6b39afaf79c9ae7e657e36d00e2a368efc79ea5f6f377de5e042b3",
-      "lines": 180
+      "sha256": "fef4ccc68a788d3dbd2d9c36ee78355c5b9f196456b288dbca937e9e9770ad5f",
+      "lines": 174
     },
     {
       "path": "apps/editor/src/ui/character_audit.rs",
-      "sha256": "e55e8a7b298c4c68a81e4cae01052b1595b826442e6c81f7e783b0f418bb2b12",
-      "lines": 831
+      "sha256": "f0ee8fcf4b1a44b744d5a4dd19d789cfe5202814d90ae59c6f489fd9519f2df2",
+      "lines": 832
     },
     {
       "path": "apps/editor/src/ui/character_ui.rs",
-      "sha256": "cab69049f20f82d793c7e3538af34e72a1d9ead4f726cd4fdb4e044e4aaf5f9f",
-      "lines": 1110
+      "sha256": "2c8a946baaaf6a7539ed3b5ff6ef0e5631c3acc7492d6983c5a7433ebefa33c7",
+      "lines": 1144
     },
     {
       "path": "apps/editor/src/ui/color_ui.rs",
@@ -195,13 +195,13 @@
     },
     {
       "path": "apps/editor/src/ui/commands.rs",
-      "sha256": "695cc48b1ead63e40a6a2b76f2dfb34579a6bdf0a1cbda1be9270ae897441fa8",
-      "lines": 497
+      "sha256": "571804c820ccaff5f3be0c1de0072a3d43706a057cbb424ac6b284de6aeaa841",
+      "lines": 747
     },
     {
       "path": "apps/editor/src/ui/controls_ui.rs",
-      "sha256": "1958cccedbac9b59c00ee9b4f98b1095c654af0b13667d302cdd870b458f9f64",
-      "lines": 1248
+      "sha256": "45d1f79c7d22a0e4e6c7f2022334c236574dd3d7847507671b837c555c8565a0",
+      "lines": 1359
     },
     {
       "path": "apps/editor/src/ui/delivery_audit.rs",
@@ -220,13 +220,13 @@
     },
     {
       "path": "apps/editor/src/ui/desktop.rs",
-      "sha256": "1751e4a02e76a77d333939227319b7bbded46ca8d8cd40185f8e43cafa6bd244",
-      "lines": 963
+      "sha256": "75d246ff5e3b1eead068d41523fe39d0a8e523b3db5243c607b71464055fc84f",
+      "lines": 1148
     },
     {
       "path": "apps/editor/src/ui/documentation.rs",
-      "sha256": "3e30017cb0eafb210fac3ff61125d59220b403863dfc053bd045249e2f2550f4",
-      "lines": 205
+      "sha256": "97653d07f2ed59b55c83ffa2997ccf375ffe993bd2c4af23172342a98f6dabac",
+      "lines": 206
     },
     {
       "path": "apps/editor/src/ui/drawing_audit.rs",
@@ -255,8 +255,8 @@
     },
     {
       "path": "apps/editor/src/ui/forms_audit.rs",
-      "sha256": "839ec6d9b04221c9cc2175b5510571afdb0323251489b426a4d7dda3e0b113c3",
-      "lines": 617
+      "sha256": "afaa75e8babd6792c11c73edef7a53e98c455d7c8f9c493a1dd54a0ec6d5533a",
+      "lines": 618
     },
     {
       "path": "apps/editor/src/ui/graph_ui.rs",
@@ -330,8 +330,8 @@
     },
     {
       "path": "apps/editor/src/ui/raster_ui.rs",
-      "sha256": "21fda932bf4dae0f21a82e7a584e3d7b7ce4d9e01b26033d84205b6ada09410d",
-      "lines": 593
+      "sha256": "fcfab400eef0a63d1114713d3a8a417ce0e67ecd28b9cf28da6a25d507fd84a3",
+      "lines": 587
     },
     {
       "path": "apps/editor/src/ui/rig_audit.rs",
@@ -360,8 +360,8 @@
     },
     {
       "path": "apps/editor/src/ui/shell.rs",
-      "sha256": "dac9768746f8b1a6d29c9c2b522759ee875377469ad26d30493cdf2bcc433d96",
-      "lines": 760
+      "sha256": "1160b55debbcf0df00be722b34b7f755af09f63e0f920c699190608048d82e30",
+      "lines": 761
     },
     {
       "path": "apps/editor/src/ui/spatial_audit.rs",
@@ -385,8 +385,8 @@
     },
     {
       "path": "apps/editor/src/ui/text_ui.rs",
-      "sha256": "f847179950cddb2fc1280c4fd67d3a1347ea6b50c8ccec64de68693d71a631a3",
-      "lines": 720
+      "sha256": "3b71348208c89f0f244209e665997953944a4724a160756fba0eea32ff90c0e0",
+      "lines": 754
     },
     {
       "path": "apps/editor/src/ui/texture_mesh_audit.rs",
@@ -410,8 +410,8 @@
     },
     {
       "path": "apps/editor/src/ui/tools.rs",
-      "sha256": "2197a6313534d0e3a5bdbef3a2e586438904597528d93c9976f787618f84d12b",
-      "lines": 494
+      "sha256": "b7ae191b214e4eb8b47270f9a41a59a9701271e2ccc6f39e720b438ce68a5c41",
+      "lines": 500
     },
     {
       "path": "apps/editor/src/ui/topology_audit.rs",
@@ -435,13 +435,13 @@
     },
     {
       "path": "apps/editor/src/ui/transform_ui.rs",
-      "sha256": "6c526eef673158892de0d1f11bc55b577093aa9087362861bb728918f914730b",
-      "lines": 1143
+      "sha256": "1013cac8f058a2f5d4c5431da51a00c055d5d6100d8c809610e95e3ceceb7b3a",
+      "lines": 1148
     },
     {
       "path": "apps/editor/src/ui/workflow_audit.rs",
-      "sha256": "6e25aadd7e36055e3d456b16d3caab2028fda4e182354565696c05ec6aa02777",
-      "lines": 557
+      "sha256": "4dabc0f7926e09df1e426b8dfb5b37cff64808a8f6d0df0b3ecdf977cf82272a",
+      "lines": 673
     },
     {
       "path": "apps/editor/src/ui/workspace.rs",
@@ -450,8 +450,8 @@
     },
     {
       "path": "apps/editor/src/ui.rs",
-      "sha256": "615f0e1fded1bf59b1bb324172f654ea961066b721dbf39c2841e21e3d3ec524",
-      "lines": 2505
+      "sha256": "8264441da6c09cbca77ec1a9690357d952b52adfa54f8e7a7cdd73c27bf01640",
+      "lines": 2515
     },
     {
       "path": "apps/editor/src/verify.rs",
@@ -1371,10 +1371,10 @@
       "widget": "checkbox",
       "label": "Fill",
       "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Enable or change a vector shape\u2019s solid fill. Editing a linked style requires its own style workflow.",
-      "default": "Shape\u2019s existing state",
-      "range": "On / Off and RGBA",
+      "page": "fill-stroke-styles",
+      "explanation": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill.",
+      "default": "Off",
+      "range": "On / Off",
       "coverage": "authored-option"
     },
     {
@@ -1469,10 +1469,10 @@
       "widget": "checkbox",
       "label": "Fill",
       "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Enable or change a vector shape\u2019s solid fill. Editing a linked style requires its own style workflow.",
-      "default": "Shape\u2019s existing state",
-      "range": "On / Off and RGBA",
+      "page": "fill-stroke-styles",
+      "explanation": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill.",
+      "default": "Off",
+      "range": "On / Off",
       "coverage": "authored-option"
     },
     {
@@ -1840,9 +1840,23 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "636ab6fc9c8aa4",
+      "id": "d41145b5cd206b",
       "file": "apps/editor/src/ui/brush_ui.rs",
-      "line": 64,
+      "line": 48,
+      "function": "brush_controls",
+      "widget": "menu_button",
+      "label": "Ink presets",
+      "dynamic": false,
+      "page": "tool-ink",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "3ee14985d65c16",
+      "file": "apps/editor/src/ui/brush_ui.rs",
+      "line": 50,
       "function": "brush_controls",
       "widget": "button",
       "label": "(context-dependent label)",
@@ -1854,9 +1868,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "478f7e4d7d2398",
+      "id": "09e51183948f58",
       "file": "apps/editor/src/ui/brush_ui.rs",
-      "line": 84,
+      "line": 72,
       "function": "brush_controls",
       "widget": "property",
       "label": "Brush color",
@@ -1868,9 +1882,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "1bb5c64e22b8ba",
+      "id": "07d67c0f52c87a",
       "file": "apps/editor/src/ui/brush_ui.rs",
-      "line": 87,
+      "line": 75,
       "function": "brush_controls",
       "widget": "number",
       "label": "Diameter",
@@ -1882,9 +1896,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "ba52fc6c9bdffb",
+      "id": "ccac5cd959ee9c",
       "file": "apps/editor/src/ui/brush_ui.rs",
-      "line": 95,
+      "line": 83,
       "function": "brush_controls",
       "widget": "checkbox",
       "label": "Use tablet pressure",
@@ -1896,9 +1910,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "5766820f77825d",
+      "id": "78f4f83141de35",
       "file": "apps/editor/src/ui/brush_ui.rs",
-      "line": 112,
+      "line": 110,
       "function": "brush_controls",
       "widget": "number",
       "label": "Response",
@@ -1910,9 +1924,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "35b5e51c4af3f2",
+      "id": "c7297ef1b6723b",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 296,
+      "line": 298,
       "function": "action_draft_controls",
       "widget": "number",
       "label": "Duration",
@@ -1924,9 +1938,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "f160c2c0535a5a",
+      "id": "0f2bf5be47e418",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 302,
+      "line": 304,
       "function": "action_draft_controls",
       "widget": "button",
       "label": "Apply action",
@@ -1938,9 +1952,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "6364b368b1a0bd",
+      "id": "786820b2b907e0",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 307,
+      "line": 311,
       "function": "action_draft_controls",
       "widget": "button",
       "label": "Cancel draft",
@@ -1952,9 +1966,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "933ea5c6bbff90",
+      "id": "c5e8b55248c4cb",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 325,
+      "line": 329,
       "function": "character_panel",
       "widget": "selectable_value",
       "label": "Rigs",
@@ -1966,9 +1980,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "24ec1bf7bdb9db",
+      "id": "cf0bc27b5801cd",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 326,
+      "line": 330,
       "function": "character_panel",
       "widget": "selectable_value",
       "label": "Retarget",
@@ -1980,9 +1994,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "fb0bbe28c9f2be",
+      "id": "847c0653cd4a71",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 372,
+      "line": 376,
       "function": "character_panel",
       "widget": "button",
       "label": "Retarget motion\u2026",
@@ -1994,9 +2008,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "79ee2a870a9ca1",
+      "id": "01c3c08229352a",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 387,
+      "line": 391,
       "function": "character_panel",
       "widget": "selectable_label",
       "label": "{} \u00b7 {} bone sets",
@@ -2008,9 +2022,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "fa176f3e347b41",
+      "id": "68c57401a7a02a",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 416,
+      "line": 420,
       "function": "character_panel",
       "widget": "selectable_label",
       "label": "{} \u00b7 {} bones",
@@ -2022,9 +2036,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "aab6f674604e0f",
+      "id": "777079f0c46a80",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 439,
+      "line": 443,
       "function": "character_panel",
       "widget": "small_button",
       "label": "Copy set",
@@ -2036,9 +2050,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "124f0d474aef41",
+      "id": "4ee2e1071a7419",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 449,
+      "line": 453,
       "function": "character_panel",
       "widget": "small_button",
       "label": "Remove",
@@ -2050,9 +2064,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "860152fee0f748",
+      "id": "0c43934b10a211",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 467,
+      "line": 471,
       "function": "character_panel",
       "widget": "button",
       "label": "Duplicate rig",
@@ -2064,9 +2078,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e4081d4c203248",
+      "id": "23edcb6e348076",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 509,
+      "line": 513,
       "function": "character_panel",
       "widget": "collapsing",
       "label": "Rig name",
@@ -2078,9 +2092,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "feb89b71a1277c",
+      "id": "4c3ab02a772e01",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 510,
+      "line": 514,
       "function": "character_panel",
       "widget": "property",
       "label": "Rig name",
@@ -2092,9 +2106,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "89b2f3bd3ccd37",
+      "id": "6521de484c85e9",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 511,
+      "line": 515,
       "function": "character_panel",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -2106,9 +2120,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "88f335a248d5c2",
+      "id": "6be6004808a561",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 513,
+      "line": 517,
       "function": "character_panel",
       "widget": "small_button",
       "label": "Rename rig",
@@ -2120,9 +2134,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "51f60e68e359d0",
+      "id": "69a65fc3146e40",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 524,
+      "line": 528,
       "function": "character_panel",
       "widget": "collapsing",
       "label": "Bone-set name",
@@ -2134,9 +2148,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "18f4400d4ea2e6",
+      "id": "c5faf64c18a6d2",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 529,
+      "line": 533,
       "function": "character_panel",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -2148,9 +2162,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "bb98279c6e9581",
+      "id": "4f0c1cf44566f7",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 530,
+      "line": 534,
       "function": "character_panel",
       "widget": "button",
       "label": "Rename selected set",
@@ -2162,9 +2176,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "79d54ea7eb1896",
+      "id": "384e9cb3d7c8a6",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 548,
+      "line": 552,
       "function": "character_panel",
       "widget": "property",
       "label": "Character name",
@@ -2176,9 +2190,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e68dea279d1ca6",
+      "id": "7111b8a7d8f4a8",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 548,
+      "line": 552,
       "function": "character_panel",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -2190,12 +2204,26 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "e14ba470e2d90f",
+      "id": "bb60a01a874ed5",
       "file": "apps/editor/src/ui/character_ui.rs",
       "line": 583,
       "function": "new_scoped_action",
-      "widget": "ComboBox::from_id_salt",
-      "label": "action-set",
+      "widget": "button",
+      "label": "New action",
+      "dynamic": false,
+      "page": "retargeting",
+      "explanation": "Creates fresh action/track/key identities as one history edit.",
+      "default": "Explicit commit",
+      "range": "Current, validated preview",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "6c91901a274924",
+      "file": "apps/editor/src/ui/character_ui.rs",
+      "line": 599,
+      "function": "new_scoped_action",
+      "widget": "menu_button",
+      "label": "Create a character to make a rig action.",
       "dynamic": false,
       "page": "character-library",
       "explanation": null,
@@ -2204,26 +2232,12 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "343d597ef84bcf",
+      "id": "3bcba96a48d293",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 593,
-      "function": "new_scoped_action",
-      "widget": "selectable_value",
-      "label": "(context-dependent label)",
-      "dynamic": true,
-      "page": "character-library",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "fcce7f28d42ad7",
-      "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 596,
+      "line": 602,
       "function": "new_scoped_action",
       "widget": "button",
-      "label": "New empty action",
+      "label": "Open Characters",
       "dynamic": false,
       "page": "character-library",
       "explanation": null,
@@ -2232,9 +2246,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "a18d607d204db9",
+      "id": "63f7470f8ea610",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 675,
+      "line": 708,
       "function": "retarget_preview_ui",
       "widget": "button",
       "label": "Apply as new action",
@@ -2246,9 +2260,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "ee016cbe90b1b5",
+      "id": "5ba7382b43d405",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 680,
+      "line": 713,
       "function": "retarget_preview_ui",
       "widget": "button",
       "label": "Edit mapping",
@@ -2260,9 +2274,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "3c7f06bfacb32e",
+      "id": "b1a505129c1d86",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 687,
+      "line": 720,
       "function": "retarget_preview_ui",
       "widget": "Slider::new",
       "label": "Local frame",
@@ -2274,9 +2288,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "c8a1576d7ae600",
+      "id": "84e467a2067002",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 771,
+      "line": 804,
       "function": "retarget_panel",
       "widget": "ComboBox::from_id_salt",
       "label": "retarget-source",
@@ -2288,9 +2302,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "73d1b1b07879de",
+      "id": "b7f3321917a9d5",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 779,
+      "line": 812,
       "function": "retarget_panel",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -2302,9 +2316,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "953986794dbfd1",
+      "id": "d73f9ce8397a77",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 793,
+      "line": 826,
       "function": "retarget_panel",
       "widget": "ComboBox::from_id_salt",
       "label": "retarget-target",
@@ -2316,9 +2330,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7c12d1a9bac591",
+      "id": "7543157664ff2e",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 803,
+      "line": 836,
       "function": "retarget_panel",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -2330,9 +2344,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "289b210507689b",
+      "id": "720adc9aef589e",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 839,
+      "line": 872,
       "function": "retarget_panel",
       "widget": "button",
       "label": "Match unique bone names",
@@ -2344,9 +2358,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "6b8f788d1416b6",
+      "id": "d3e9e7d8659afb",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 847,
+      "line": 880,
       "function": "retarget_panel",
       "widget": "ComboBox::from_id_salt",
       "label": "bone-map",
@@ -2358,9 +2372,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "ee2a5263e4886c",
+      "id": "c79c4654cfbcd2",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 854,
+      "line": 887,
       "function": "retarget_panel",
       "widget": "selectable_value",
       "label": "Unmapped",
@@ -2372,9 +2386,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "df210ab6fdcb56",
+      "id": "fd1c93a76bd54f",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 858,
+      "line": 891,
       "function": "retarget_panel",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -2386,9 +2400,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "16da9afac65ac9",
+      "id": "bf58a381185ede",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 870,
+      "line": 903,
       "function": "retarget_panel",
       "widget": "checkbox",
       "label": "Bone motion only \u00b7 exclude other channels",
@@ -2400,9 +2414,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "6c172d7863f5ec",
+      "id": "a2db8501033530",
       "file": "apps/editor/src/ui/character_ui.rs",
-      "line": 876,
+      "line": 909,
       "function": "retarget_panel",
       "widget": "checkbox",
       "label": "Clamp keys to target angle limits",
@@ -2540,9 +2554,23 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1066068cc03fe5",
+      "id": "cf0f31eea05731",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 60,
+      "line": 63,
+      "function": "character_controls",
+      "widget": "ComboBox::from_id_salt",
+      "label": "character-control-view",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "1fcf11c3ecfd0d",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 68,
       "function": "character_controls",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -2554,81 +2582,25 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1ef6d7c392cf2b",
+      "id": "e3ee94d74bc97b",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 95,
+      "line": 107,
       "function": "action_controls",
-      "widget": "property",
-      "label": "Action name",
+      "widget": "menu_button",
+      "label": "Capture\u2026",
       "dynamic": false,
       "page": "actions",
-      "explanation": "Labels the reusable motion; Rename selected action commits the new label.",
-      "default": "Selected action name or proposed label",
-      "range": "Nonempty name",
+      "explanation": "Capture selected tracks uses tracks containing selected keys, falling back to the active track. Capture all includes all eligible shot tracks.",
+      "default": "Choose explicitly in Capture\u2026",
+      "range": "Capture selected tracks / Capture all shot tracks",
       "coverage": "authored-option"
     },
     {
-      "id": "01aa07728533ec",
+      "id": "b075066e807929",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 96,
-      "function": "action_controls",
-      "widget": "text_edit_singleline",
-      "label": "(context-dependent label)",
-      "dynamic": true,
-      "page": "tool-pose-bones",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "dab1931d25fe01",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 105,
-      "function": "action_controls",
-      "widget": "checkbox",
-      "label": "Capture all shot tracks",
-      "dynamic": false,
-      "page": "actions",
-      "explanation": "On captures eligible shot tracks; Off uses tracks containing selected keys, falling back to the active track.",
-      "default": "Off",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "a125d9d29a9b36",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 123,
+      "line": 163,
       "function": "action_controls",
       "widget": "button",
-      "label": "Capture action",
-      "dynamic": false,
-      "page": "actions",
-      "explanation": "Samples chosen tracks into a reusable action while preserving original shot keys.",
-      "default": "Explicit action",
-      "range": "Eligible tracks across the shot",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "a7cff9bd30d6fa",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 157,
-      "function": "action_controls",
-      "widget": "selectable_label",
-      "label": "{} \u00b7 {}f{}",
-      "dynamic": false,
-      "page": "tool-pose-bones",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "b4d25e7972147d",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 176,
-      "function": "action_controls",
-      "widget": "small_button",
       "label": "Edit keys",
       "dynamic": false,
       "page": "actions",
@@ -2638,138 +2610,54 @@
       "coverage": "authored-option"
     },
     {
-      "id": "1a77fb91e9931f",
+      "id": "8a9248fc8719e6",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 181,
+      "line": 183,
       "function": "action_controls",
-      "widget": "small_button",
-      "label": "Place here",
-      "dynamic": false,
-      "page": "actions",
-      "explanation": "Creates a placed clip referencing the action; it does not paste disconnected key copies.",
-      "default": "Current playhead",
-      "range": "Valid shot frame",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "8bd953d2815f29",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 188,
-      "function": "action_controls",
-      "widget": "small_button",
-      "label": "Delete",
-      "dynamic": false,
-      "page": "tool-edit-points",
-      "explanation": "Delete an anchor and join its surviving neighbors with a straight edge; deleting a handle straightens its segment.",
-      "default": "No point selected",
-      "range": "Selected anchor or handle",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "7922ce0dce1d78",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 207,
-      "function": "action_controls",
-      "widget": "selectable_label",
-      "label": "{name} \u00b7 {}..{}",
+      "widget": "menu_button",
+      "label": "More",
       "dynamic": false,
       "page": "tool-pose-bones",
-      "explanation": "Give each joint a descriptive name; naming does not change hierarchy.",
-      "default": "Bone N when created",
-      "range": "Text",
-      "coverage": "authored-option"
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
     },
     {
-      "id": "8dea5b4e12594a",
+      "id": "bd07cb0b85b335",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 221,
+      "line": 204,
       "function": "action_controls",
-      "widget": "number",
-      "label": "Start",
-      "dynamic": false,
-      "page": "tool-ink",
-      "explanation": "Taper the start over this fraction of the stroke length.",
-      "default": "0%",
-      "range": "0\u2013100%",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "484d6deda29115",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 224,
-      "function": "action_controls",
-      "widget": "number",
-      "label": "End (exclusive)",
-      "dynamic": false,
-      "page": "action-clips",
-      "explanation": "Fits the source action into the clip interval.",
-      "default": "Start + action duration at placement",
-      "range": "After Start",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "2d1f59904c8d72",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 227,
-      "function": "action_controls",
-      "widget": "number",
-      "label": "Repeats",
-      "dynamic": false,
-      "page": "action-clips",
-      "explanation": "Repeats the local action within the placed range.",
-      "default": "1",
-      "range": "1\u2013100",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "b54aecbf255be8",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 228,
-      "function": "action_controls",
-      "widget": "checkbox",
-      "label": "Enabled",
+      "widget": "button",
+      "label": "Delete action",
       "dynamic": false,
       "page": "tool-pose-bones",
-      "explanation": "Persistent targets solve after angle keys; dragging a target\u2019s tip can move its goal instead.",
-      "default": "Existing target if present",
-      "range": "Edit IK target button",
-      "coverage": "authored-option"
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
     },
     {
-      "id": "fcac0e57023d40",
+      "id": "dbba4fe216e1b9",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 235,
-      "function": "action_controls",
-      "widget": "number",
-      "label": "Priority",
+      "line": 297,
+      "function": "placed_clip_controls",
+      "widget": "button",
+      "label": "Show actions",
       "dynamic": false,
-      "page": "action-clips",
-      "explanation": "Higher priorities apply later when clips overlap.",
-      "default": "One above the current highest priority (first clip 1)",
-      "range": "Signed integer",
-      "coverage": "authored-option"
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
     },
     {
-      "id": "88b7445d5213d3",
+      "id": "400a3236dbe252",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 245,
-      "function": "action_controls",
-      "widget": "property",
-      "label": "Blend",
-      "dynamic": false,
-      "page": "tool-raster-paint",
-      "explanation": "Blend new paint into this layer. This differs from a group\u2019s scene compositing blend.",
-      "default": "Normal",
-      "range": "Normal / Multiply / Screen",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "6e4062793b69a4",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 246,
-      "function": "action_controls",
+      "line": 314,
+      "function": "placed_clip_controls",
       "widget": "ComboBox::from_id_salt",
-      "label": "clip-blend",
+      "label": "placed-clip",
       "dynamic": false,
       "page": "tool-pose-bones",
       "explanation": null,
@@ -2778,38 +2666,52 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "275e44007f587c",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 250,
-      "function": "action_controls",
-      "widget": "selectable_value",
-      "label": "Replace",
-      "dynamic": false,
-      "page": "tool-text",
-      "explanation": "Explicitly allow reshaping an existing object with available replacement fonts. Selecting a new family also allows replacement.",
-      "default": "Off for a new draft",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "974d04f497630f",
-      "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 255,
-      "function": "action_controls",
-      "widget": "selectable_value",
-      "label": "Additive",
-      "dynamic": false,
-      "page": "tool-pose-bones",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "bd79bf791b4fd5",
+      "id": "a7529f34daf567",
       "file": "apps/editor/src/ui/controls_ui.rs",
       "line": 319,
-      "function": "action_controls",
+      "function": "placed_clip_controls",
+      "widget": "selectable_value",
+      "label": "(context-dependent label)",
+      "dynamic": true,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "871e84f7d16695",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 331,
+      "function": "placed_clip_controls",
+      "widget": "button",
+      "label": "Show on timeline",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "9592e62c7210fd",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 334,
+      "function": "placed_clip_controls",
+      "widget": "menu_button",
+      "label": "More",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "f37aff8c7ada8f",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 335,
+      "function": "placed_clip_controls",
       "widget": "button",
       "label": "Remove clip",
       "dynamic": false,
@@ -2820,9 +2722,135 @@
       "coverage": "authored-option"
     },
     {
-      "id": "b79b8cdb7eaa7c",
+      "id": "d768da88380db6",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 368,
+      "line": 347,
+      "function": "placed_clip_controls",
+      "widget": "checkbox",
+      "label": "Enabled",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": "Persistent targets solve after angle keys; dragging a target\u2019s tip can move its goal instead.",
+      "default": "Existing target if present",
+      "range": "Edit IK target button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "1b912ad2e6523a",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 348,
+      "function": "placed_clip_controls",
+      "widget": "number",
+      "label": "Repeats",
+      "dynamic": false,
+      "page": "action-clips",
+      "explanation": "Repeats the local action within the placed range.",
+      "default": "1",
+      "range": "1\u2013100",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "3ccde856d321b5",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 355,
+      "function": "placed_clip_controls",
+      "widget": "number",
+      "label": "Start",
+      "dynamic": false,
+      "page": "tool-ink",
+      "explanation": "Taper the start over this fraction of the stroke length.",
+      "default": "0%",
+      "range": "0\u2013100%",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "ccb1ad7630762a",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 357,
+      "function": "placed_clip_controls",
+      "widget": "number",
+      "label": "End (exclusive)",
+      "dynamic": false,
+      "page": "action-clips",
+      "explanation": "Fits the source action into the clip interval.",
+      "default": "Start + action duration at placement",
+      "range": "After Start",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "70e52d1df9052c",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 366,
+      "function": "placed_clip_controls",
+      "widget": "number",
+      "label": "Priority",
+      "dynamic": false,
+      "page": "action-clips",
+      "explanation": "Higher priorities apply later when clips overlap.",
+      "default": "One above the current highest priority (first clip 1)",
+      "range": "Signed integer",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "01d55a5e3acff6",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 376,
+      "function": "placed_clip_controls",
+      "widget": "property",
+      "label": "Blend",
+      "dynamic": false,
+      "page": "tool-raster-paint",
+      "explanation": "Blend new paint into this layer. This differs from a group\u2019s scene compositing blend.",
+      "default": "Normal",
+      "range": "Normal / Multiply / Screen",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "ed6548fcd519ce",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 377,
+      "function": "placed_clip_controls",
+      "widget": "ComboBox::from_id_salt",
+      "label": "clip-blend",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "5031279382d543",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 381,
+      "function": "placed_clip_controls",
+      "widget": "selectable_value",
+      "label": "Replace",
+      "dynamic": false,
+      "page": "tool-text",
+      "explanation": "Explicitly allow reshaping an existing object with available replacement fonts. Selecting a new family also allows replacement.",
+      "default": "Off for a new draft",
+      "range": "On / Off",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "b76411a463df4f",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 382,
+      "function": "placed_clip_controls",
+      "widget": "selectable_value",
+      "label": "Additive",
+      "dynamic": false,
+      "page": "tool-pose-bones",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "f2ee09963181c9",
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "line": 479,
       "function": "corrective_controls",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -2834,9 +2862,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "883612c2b68484",
+      "id": "89ab5dd4e24292",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 393,
+      "line": 504,
       "function": "corrective_controls",
       "widget": "property",
       "label": "Name",
@@ -2848,9 +2876,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "ae6903ea8fcd25",
+      "id": "f70f927e514091",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 393,
+      "line": 504,
       "function": "corrective_controls",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -2862,9 +2890,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "599998227bb8bb",
+      "id": "cb2a1bdf1d55de",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 394,
+      "line": 505,
       "function": "corrective_controls",
       "widget": "checkbox",
       "label": "Enabled",
@@ -2876,9 +2904,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "7acf2f4a9ea102",
+      "id": "a5b312dabaa9f3",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 396,
+      "line": 507,
       "function": "corrective_controls",
       "widget": "number",
       "label": "Rest angle",
@@ -2890,9 +2918,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "f351fbee4b7488",
+      "id": "f2ee33adcc148b",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 400,
+      "line": 511,
       "function": "corrective_controls",
       "widget": "number",
       "label": "Full angle",
@@ -2904,9 +2932,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e845b20fc11377",
+      "id": "6ff58925b1bd0a",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 449,
+      "line": 560,
       "function": "corrective_controls",
       "widget": "button",
       "label": "Clear point correction",
@@ -2918,9 +2946,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "67d20419721720",
+      "id": "ecd8b13a619dbc",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 460,
+      "line": 571,
       "function": "corrective_controls",
       "widget": "button",
       "label": "Delete corrective",
@@ -2932,9 +2960,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "c8b39abe5a4f37",
+      "id": "9942e115405478",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 508,
+      "line": 619,
       "function": "mesh_controls",
       "widget": "checkbox",
       "label": "Show cage vertices",
@@ -2946,9 +2974,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "4fc5f486d77ec0",
+      "id": "74f40064697bca",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 521,
+      "line": 632,
       "function": "mesh_controls",
       "widget": "selectable_label",
       "label": "{} \u00b7 {} vertices",
@@ -2960,9 +2988,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "3fc4631b64be9b",
+      "id": "f7b6e8d7bf4cda",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 539,
+      "line": 650,
       "function": "mesh_controls",
       "widget": "checkbox",
       "label": "Cage enabled",
@@ -2974,9 +3002,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "cc9ea9f6553f14",
+      "id": "e442e88a133324",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 544,
+      "line": 655,
       "function": "mesh_controls",
       "widget": "ComboBox::from_id_salt",
       "label": "cage-vertex",
@@ -2988,9 +3016,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9cfa3d33331555",
+      "id": "f489c04214c1c8",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 551,
+      "line": 662,
       "function": "mesh_controls",
       "widget": "selectable_value",
       "label": "Vertex {id}",
@@ -3002,9 +3030,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "e30823b3651828",
+      "id": "c4db2bb936d813",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 598,
+      "line": 709,
       "function": "mesh_controls",
       "widget": "button",
       "label": "Delete cage",
@@ -3016,9 +3044,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "49d0216afa6019",
+      "id": "e86aceb605c85a",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 620,
+      "line": 731,
       "function": "pin_controls",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -3030,9 +3058,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "743f93a9897fa9",
+      "id": "9add8d8fe1b75e",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 634,
+      "line": 745,
       "function": "pin_controls",
       "widget": "property",
       "label": "Name",
@@ -3044,9 +3072,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "17bba9d5138894",
+      "id": "ccf0ea595180be",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 634,
+      "line": 745,
       "function": "pin_controls",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -3058,9 +3086,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1b7f8af60ca744",
+      "id": "6c2cbcf60de027",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 635,
+      "line": 746,
       "function": "pin_controls",
       "widget": "checkbox",
       "label": "Pin enabled",
@@ -3072,9 +3100,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "3eb2c985eb426f",
+      "id": "1c433495ede478",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 637,
+      "line": 748,
       "function": "pin_controls",
       "widget": "number",
       "label": "Radius",
@@ -3086,9 +3114,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "8328b11f684de1",
+      "id": "ce981040d5fb9b",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 670,
+      "line": 781,
       "function": "pin_controls",
       "widget": "button",
       "label": "Delete pin",
@@ -3100,9 +3128,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "125c4713592f27",
+      "id": "98796e79a0ccf7",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 690,
+      "line": 801,
       "function": "ik_controls",
       "widget": "ComboBox::from_id_salt",
       "label": "ik-root",
@@ -3114,9 +3142,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "d729309af1f072",
+      "id": "a27f17abb5bac6",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 698,
+      "line": 809,
       "function": "ik_controls",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -3128,9 +3156,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "666c2aa6487b74",
+      "id": "2a1a990b821a88",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 732,
+      "line": 843,
       "function": "ik_controls",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -3142,9 +3170,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "dcf65f9f6151ba",
+      "id": "444d4e1f8d0adf",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 745,
+      "line": 856,
       "function": "ik_controls",
       "widget": "property",
       "label": "Name",
@@ -3156,9 +3184,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e4949530b6cd31",
+      "id": "3321501756c01a",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 745,
+      "line": 856,
       "function": "ik_controls",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -3170,9 +3198,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "5ce517990248a3",
+      "id": "107a54ddc62956",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 747,
+      "line": 858,
       "function": "ik_controls",
       "widget": "checkbox",
       "label": "Enabled",
@@ -3184,9 +3212,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "eb80fc6a9bab0e",
+      "id": "eccff231ba3791",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 748,
+      "line": 859,
       "function": "ik_controls",
       "widget": "checkbox",
       "label": "Reverse bend preference",
@@ -3198,9 +3226,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "675b042c3bef8f",
+      "id": "7c106f29438c64",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 760,
+      "line": 871,
       "function": "ik_controls",
       "widget": "number",
       "label": "Iterations",
@@ -3212,9 +3240,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "2eb81d744bd340",
+      "id": "bbebbb6663c8b4",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 816,
+      "line": 927,
       "function": "ik_controls",
       "widget": "button",
       "label": "Delete target",
@@ -3226,9 +3254,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9436f561ffecdf",
+      "id": "17c5d74f7085e8",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 870,
+      "line": 981,
       "function": "switch_controls",
       "widget": "ComboBox::from_id_salt",
       "label": "switch",
@@ -3240,9 +3268,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "9f2336e2e14295",
+      "id": "70a2439611f529",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 877,
+      "line": 988,
       "function": "switch_controls",
       "widget": "selectable_value",
       "label": "None",
@@ -3254,9 +3282,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "343fc6b7ef0843",
+      "id": "0cb0f2950cade5",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 879,
+      "line": 990,
       "function": "switch_controls",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -3268,9 +3296,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "c4bed787fed0ca",
+      "id": "d601c1686d50fc",
       "file": "apps/editor/src/ui/controls_ui.rs",
-      "line": 896,
+      "line": 1007,
       "function": "switch_controls",
       "widget": "button",
       "label": "Remove switch behavior",
@@ -3548,9 +3576,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "2faad375fc70d2",
+      "id": "d4f6509a0fc7c6",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 66,
+      "line": 94,
       "function": "desktop_help",
       "widget": "selectable_value",
       "label": "Workflow",
@@ -3562,9 +3590,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "6325048d238443",
+      "id": "9add22e2a74847",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 66,
+      "line": 94,
       "function": "desktop_help",
       "widget": "selectable_value",
       "label": "Shortcuts",
@@ -3576,9 +3604,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9a963397fba651",
+      "id": "13a8186b387a4c",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 66,
+      "line": 94,
       "function": "desktop_help",
       "widget": "selectable_value",
       "label": "Components",
@@ -3590,9 +3618,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9db169a84477c9",
+      "id": "08a7b856f69391",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 66,
+      "line": 94,
       "function": "desktop_help",
       "widget": "selectable_value",
       "label": "Project",
@@ -3604,9 +3632,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "f2d65cf543c07b",
+      "id": "59008a0b04d5b7",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 73,
+      "line": 101,
       "function": "desktop_help",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -3618,9 +3646,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "99a638e26f7a26",
+      "id": "ab42ad75c71771",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 73,
+      "line": 101,
       "function": "desktop_help",
       "widget": "checkbox",
       "label": "Sample state",
@@ -3632,9 +3660,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "467cab97136105",
+      "id": "dc16254c888b20",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 74,
+      "line": 102,
       "function": "desktop_help",
       "widget": "text_edit",
       "label": "Rename project",
@@ -3646,9 +3674,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1af62d7924293e",
+      "id": "faa2856f01e4a8",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 127,
+      "line": 155,
       "function": "desktop_menu",
       "widget": "menu_button",
       "label": "Edit",
@@ -3660,9 +3688,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "867e0cc511e3b2",
+      "id": "429ce52c47d98f",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 143,
+      "line": 171,
       "function": "desktop_menu",
       "widget": "menu_button",
       "label": "Window",
@@ -3674,9 +3702,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7f2bf5ab0164d8",
+      "id": "7f43c81e3d7c5a",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 152,
+      "line": 180,
       "function": "desktop_menu",
       "widget": "menu_button",
       "label": "Help",
@@ -3688,9 +3716,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "46cefabe697f58",
+      "id": "cbe059f29583db",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 158,
+      "line": 186,
       "function": "desktop_menu",
       "widget": "icon_button",
       "label": "Save",
@@ -3702,9 +3730,23 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "84651832c77fcb",
+      "id": "597ba9a3448f15",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 185,
+      "line": 194,
+      "function": "desktop_menu",
+      "widget": "icon_button",
+      "label": "(context-dependent label)",
+      "dynamic": true,
+      "page": "workspace",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "20204ff3f41725",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 223,
       "function": "desktop_context_bar",
       "widget": "icon_button",
       "label": "{} {}",
@@ -3716,9 +3758,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7d42ea4d44a624",
+      "id": "9b9bc6d16710aa",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 188,
+      "line": 229,
       "function": "desktop_context_bar",
       "widget": "small_button",
       "label": "Fit",
@@ -3730,9 +3772,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1d9badf0e14a79",
+      "id": "74455d547dd496",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 199,
+      "line": 239,
       "function": "desktop_context_bar",
       "widget": "small_button",
       "label": "Finish",
@@ -3744,9 +3786,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "919f4475dc6174",
+      "id": "15b3f43881b2a3",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 202,
+      "line": 242,
       "function": "desktop_context_bar",
       "widget": "small_button",
       "label": "Cancel",
@@ -3758,83 +3800,13 @@
       "coverage": "authored-option"
     },
     {
-      "id": "1a4ada1de1298f",
+      "id": "95f95b0093f443",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 209,
+      "line": 249,
       "function": "desktop_context_bar",
-      "widget": "DragValue::new",
-      "label": "Size ",
-      "dynamic": true,
-      "page": "tool-text",
-      "explanation": "Font size used for shaping.",
-      "default": "48 px",
-      "range": "1\u20131024 px",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "e6cd594a9e67e2",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 219,
-      "function": "desktop_context_bar",
-      "widget": "DragValue::new",
-      "label": "Size ",
-      "dynamic": true,
-      "page": "tool-text",
-      "explanation": "Font size used for shaping.",
-      "default": "48 px",
-      "range": "1\u20131024 px",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "ef7c201764654a",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 224,
-      "function": "desktop_context_bar",
-      "widget": "checkbox",
-      "label": "Pressure",
+      "widget": "small_button",
+      "label": "Tool settings",
       "dynamic": false,
-      "page": "tool-ink",
-      "explanation": "Use available pressure; when off, use uniform pressure before tapering.",
-      "default": "On",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "31381a25e64d2e",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 229,
-      "function": "desktop_context_bar",
-      "widget": "checkbox",
-      "label": "Auto-fill",
-      "dynamic": false,
-      "page": "tool-pen",
-      "explanation": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill.",
-      "default": "Off",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "c8b8824e0b8661",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 230,
-      "function": "desktop_context_bar",
-      "widget": "checkbox",
-      "label": "Auto-stroke",
-      "dynamic": false,
-      "page": "tool-pen",
-      "explanation": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1.",
-      "default": "On",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "539b485c299a94",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 233,
-      "function": "desktop_context_bar",
-      "widget": "DragValue::new",
-      "label": "(context-dependent label)",
-      "dynamic": true,
       "page": "workspace",
       "explanation": null,
       "default": null,
@@ -3842,9 +3814,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "17466fe92516f2",
+      "id": "a1629f1477f321",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 241,
+      "line": 254,
       "function": "desktop_context_bar",
       "widget": "checkbox",
       "label": "Handles",
@@ -3856,9 +3828,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "91ecd015c59673",
+      "id": "748f3ffaafa8eb",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 242,
+      "line": 255,
       "function": "desktop_context_bar",
       "widget": "checkbox",
       "label": "Auto snap",
@@ -3870,9 +3842,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "0db6756f590239",
+      "id": "3ff8271409ffd7",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 243,
+      "line": 256,
       "function": "desktop_context_bar",
       "widget": "menu_button",
       "label": "Options",
@@ -3884,9 +3856,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "12f80b4efb7e52",
+      "id": "ec88aa95710170",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 245,
+      "line": 258,
       "function": "desktop_context_bar",
       "widget": "checkbox",
       "label": "Point IDs",
@@ -3898,9 +3870,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "6a224f559bc4c0",
+      "id": "0314eaf5f59d0b",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 248,
+      "line": 261,
       "function": "desktop_context_bar",
       "widget": "ComboBox::from_id_salt",
       "label": "desktop-bone",
@@ -3912,9 +3884,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "8855b03fa0aaec",
+      "id": "705118fd7ae0f6",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 257,
+      "line": 270,
       "function": "desktop_context_bar",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -3926,9 +3898,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "bd9aedae0fc87b",
+      "id": "71e81524f0a346",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 265,
+      "line": 278,
       "function": "desktop_context_bar",
       "widget": "checkbox",
       "label": "IK",
@@ -3940,9 +3912,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "346f768bc2cad8",
+      "id": "e89133841fa3d9",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 273,
+      "line": 286,
       "function": "desktop_context_bar",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -3954,9 +3926,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "8ccbccb519291c",
+      "id": "8d62ead976f23a",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 287,
+      "line": 300,
       "function": "desktop_context_bar",
       "widget": "selectable_value",
       "label": "Camera",
@@ -3968,9 +3940,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "af497bc5f2d20b",
+      "id": "58d3a9968e147d",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 288,
+      "line": 301,
       "function": "desktop_context_bar",
       "widget": "selectable_value",
       "label": "World",
@@ -3982,9 +3954,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "8e05ab7a805b6e",
+      "id": "ee9eea975a1698",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 297,
+      "line": 310,
       "function": "desktop_context_bar",
       "widget": "selectable_label",
       "label": "Animate",
@@ -3996,9 +3968,107 @@
       "coverage": "authored-option"
     },
     {
-      "id": "c049360f687882",
+      "id": "9cb63f3ec9c94a",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 334,
+      "line": 341,
+      "function": "desktop_drawing_options",
+      "widget": "DragValue::new",
+      "label": "Size ",
+      "dynamic": true,
+      "page": "tool-text",
+      "explanation": "Font size used for shaping.",
+      "default": "48 px",
+      "range": "1\u20131024 px",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "6ed093024b44ff",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 346,
+      "function": "desktop_drawing_options",
+      "widget": "checkbox",
+      "label": "Pressure",
+      "dynamic": false,
+      "page": "tool-ink",
+      "explanation": "Use available pressure; when off, use uniform pressure before tapering.",
+      "default": "On",
+      "range": "On / Off",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "5f207df9223a6b",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 367,
+      "function": "desktop_drawing_options",
+      "widget": "DragValue::new",
+      "label": "Size ",
+      "dynamic": true,
+      "page": "tool-text",
+      "explanation": "Font size used for shaping.",
+      "default": "48 px",
+      "range": "1\u20131024 px",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "1e6637591739c8",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 372,
+      "function": "desktop_drawing_options",
+      "widget": "checkbox",
+      "label": "Pressure",
+      "dynamic": false,
+      "page": "tool-ink",
+      "explanation": "Use available pressure; when off, use uniform pressure before tapering.",
+      "default": "On",
+      "range": "On / Off",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "1d7e0c3bbbf03a",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 375,
+      "function": "desktop_drawing_options",
+      "widget": "checkbox",
+      "label": "Fill",
+      "dynamic": false,
+      "page": "tool-select-shape",
+      "explanation": "Enable or change a vector shape\u2019s solid fill. Editing a linked style requires its own style workflow.",
+      "default": "Shape\u2019s existing state",
+      "range": "On / Off and RGBA",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "ec36c4e994db4f",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 381,
+      "function": "desktop_drawing_options",
+      "widget": "checkbox",
+      "label": "Stroke",
+      "dynamic": false,
+      "page": "tool-select-shape",
+      "explanation": "Enable or change an ordinary vector outline.",
+      "default": "Shape\u2019s existing state",
+      "range": "On / Off and RGBA",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "7496984abedaa3",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 387,
+      "function": "desktop_drawing_options",
+      "widget": "DragValue::new",
+      "label": "(context-dependent label)",
+      "dynamic": true,
+      "page": "workspace",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "ec2c08051bf0d4",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 411,
       "function": "desktop_panel_header",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -4010,9 +4080,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "d35d2e2c292df5",
+      "id": "1fb4fd5f1a3cb5",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 345,
+      "line": 422,
       "function": "desktop_panel_header",
       "widget": "small_button",
       "label": "\u00d7",
@@ -4024,9 +4094,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "3ae111524ea158",
+      "id": "03414797c9680e",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 373,
+      "line": 450,
       "function": "desktop_panel_header",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -4038,9 +4108,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "66c49fda86bec7",
+      "id": "7e905d29a556f4",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 408,
+      "line": 485,
       "function": "desktop_tools",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -4052,79 +4122,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "82db775df4e03b",
+      "id": "ff62e1178dd194",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 441,
-      "function": "desktop_style",
-      "widget": "checkbox",
-      "label": "Fill",
-      "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Enable or change a vector shape\u2019s solid fill. Editing a linked style requires its own style workflow.",
-      "default": "Shape\u2019s existing state",
-      "range": "On / Off and RGBA",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "fc98e9c29a9329",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 445,
-      "function": "desktop_style",
-      "widget": "checkbox",
-      "label": "Stroke",
-      "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Enable or change an ordinary vector outline.",
-      "default": "Shape\u2019s existing state",
-      "range": "On / Off and RGBA",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "3876a2fb0b9867",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 448,
-      "function": "desktop_style",
-      "widget": "checkbox",
-      "label": "Smooth",
-      "dynamic": false,
-      "page": "tool-pen",
-      "explanation": "Generate a smooth curve through the sampled anchor positions; turn off for straight connected segments.",
-      "default": "On",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "c3fd09a76af694",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 449,
-      "function": "desktop_style",
-      "widget": "checkbox",
-      "label": "Closed",
-      "dynamic": false,
-      "page": "tool-pen",
-      "explanation": "Finish as a closed contour. With three or more draft points you can also click near the first anchor to close.",
-      "default": "Off",
-      "range": "On / Off",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "5af17d59730314",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 465,
-      "function": "desktop_style",
-      "widget": "collapsing",
-      "label": "Saved styles",
-      "dynamic": false,
-      "page": "tool-pen",
-      "explanation": "Create, select, update, link or detach a reusable vector style in the Saved styles disclosure. A selected style takes precedence over local paints.",
-      "default": "None selected",
-      "range": "Project styles",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "9aa381cba20f5d",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 499,
+      "line": 558,
       "function": "desktop_style",
       "widget": "text_edit",
       "label": "Rename layer",
@@ -4136,24 +4136,122 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "12c5b6b6541473",
+      "id": "92f5190d114da0",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 505,
+      "line": 601,
       "function": "desktop_style",
-      "widget": "button",
-      "label": "Edit text\u2026",
+      "widget": "collapsing",
+      "label": "Saved styles",
       "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Open text authoring for source text.",
-      "default": "Editable text selected",
+      "page": "tool-pen",
+      "explanation": "Create, select, update, link or detach a reusable vector style in the Saved styles disclosure. A selected style takes precedence over local paints.",
+      "default": "None selected",
+      "range": "Project styles",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "3db5f1d0de048e",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 620,
+      "function": "desktop_style",
+      "widget": "small_button",
+      "label": "Edit mesh\u2026",
+      "dynamic": false,
+      "page": "tool-raster-paint",
+      "explanation": "Open raster mesh controls; source painting and mesh posing are different operations.",
+      "default": "No mesh required",
       "range": "Button",
       "coverage": "authored-option"
     },
     {
-      "id": "80ed753ea200a7",
+      "id": "4a2ae088331cb3",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 519,
+      "line": 626,
       "function": "desktop_style",
+      "widget": "small_button",
+      "label": "Edit mesh\u2026",
+      "dynamic": false,
+      "page": "tool-raster-paint",
+      "explanation": "Open raster mesh controls; source painting and mesh posing are different operations.",
+      "default": "No mesh required",
+      "range": "Button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "eb448283956fd3",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 634,
+      "function": "desktop_style",
+      "widget": "collapsing",
+      "label": "Transform",
+      "dynamic": false,
+      "page": "tool-move-layer",
+      "explanation": "Insert LayerPosition, LayerRotation and LayerScale keys at the current frame; existing outgoing interpolation is preserved.",
+      "default": "Available in Animate",
+      "range": "Explicit button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "2bd3a441366210",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 636,
+      "function": "desktop_style",
+      "widget": "small_button",
+      "label": "Layer settings\u2026",
+      "dynamic": false,
+      "page": "tool-select-shape",
+      "explanation": "Open detailed transforms, parent, properties and group compositing.",
+      "default": "Selection present",
+      "range": "Button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "5da3efe1f1dfca",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 653,
+      "function": "desktop_tool_properties",
+      "widget": "checkbox",
+      "label": "Close path",
+      "dynamic": false,
+      "page": "workspace",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "34b8d02b0e79f0",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 656,
+      "function": "desktop_tool_properties",
+      "widget": "checkbox",
+      "label": "Smooth freehand",
+      "dynamic": false,
+      "page": "workspace",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "0c708e6b5b5cb1",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 670,
+      "function": "desktop_tool_properties",
+      "widget": "collapsing",
+      "label": "Saved styles",
+      "dynamic": false,
+      "page": "tool-pen",
+      "explanation": "Create, select, update, link or detach a reusable vector style in the Saved styles disclosure. A selected style takes precedence over local paints.",
+      "default": "None selected",
+      "range": "Project styles",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "0afade5ee97033",
+      "file": "apps/editor/src/ui/desktop.rs",
+      "line": 685,
+      "function": "desktop_appearance",
       "widget": "checkbox",
       "label": "Fill",
       "dynamic": false,
@@ -4164,10 +4262,10 @@
       "coverage": "authored-option"
     },
     {
-      "id": "4f9175cdb33c75",
+      "id": "8e4bf02b29b3d6",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 552,
-      "function": "desktop_style",
+      "line": 719,
+      "function": "desktop_appearance",
       "widget": "checkbox",
       "label": "Stroke",
       "dynamic": false,
@@ -4178,68 +4276,26 @@
       "coverage": "authored-option"
     },
     {
-      "id": "a182eb4b05b532",
+      "id": "ee54b89f740678",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 557,
-      "function": "desktop_style",
+      "line": 731,
+      "function": "desktop_appearance",
       "widget": "DragValue::new",
-      "label": "Width ",
+      "label": "(context-dependent label)",
       "dynamic": true,
       "page": "workspace",
-      "explanation": "Drag the vertical handle beside the canvas. A small viewport temporarily limits the displayed width while preserving the requested size.",
-      "default": "310 px in Standard",
-      "range": "240\u2013500 logical px",
-      "coverage": "authored-option"
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
     },
     {
-      "id": "53f8849a33ed4d",
+      "id": "98403208027025",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 577,
-      "function": "desktop_style",
-      "widget": "Slider::new",
-      "label": "Opacity",
-      "dynamic": true,
-      "page": "tool-select-shape",
-      "explanation": "Group opacity; available when a group is selected.",
-      "default": "Group\u2019s existing opacity",
-      "range": "0\u20131",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "54290470855434",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 588,
-      "function": "desktop_style",
-      "widget": "button",
-      "label": "Raster mesh\u2026",
-      "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Open the selected raster/image deformation controls.",
-      "default": "Image or paint layer selected",
-      "range": "Button",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "23b59f4ad4229a",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 592,
-      "function": "desktop_style",
-      "widget": "button",
-      "label": "Layer settings\u2026",
-      "dynamic": false,
-      "page": "tool-select-shape",
-      "explanation": "Open detailed transforms, parent, properties and group compositing.",
-      "default": "Selection present",
-      "range": "Button",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "9e34b371fd56c8",
-      "file": "apps/editor/src/ui/desktop.rs",
-      "line": 595,
-      "function": "desktop_style",
+      "line": 805,
+      "function": "desktop_panel_content",
       "widget": "collapsing",
-      "label": "Layer transform",
+      "label": "Group compositing",
       "dynamic": false,
       "page": "workspace",
       "explanation": null,
@@ -4248,9 +4304,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "d1e11ce4e2fd9f",
+      "id": "1a8e5ca05e6ec5",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 659,
+      "line": 825,
       "function": "desktop_timeline_content",
       "widget": "small_button",
       "label": "(context-dependent label)",
@@ -4262,9 +4318,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "4c4478574b8e22",
+      "id": "957c7cb5b66dc6",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 693,
+      "line": 859,
       "function": "desktop_timeline_content",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -4276,9 +4332,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7154c5a17d399f",
+      "id": "529651facbd583",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 699,
+      "line": 865,
       "function": "desktop_timeline_content",
       "widget": "icon_button",
       "label": "Play / Stop \u00b7 Space",
@@ -4290,9 +4346,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "8a6a3aae4f3056",
+      "id": "f6093171e95f48",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 723,
+      "line": 889,
       "function": "desktop_timeline_content",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -4304,9 +4360,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "5a7370320609e9",
+      "id": "72d0aa09a80296",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 730,
+      "line": 896,
       "function": "desktop_timeline_content",
       "widget": "DragValue::new",
       "label": "Frame ",
@@ -4318,9 +4374,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "00b478177c8807",
+      "id": "90520c3cfde579",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 738,
+      "line": 904,
       "function": "desktop_timeline_content",
       "widget": "icon_button",
       "label": "Loop playback",
@@ -4332,9 +4388,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "d85dbc32655473",
+      "id": "e264ed9f3980d4",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 742,
+      "line": 908,
       "function": "desktop_timeline_content",
       "widget": "checkbox",
       "label": "Auto-key",
@@ -4346,9 +4402,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "3bbf826c794b46",
+      "id": "bb3894af1fcde0",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 746,
+      "line": 912,
       "function": "desktop_timeline_content",
       "widget": "icon_button",
       "label": "Insert pose keys",
@@ -4360,9 +4416,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9088ca1a1a32ae",
+      "id": "1722d4a1c2fcac",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 753,
+      "line": 919,
       "function": "desktop_timeline_content",
       "widget": "menu_button",
       "label": "Options",
@@ -4374,9 +4430,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "2e1820e873a3c6",
+      "id": "6fa449b6ea171a",
       "file": "apps/editor/src/ui/desktop.rs",
-      "line": 757,
+      "line": 923,
       "function": "desktop_timeline_content",
       "widget": "button",
       "label": "Project settings\u2026",
@@ -7370,9 +7426,37 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "f28591abab343c",
+      "id": "50fca566e2fca5",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 104,
+      "line": 79,
+      "function": "raster_controls",
+      "widget": "menu_button",
+      "label": "Paint layer options",
+      "dynamic": false,
+      "page": "raster-brush",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "510b33fa4f1788",
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "line": 100,
+      "function": "raster_controls",
+      "widget": "button",
+      "label": "Edit mesh\u2026",
+      "dynamic": false,
+      "page": "tool-raster-paint",
+      "explanation": "Open raster mesh controls; source painting and mesh posing are different operations.",
+      "default": "No mesh required",
+      "range": "Button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "9b154a4dff4423",
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "line": 112,
       "function": "raster_controls",
       "widget": "button",
       "label": "Switch to Setup for painting",
@@ -7384,9 +7468,23 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "fce82f29be4ab3",
+      "id": "fad3ce410c9a9f",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 137,
+      "line": 129,
+      "function": "raster_controls",
+      "widget": "menu_button",
+      "label": "Brush presets",
+      "dynamic": false,
+      "page": "tool-raster-paint",
+      "explanation": "Hard round sets hardness 85%, flow 100%, Solid. Soft round sets 10%, 25%, Solid. Grain sets 85%, 20%, Grain. Canvas sets 85%, 25%, Canvas; other brush settings stay.",
+      "default": "Current brush",
+      "range": "Hard round / Soft round / Grain / Canvas",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "de75ceb957bed1",
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "line": 131,
       "function": "raster_controls",
       "widget": "button",
       "label": "(context-dependent label)",
@@ -7398,9 +7496,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "5c9cf7115303bc",
+      "id": "de445511115406",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 145,
+      "line": 141,
       "function": "raster_controls",
       "widget": "property",
       "label": "Paint color",
@@ -7412,9 +7510,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "bb6d9df20cc1ae",
+      "id": "6ed4f06eef6b71",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 146,
+      "line": 142,
       "function": "raster_controls",
       "widget": "number",
       "label": "Diameter",
@@ -7426,9 +7524,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "b839efea3f47c6",
+      "id": "71c6b49e7ea8e2",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 150,
+      "line": 143,
       "function": "raster_controls",
       "widget": "checkbox",
       "label": "Use tablet pressure",
@@ -7440,9 +7538,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e42594643f8288",
+      "id": "a5640e6d8dcad2",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 156,
+      "line": 160,
       "function": "raster_controls",
       "widget": "property",
       "label": "Texture",
@@ -7454,54 +7552,12 @@
       "coverage": "authored-option"
     },
     {
-      "id": "c169993bc6076a",
+      "id": "3b49be3c6c3ec5",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 156,
+      "line": 160,
       "function": "raster_controls",
       "widget": "ComboBox::from_id_salt",
       "label": "paint-texture",
-      "dynamic": false,
-      "page": "raster-brush",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "b9477ace4c4b04",
-      "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 157,
-      "function": "raster_controls",
-      "widget": "selectable_value",
-      "label": "{t:?}",
-      "dynamic": false,
-      "page": "raster-brush",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "b1de09b7d37c2a",
-      "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 160,
-      "function": "raster_controls",
-      "widget": "property",
-      "label": "Stroke blend",
-      "dynamic": false,
-      "page": "tool-raster-paint",
-      "explanation": "Blend new paint into this layer. This differs from a group\u2019s scene compositing blend.",
-      "default": "Normal",
-      "range": "Normal / Multiply / Screen",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "ab524056c641af",
-      "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 160,
-      "function": "raster_controls",
-      "widget": "ComboBox::from_id_salt",
-      "label": "paint-blend",
       "dynamic": false,
       "page": "raster-brush",
       "explanation": null,
@@ -7524,23 +7580,51 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "03703d1e1e9629",
+      "id": "3a2f3b3e8be7f3",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 168,
+      "line": 164,
       "function": "raster_controls",
-      "widget": "button",
-      "label": "Rig this paint layer with a mesh",
+      "widget": "property",
+      "label": "Stroke blend",
       "dynamic": false,
       "page": "tool-raster-paint",
-      "explanation": "Open raster mesh controls; source painting and mesh posing are different operations.",
-      "default": "No mesh required",
-      "range": "Button",
+      "explanation": "Blend new paint into this layer. This differs from a group\u2019s scene compositing blend.",
+      "default": "Normal",
+      "range": "Normal / Multiply / Screen",
       "coverage": "authored-option"
     },
     {
-      "id": "8193b60270c696",
+      "id": "46ca89d6871fbd",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 191,
+      "line": 164,
+      "function": "raster_controls",
+      "widget": "ComboBox::from_id_salt",
+      "label": "paint-blend",
+      "dynamic": false,
+      "page": "raster-brush",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "4fea558ec0db35",
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "line": 165,
+      "function": "raster_controls",
+      "widget": "selectable_value",
+      "label": "{t:?}",
+      "dynamic": false,
+      "page": "raster-brush",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "5b82e897460e7e",
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "line": 190,
       "function": "raster_controls",
       "widget": "number",
       "label": "Width",
@@ -7552,9 +7636,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "b25baf43605fee",
+      "id": "fd8d81d395a9a5",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 192,
+      "line": 191,
       "function": "raster_controls",
       "widget": "number",
       "label": "Height",
@@ -7566,9 +7650,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "088c810a645576",
+      "id": "43a98ba954b8d6",
       "file": "apps/editor/src/ui/raster_ui.rs",
-      "line": 193,
+      "line": 192,
       "function": "raster_controls",
       "widget": "button",
       "label": "Use project size",
@@ -9428,9 +9512,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7a7ef4a71df5b1",
+      "id": "2ae39451754a3e",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 664,
+      "line": 665,
       "function": "interface_guide",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -9442,9 +9526,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7cc0957b75eddc",
+      "id": "11914aec2c1d66",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 666,
+      "line": 667,
       "function": "interface_guide",
       "widget": "button",
       "label": "(context-dependent label)",
@@ -9456,9 +9540,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "57f460f5778b3c",
+      "id": "fee53ca159b1c5",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "button",
       "label": "Primary action",
@@ -9470,9 +9554,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "06c6de06e7e653",
+      "id": "dfc661497b5b05",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "button",
       "label": "Secondary",
@@ -9484,9 +9568,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "c2a26f28029f85",
+      "id": "021b3834ff4090",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "icon_button",
       "label": "Selected keyframe action",
@@ -9498,9 +9582,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "2893461db5947d",
+      "id": "06c6336d939014",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "button",
       "label": "Unavailable",
@@ -9512,9 +9596,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "f5d7d3a10e7c3c",
+      "id": "a4550fac370114",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "number",
       "label": "Amount",
@@ -9526,9 +9610,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "70cc9158e2e56e",
+      "id": "b3f55b00d7cb57",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "checkbox",
       "label": "Preview",
@@ -9540,9 +9624,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "e456e052134585",
+      "id": "31be54e2f809f6",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 667,
+      "line": 668,
       "function": "interface_guide",
       "widget": "icon_button",
       "label": "(context-dependent label)",
@@ -9554,9 +9638,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "f0af39532bbd22",
+      "id": "a6c41abc86d552",
       "file": "apps/editor/src/ui/shell.rs",
-      "line": 669,
+      "line": 670,
       "function": "interface_guide",
       "widget": "text_edit",
       "label": "Rename project",
@@ -9974,9 +10058,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "77dd0bbbbe4810",
+      "id": "b2536ca87a28ec",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 62,
+      "line": 63,
       "function": "text_summary",
       "widget": "button",
       "label": "Edit text",
@@ -9988,9 +10072,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "4a534e834f8c9c",
+      "id": "a001999bfd5492",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 410,
+      "line": 423,
       "function": "text_panel",
       "widget": "button",
       "label": "New text \u00b7 place on canvas",
@@ -10002,9 +10086,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "5982333ca6ac4d",
+      "id": "9d94d8d44cd492",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 534,
+      "line": 568,
       "function": "text_panel",
       "widget": "ComboBox::from_id_salt",
       "label": "text-family",
@@ -10016,9 +10100,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "ecb6cad6f5f113",
+      "id": "1dbff653f0c719",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 538,
+      "line": 572,
       "function": "text_panel",
       "widget": "text_edit_singleline",
       "label": "(context-dependent label)",
@@ -10030,9 +10114,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9ddcdc3bbad978",
+      "id": "ad4b4d416f88ae",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 545,
+      "line": 579,
       "function": "text_panel",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -10044,9 +10128,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "cbbae5c38a51a2",
+      "id": "9343bc77439f4c",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 569,
+      "line": 603,
       "function": "text_panel",
       "widget": "property",
       "label": "New text color",
@@ -10058,9 +10142,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "1116ee0b35edd0",
+      "id": "3d22e4ecca8e2d",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 577,
+      "line": 611,
       "function": "text_panel",
       "widget": "DragValue::new",
       "label": "(context-dependent label)",
@@ -10072,9 +10156,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "5ba921f82221a4",
+      "id": "6bd5d6902aab6d",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 583,
+      "line": 617,
       "function": "text_panel",
       "widget": "DragValue::new",
       "label": "(context-dependent label)",
@@ -10086,9 +10170,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "329eaefdcfb775",
+      "id": "bd3d12b04bb3c6",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 587,
+      "line": 621,
       "function": "text_panel",
       "widget": "checkbox",
       "label": "Italic",
@@ -10100,9 +10184,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "cc64c5a1bd0ca4",
+      "id": "b89c7e6f8104ab",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 596,
+      "line": 630,
       "function": "text_panel",
       "widget": "selectable_value",
       "label": "(context-dependent label)",
@@ -10114,9 +10198,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "c2d513fde654d7",
+      "id": "01be348e54d808",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 600,
+      "line": 640,
       "function": "text_panel",
       "widget": "checkbox",
       "label": "Wrap to width",
@@ -10128,9 +10212,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "eb87d561ba4847",
+      "id": "39c6d344400b3f",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 604,
+      "line": 644,
       "function": "text_panel",
       "widget": "DragValue::new",
       "label": "(context-dependent label)",
@@ -10142,9 +10226,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "31ab4e5258fdf6",
+      "id": "74503123efe080",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 615,
+      "line": 649,
       "function": "text_panel",
       "widget": "DragValue::new",
       "label": "(context-dependent label)",
@@ -10156,9 +10240,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "1bb33578baf2d3",
+      "id": "7f320620c0aa96",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 624,
+      "line": 658,
       "function": "text_panel",
       "widget": "DragValue::new",
       "label": "(context-dependent label)",
@@ -10170,9 +10254,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "6f94a506fe6fc6",
+      "id": "78b66483398e48",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 630,
+      "line": 664,
       "function": "text_panel",
       "widget": "button",
       "label": "Refresh installed fonts",
@@ -10184,9 +10268,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "9a87da46496e62",
+      "id": "c78c7d6b5436c6",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 634,
+      "line": 668,
       "function": "text_panel",
       "widget": "checkbox",
       "label": "Allow available-font replacement",
@@ -10198,9 +10282,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "3807e77260422c",
+      "id": "99be8a5562b60d",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 694,
+      "line": 728,
       "function": "text_panel",
       "widget": "ComboBox::from_id_salt",
       "label": "text-destination",
@@ -10212,9 +10296,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "7eb3f924eb4b59",
+      "id": "f52c20eb5bd429",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 699,
+      "line": 733,
       "function": "text_panel",
       "widget": "selectable_label",
       "label": "{}{}",
@@ -10226,9 +10310,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "9a853243cb8f9f",
+      "id": "a23077fdee7b45",
       "file": "apps/editor/src/ui/text_ui.rs",
-      "line": 711,
+      "line": 745,
       "function": "text_panel",
       "widget": "button",
       "label": "Switch to Setup",
@@ -11500,9 +11584,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "4598465af4a6b2",
+      "id": "2b7e287af8a28c",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 544,
+      "line": 545,
       "function": "transform_properties",
       "widget": "button",
       "label": "(context-dependent label)",
@@ -11514,9 +11598,107 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "4a27b2f089a0b4",
+      "id": "80322b4d9e2d93",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 552,
+      "line": 577,
+      "function": "transform_properties",
+      "widget": "DragValue::new",
+      "label": "X ",
+      "dynamic": true,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "be398d839efdf1",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 583,
+      "function": "transform_properties",
+      "widget": "DragValue::new",
+      "label": "Y ",
+      "dynamic": true,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "aaa9bbd142d89b",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 613,
+      "function": "transform_properties",
+      "widget": "DragValue::new",
+      "label": "(context-dependent label)",
+      "dynamic": true,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "9dcf609f5af444",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 649,
+      "function": "transform_properties",
+      "widget": "DragValue::new",
+      "label": "X ",
+      "dynamic": true,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "7b501847be60cf",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 658,
+      "function": "transform_properties",
+      "widget": "DragValue::new",
+      "label": "Y ",
+      "dynamic": true,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "ad29162192d0eb",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 686,
+      "function": "transform_properties",
+      "widget": "button",
+      "label": "Key transforms here",
+      "dynamic": false,
+      "page": "layer-transforms",
+      "explanation": "Insert LayerPosition, LayerRotation and LayerScale keys at the current frame; existing outgoing interpolation is preserved.",
+      "default": "Available in Animate",
+      "range": "Explicit button",
+      "coverage": "authored-option"
+    },
+    {
+      "id": "09df2f206f6979",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 708,
+      "function": "transform_properties",
+      "widget": "collapsing",
+      "label": "Transform options",
+      "dynamic": false,
+      "page": "layer-transforms",
+      "explanation": null,
+      "default": null,
+      "range": null,
+      "coverage": "workflow-context"
+    },
+    {
+      "id": "4dca3b6d04dbde",
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "line": 712,
       "function": "transform_properties",
       "widget": "selectable_value",
       "label": "Local",
@@ -11528,9 +11710,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "f0eeef2b996f39",
+      "id": "f2301fcd367f75",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 553,
+      "line": 713,
       "function": "transform_properties",
       "widget": "selectable_value",
       "label": "World",
@@ -11542,9 +11724,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "5ba626354cd0e8",
+      "id": "c8c536d81da780",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 561,
+      "line": 721,
       "function": "transform_properties",
       "widget": "selectable_label",
       "label": "(context-dependent label)",
@@ -11556,79 +11738,9 @@
       "coverage": "workflow-context"
     },
     {
-      "id": "0b7414a539a14d",
+      "id": "71a853d09bd93e",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 599,
-      "function": "transform_properties",
-      "widget": "DragValue::new",
-      "label": "X ",
-      "dynamic": true,
-      "page": "layer-transforms",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "e21c29f2656e0b",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 605,
-      "function": "transform_properties",
-      "widget": "DragValue::new",
-      "label": "Y ",
-      "dynamic": true,
-      "page": "layer-transforms",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "4b6e44714e78af",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 635,
-      "function": "transform_properties",
-      "widget": "DragValue::new",
-      "label": "(context-dependent label)",
-      "dynamic": true,
-      "page": "layer-transforms",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "1ee241de0f5d15",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 671,
-      "function": "transform_properties",
-      "widget": "DragValue::new",
-      "label": "X ",
-      "dynamic": true,
-      "page": "layer-transforms",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "0d0bd15aad1825",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 680,
-      "function": "transform_properties",
-      "widget": "DragValue::new",
-      "label": "Y ",
-      "dynamic": true,
-      "page": "layer-transforms",
-      "explanation": null,
-      "default": null,
-      "range": null,
-      "coverage": "workflow-context"
-    },
-    {
-      "id": "95fb277d24b16f",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 705,
+      "line": 733,
       "function": "transform_properties",
       "widget": "checkbox",
       "label": "Uniform scale / Shift",
@@ -11640,9 +11752,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "26bf9212280326",
+      "id": "0bc7d2e6e3c257",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 709,
+      "line": 735,
       "function": "transform_properties",
       "widget": "checkbox",
       "label": "Snap",
@@ -11654,9 +11766,9 @@
       "coverage": "authored-option"
     },
     {
-      "id": "94f5f447f17314",
+      "id": "2b256de3666ce9",
       "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 711,
+      "line": 738,
       "function": "transform_properties",
       "widget": "DragValue::new",
       "label": "Grid ",
@@ -11665,20 +11777,6 @@
       "explanation": "Movement snap interval.",
       "default": "10 px",
       "range": "0.1\u20131000 px",
-      "coverage": "authored-option"
-    },
-    {
-      "id": "ab6f2aa6d7efb6",
-      "file": "apps/editor/src/ui/transform_ui.rs",
-      "line": 719,
-      "function": "transform_properties",
-      "widget": "button",
-      "label": "Key transforms here",
-      "dynamic": false,
-      "page": "layer-transforms",
-      "explanation": "Insert LayerPosition, LayerRotation and LayerScale keys at the current frame; existing outgoing interpolation is preserved.",
-      "default": "Available in Animate",
-      "range": "Explicit button",
       "coverage": "authored-option"
     },
     {

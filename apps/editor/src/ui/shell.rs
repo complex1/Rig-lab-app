@@ -651,6 +651,7 @@ impl Lab {
     }
     pub(super) fn interface_guide(&mut self, ctx: &egui::Context) {
         if self.desktop.enabled {
+            self.command_picker(ctx);
             if self.workspace.guide {
                 self.desktop_help(ctx);
             }

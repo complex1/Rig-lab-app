@@ -36,7 +36,7 @@ export default [
         "layer": "New artwork group",
         "tool": "Rectangle",
         "action": "Draw a simple filled shape, then read Skeletal basics before adding a rig.",
-        "values": "Enable Auto-fill; keep a visible stroke.",
+        "values": "Enable Fill; keep a visible stroke.",
         "expected": "You have one visible piece of source artwork.",
         "verify": "Select it in Layers and inspect its bounds.",
         "fix": "If a blank exposure is selected, create a cell or select a normal group.",
@@ -194,7 +194,8 @@ export default [
       "The tool palette stays on the left. Every other panel can join the Upper right, Lower right or Bottom tab group, float or hide. Selecting a tab reveals its content. Window menu entries reopen or reveal their panels.",
       "Panel sizes belong to the workspace, independently of the selected tool and project. Changing tools preserves container sizes; opening Motion Graph preserves the bottom height. Content scrolls within its assigned panel.",
       "Resizing the window or docks preserves the established canvas scale, zoom and pan. Fit Canvas (Home, or Fit in the context bar) explicitly fits and centers the current available canvas. Each open document restores its own view.",
-      "Window → Workspace layouts offers Standard, Drawing, Rigging, Animation and Delivery presets. A preset changes panel arrangement and sizes while preserving Setup/Animate, current frame, active tool and authored data."
+      "Window → Workspace layouts offers Standard, Drawing, Rigging, Animation and Delivery presets. A preset changes panel arrangement and sizes while preserving Setup/Animate, current frame, active tool and authored data.",
+      "Press F1 to see Keyboard Shortcuts. Press Command+/ or use Help → Find a Command to search by command or tool name. The command finder shows the assigned key and explains unavailable commands."
     ],
     "options": [
       {
@@ -852,7 +853,7 @@ export default [
         "title": "Build the face silhouette",
         "layer": "Face group",
         "tool": "Draw Shape / Ellipse",
-        "action": "Enable Auto-fill, choose a skin color and drag an ellipse.",
+        "action": "Enable Fill, choose a skin color and drag an ellipse.",
         "values": "Use a larger vertical ellipse for the head.",
         "expected": "The head is a distinct vector shape.",
         "verify": "Q selects the head and Style displays its paints.",
@@ -864,7 +865,7 @@ export default [
         "layer": "Face group",
         "tool": "Pen Path",
         "action": "Draw a short three-point mouth and finish with Enter.",
-        "values": "Auto-fill Off; Auto-stroke On; width 4 px; Smooth On.",
+        "values": "Fill Off; Stroke On; width 4 px; Smooth On.",
         "expected": "A separate curve appears.",
         "verify": "T in Setup reveals square anchors and circular handles.",
         "fix": "Select the mouth Path row rather than the Face group.",
@@ -938,7 +939,7 @@ export default [
     "location": "Tools → Fill → Select Shape",
     "mode": "Setup or Animate",
     "shortcuts": [
-      "Q"
+      "V, or Q"
     ],
     "supports": [
       "Vector paths",
@@ -1581,7 +1582,8 @@ export default [
       "Enter/Return: finish",
       "Backspace/Delete: remove last draft point",
       "Escape: cancel",
-      "Double-click: finish"
+      "Double-click: finish",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "New vector shapes inside groups or exposed drawing cells"
@@ -1597,13 +1599,13 @@ export default [
     ],
     "options": [
       {
-        "name": "Auto-fill / Fill",
+        "name": "Fill",
         "default": "Off",
         "range": "On / Off",
         "effect": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill."
       },
       {
-        "name": "Auto-stroke / Stroke",
+        "name": "Stroke",
         "default": "On",
         "range": "On / Off",
         "effect": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1."
@@ -1684,7 +1686,7 @@ export default [
         "title": "Set the mouth style",
         "layer": "Face group",
         "tool": "Pen Path",
-        "action": "Press A, turn Auto-fill Off and Auto-stroke On.",
+        "action": "Press A, turn Fill Off and Stroke On.",
         "values": "Width 4 px; Smooth On; Closed Off.",
         "expected": "The next path will be a visible open curve.",
         "verify": "The Style colors and context bar show the intended settings.",
@@ -1768,7 +1770,8 @@ export default [
     "mode": "Current drawing destination/exposure; Setup recommended for source design",
     "shortcuts": [
       "F",
-      "Escape: cancel current stroke"
+      "Escape: cancel current stroke",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "New vector Paths in groups or exposed cells"
@@ -1783,13 +1786,13 @@ export default [
     ],
     "options": [
       {
-        "name": "Auto-fill / Fill",
+        "name": "Fill",
         "default": "Off",
         "range": "On / Off",
         "effect": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill."
       },
       {
-        "name": "Auto-stroke / Stroke",
+        "name": "Stroke",
         "default": "On",
         "range": "On / Off",
         "effect": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1."
@@ -1855,7 +1858,7 @@ export default [
         "layer": "Face group",
         "tool": "Freehand",
         "action": "Press F and configure a dark stroke.",
-        "values": "Auto-fill Off; Auto-stroke On; width 4 px; Smooth On.",
+        "values": "Fill Off; Stroke On; width 4 px; Smooth On.",
         "expected": "The tool is ready for a uniform line.",
         "verify": "Context bar says Freehand.",
         "fix": "Finish any preceding Pen draft.",
@@ -1932,8 +1935,9 @@ export default [
     "location": "Tools → Draw → Pressure Ink",
     "mode": "Current vector drawing destination/exposure",
     "shortcuts": [
-      "No dedicated activation key",
-      "Escape: cancel"
+      "I (B also works when a paint layer is not selected)",
+      "Escape: cancel",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "New filled vector Paths"
@@ -2124,7 +2128,8 @@ export default [
       "S",
       "Shift: square",
       "Alt/Option: from center",
-      "Escape: cancel"
+      "Escape: cancel",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "New vector Paths in groups/cells"
@@ -2139,13 +2144,13 @@ export default [
     ],
     "options": [
       {
-        "name": "Auto-fill / Fill",
+        "name": "Fill",
         "default": "Off",
         "range": "On / Off",
         "effect": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill."
       },
       {
-        "name": "Auto-stroke / Stroke",
+        "name": "Stroke",
         "default": "On",
         "range": "On / Off",
         "effect": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1."
@@ -2219,7 +2224,7 @@ export default [
         "layer": "Character group",
         "tool": "Draw Shape / Rectangle",
         "action": "Select the destination group and choose Rectangle.",
-        "values": "Auto-fill On; Auto-stroke On; width 4 px.",
+        "values": "Fill On; Stroke On; width 4 px.",
         "expected": "The tool is ready with visible paints.",
         "verify": "The context bar identifies the correct primitive.",
         "fix": "Choose a normal group or an exposed cell.",
@@ -2296,10 +2301,11 @@ export default [
     "location": "Tools → Draw → Draw Shape / Ellipse",
     "mode": "Current vector drawing destination/exposed cell",
     "shortcuts": [
-      "No dedicated activation key",
+      "O",
       "Shift: circle",
       "Alt/Option: from center",
-      "Escape: cancel"
+      "Escape: cancel",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "New vector Paths in groups/cells"
@@ -2314,13 +2320,13 @@ export default [
     ],
     "options": [
       {
-        "name": "Auto-fill / Fill",
+        "name": "Fill",
         "default": "Off",
         "range": "On / Off",
         "effect": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill."
       },
       {
-        "name": "Auto-stroke / Stroke",
+        "name": "Stroke",
         "default": "On",
         "range": "On / Off",
         "effect": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1."
@@ -2394,7 +2400,7 @@ export default [
         "layer": "Character group",
         "tool": "Draw Shape / Ellipse",
         "action": "Select the destination group and choose Ellipse.",
-        "values": "Auto-fill On; Auto-stroke On; width 4 px.",
+        "values": "Fill On; Stroke On; width 4 px.",
         "expected": "The tool is ready with visible paints.",
         "verify": "The context bar identifies the correct primitive.",
         "fix": "Choose a normal group or an exposed cell.",
@@ -2471,8 +2477,9 @@ export default [
     "location": "Tools → Draw → Raster Paint",
     "mode": "Setup source painting",
     "shortcuts": [
-      "No dedicated activation key",
-      "Escape: cancel pending stroke"
+      "B with a paint layer selected",
+      "Escape: cancel pending stroke",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "Content::Raster paint layers"
@@ -2484,7 +2491,8 @@ export default [
     ],
     "intro": [
       "Raster Paint edits a tiled pixel surface rather than vector points. A stroke preview commits on release as one undoable tile update; Escape cancels it. Grain and Canvas textures are deterministic procedural patterns.",
-      "Pixel edits affect every frame that reuses this source. Animate the finished layer or create a separate paint layer for different artwork; the raster brush does not create frame-by-frame painted cels."
+      "Pixel edits affect every frame that reuses this source. Animate the finished layer or create a separate paint layer for different artwork; the raster brush does not create frame-by-frame painted cels.",
+      "Choose Raster Paint and use New paint layer above the canvas when no paint layer is selected. The app creates a layer and makes it the paint target. Use Paint layer options for layer management."
     ],
     "options": [
       {
@@ -2560,7 +2568,7 @@ export default [
         "effect": "Size for the next paint layer. Project raster capacity is 64 MiB. New layers start at their destination group origin."
       },
       {
-        "name": "Rig this paint layer with a mesh",
+        "name": "Edit mesh…",
         "default": "No mesh required",
         "range": "Button",
         "effect": "Open raster mesh controls; source painting and mesh posing are different operations."
@@ -2684,8 +2692,9 @@ export default [
     "location": "Tools → Draw → Raster Eraser",
     "mode": "Setup source painting",
     "shortcuts": [
-      "No dedicated activation key",
-      "Escape: cancel pending stroke"
+      "E",
+      "Escape: cancel pending stroke",
+      "[ / ]: decrease / increase the active size"
     ],
     "supports": [
       "Content::Raster paint layers"
@@ -2773,7 +2782,7 @@ export default [
         "effect": "Size for the next paint layer. Project raster capacity is 64 MiB. New layers start at their destination group origin."
       },
       {
-        "name": "Rig this paint layer with a mesh",
+        "name": "Edit mesh…",
         "default": "No mesh required",
         "range": "Button",
         "effect": "Open raster mesh controls; source painting and mesh posing are different operations."
@@ -3181,7 +3190,7 @@ export default [
     "location": "Tools → Layer → Move Layer",
     "mode": "Setup: rest matrix; Animate: supported transform keys",
     "shortcuts": [
-      "No dedicated activation key",
+      "M",
       "Shift constrains free movement to the stronger X/Y direction.",
       "Ctrl: temporary snapping",
       "Escape: cancel active gesture"
@@ -3388,7 +3397,7 @@ export default [
     "location": "Tools → Layer → Rotate Layer",
     "mode": "Setup: rest matrix; Animate: supported transform keys",
     "shortcuts": [
-      "No dedicated activation key",
+      "R",
       "Shift or Ctrl snaps the drag angle to 15° increments.",
       "Ctrl: temporary snapping",
       "Escape: cancel active gesture"
@@ -3595,7 +3604,7 @@ export default [
     "location": "Tools → Layer → Scale Layer",
     "mode": "Setup: rest matrix; Animate: supported transform keys",
     "shortcuts": [
-      "No dedicated activation key",
+      "X",
       "Uniform scale starts On; Shift also keeps proportions. Ctrl snaps factors to 10% increments.",
       "Ctrl: temporary snapping",
       "Escape: cancel active gesture"
@@ -3802,7 +3811,7 @@ export default [
     "location": "Tools → Layer → Insert Text; Style / Properties",
     "mode": "Setup for creation and content editing; Animate for whole-layer transforms",
     "shortcuts": [
-      "No dedicated activation key",
+      "Y",
       "Escape: cancel text draft",
       "Enter inside the text field: new line"
     ],
@@ -3816,7 +3825,8 @@ export default [
     ],
     "intro": [
       "Click the canvas to place a text preview, edit its content in Style, and choose Finish. Projects store text source, glyph outlines and font fingerprints; saved outlines render even when the original local font is unavailable.",
-      "Whole text layers can move, rotate and animate. Convert to outlines before editing individual points or using weighted vector rigging; conversion removes text editability but Undo restores it."
+      "Whole text layers can move, rotate and animate. Convert to outlines before editing individual points or using weighted vector rigging; conversion removes text editability but Undo restores it.",
+      "Press Y and click the canvas to place text. Properties opens and focuses the text field so you can type immediately. For existing text, select the layer and choose Edit text."
     ],
     "options": [
       {
@@ -4017,6 +4027,7 @@ export default [
     "location": "Tools → Workspace → Pan Workspace",
     "mode": "Setup or Animate; view-only",
     "shortcuts": [
+      "H",
       "Right-drag with any tool",
       "Space-drag: temporary pan",
       "Home: Fit Canvas"
@@ -4130,6 +4141,7 @@ export default [
     "location": "Tools → Workspace → Zoom Workspace",
     "mode": "Setup or Animate; view-only",
     "shortcuts": [
+      "Z",
       "Shift+right-drag with any tool",
       "Space-drag: temporary pan",
       "Home: Fit Canvas"
@@ -5380,7 +5392,7 @@ export default [
         "title": "Draw the ball",
         "layer": "Document root or a normal group",
         "tool": "Draw Shape / Ellipse",
-        "action": "Activate Ellipse, enable Auto-fill and drag with Shift.",
+        "action": "Activate Ellipse, enable Fill and drag with Shift.",
         "values": "A roughly 100 px circle near the left side.",
         "expected": "A filled vector Path is created.",
         "verify": "Its row and selection bounds are visible.",
@@ -5476,13 +5488,13 @@ export default [
     ],
     "options": [
       {
-        "name": "Auto-fill / Fill",
+        "name": "Fill",
         "default": "Off",
         "range": "On / Off",
         "effect": "Create a fill on new artwork. Fill color initially uses RGBA 0.95, 0.48, 0.24, 1; a saved style can supply a different fill."
       },
       {
-        "name": "Auto-stroke / Stroke",
+        "name": "Stroke",
         "default": "On",
         "range": "On / Off",
         "effect": "Create an outline. Initial stroke RGBA is 0.16, 0.35, 0.32, 1."
@@ -5554,7 +5566,7 @@ export default [
         "title": "Set a clean drawing style",
         "layer": "Character group",
         "tool": "Rectangle",
-        "action": "Set Auto-fill On, choose a body color and enable Stroke.",
+        "action": "Set Fill On, choose a body color and enable Stroke.",
         "values": "Stroke width 4 px.",
         "expected": "New shapes use the intended paints.",
         "verify": "Draw one shape and inspect it with Q.",
@@ -6078,7 +6090,7 @@ export default [
     "chapter": "layers",
     "difficulty": "Beginner",
     "minutes": 9,
-    "location": "Layer tools; Window → Layer Settings → Layer transform",
+    "location": "Layer tools and Properties → Transform",
     "mode": "Setup and Animate",
     "shortcuts": [],
     "supports": [
@@ -7150,9 +7162,9 @@ export default [
       {
         "title": "Control locations",
         "paragraphs": [
-          "Ordinary drawing: Auto-fill, Auto-stroke and width above the canvas; solid colors, Smooth, Closed and saved styles in Style. Pressure Ink: Size/Pressure/color above; response/taper/smoothing in its advanced disclosure. Raster: target/presets and detailed brush controls in Style.",
-          "Points: Handles and Auto snap above; Options contains follow/grid/IDs; Topology is disclosed in properties. Bones: selected bone above and IK checkbox in Animate; rest/pose/limits depend on mode. Transform details are in Layer Settings → Layer transform.",
-          "Specialized windows retain deeper controls: Actions, Characters, Deformation, Camera / 3D, Effects, Library, Audio / Recording, Tracking, Delivery and Output settings."
+          "The drawing bar above the canvas holds Fill and Stroke swatches and width for vector paths. Pressure Ink, Raster Paint and Raster Eraser show size and Pressure. Brush color appears for painting tools. Press [ or ] to change size while drawing is idle.",
+          "Properties follows the active tool or selection. Path options, saved styles, brush presets and advanced brush behavior are grouped there. Select a shape to see its appearance or choose a transform tool to see position, rotation and scale. Transform options contains axes, pivot and snapping.",
+          "Layer Settings contains visibility, locking, parenting and optional animation or compositing sections. The Actions panel groups reusable actions and placed clips in separate views."
         ]
       },
       {
@@ -7164,8 +7176,8 @@ export default [
       {
         "title": "The live keyboard boundary",
         "paragraphs": [
-          "The current tool-letter registry is Q Select Shape, T Edit Points, A Pen Path, F Freehand, S Rectangle and P Vector Region Fill. Other tool activation uses the palette. Historical retained button labels such as W for weights or A for points are not additional current bindings.",
-          "Typing fields keep letter keys. Modal dialogs and panel-specific focus can take precedence. Help → Keyboard Shortcuts lists registered commands; the academy shortcut reference also includes canvas and focused-panel gestures."
+          "Select with V or Q. Press B for the brush, I for Pressure Ink, E for Raster Eraser, A for Pen Path, F for Freehand, S for Rectangle, O for Ellipse, T for Edit Points, and Y for Text. M, R and X move, rotate and scale a selected layer.",
+          "Press F1 for Keyboard Shortcuts, or Command+/ for Find a Command. Typing fields and focused editors keep their own keys."
         ]
       }
     ],

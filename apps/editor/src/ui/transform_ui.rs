@@ -535,41 +535,19 @@ impl Lab {
             design::hint(ui, "Choose a visible artwork layer or group to transform.");
             return;
         };
-        ui.horizontal(|ui| {
-            for (tool, icon, label) in [
-                (Tool::Move, design::Icon::Move, "Move"),
-                (Tool::Rotate, design::Icon::Rotate, "Rotate"),
-                (Tool::Scale, design::Icon::Scale, "Scale"),
-            ] {
-                if design::button(ui, icon, label, self.tool == tool).clicked() {
-                    self.choose_transform_tool(tool);
+        if !self.desktop.enabled || !is_transform(self.tool) {
+            ui.horizontal(|ui| {
+                for (tool, icon, label) in [
+                    (Tool::Move, design::Icon::Move, "Move"),
+                    (Tool::Rotate, design::Icon::Rotate, "Rotate"),
+                    (Tool::Scale, design::Icon::Scale, "Scale"),
+                ] {
+                    if design::button(ui, icon, label, self.tool == tool).clicked() {
+                        self.choose_transform_tool(tool);
+                    }
                 }
-            }
-        });
-        ui.horizontal(|ui| {
-            ui.label("Axes");
-            let before = self.transform_ui.space;
-            ui.selectable_value(&mut self.transform_ui.space, Space::Local, "Local");
-            ui.selectable_value(&mut self.transform_ui.space, Space::World, "World");
-            if before != self.transform_ui.space {
-                self.finish_transform();
-            }
-        });
-        ui.horizontal_wrapped(|ui| {
-            ui.label("Pivot");
-            for (value, label) in [(Pivot::Center, "Center"), (Pivot::Origin, "Origin")] {
-                if ui
-                    .selectable_label(self.transform_ui.pivot == value, label)
-                    .clicked()
-                {
-                    self.finish_transform();
-                    self.transform_ui.pivot = value;
-                }
-            }
-            if matches!(self.transform_ui.pivot, Pivot::Custom(_)) {
-                ui.label(RichText::new("Custom").color(ACCENT));
-            }
-        });
+            });
+        }
         let reason = snapshot.edit_reason(&self.document);
         if let Some(reason) = &reason {
             design::hint(ui, reason);
@@ -702,19 +680,8 @@ impl Lab {
                             None,
                         );
                     });
-                    ui.checkbox(&mut self.transform_ui.aspect, "Uniform scale / Shift");
                 },
             );
-            ui.horizontal(|ui| {
-                ui.checkbox(&mut self.transform_ui.snap, "Snap");
-                ui.add(
-                    egui::DragValue::new(&mut self.transform_ui.grid)
-                        .prefix("Grid ")
-                        .suffix(" px")
-                        .range(0.1..=1000.)
-                        .speed(1.),
-                );
-            });
             if !self.setup
                 && design::button(ui, design::Icon::Key, "Key transforms here", false).clicked()
             {
@@ -737,6 +704,44 @@ impl Lab {
                     self.edit("Key layer transforms", Edit::Batch(edits));
                 }
             }
+        });
+        ui.collapsing("Transform options", |ui| {
+            ui.horizontal(|ui| {
+                ui.label("Axes");
+                let before = self.transform_ui.space;
+                ui.selectable_value(&mut self.transform_ui.space, Space::Local, "Local");
+                ui.selectable_value(&mut self.transform_ui.space, Space::World, "World");
+                if before != self.transform_ui.space {
+                    self.finish_transform();
+                }
+            });
+            ui.horizontal_wrapped(|ui| {
+                ui.label("Pivot");
+                for (value, label) in [(Pivot::Center, "Center"), (Pivot::Origin, "Origin")] {
+                    if ui
+                        .selectable_label(self.transform_ui.pivot == value, label)
+                        .clicked()
+                    {
+                        self.finish_transform();
+                        self.transform_ui.pivot = value;
+                    }
+                }
+                if matches!(self.transform_ui.pivot, Pivot::Custom(_)) {
+                    ui.label(RichText::new("Custom").color(ACCENT));
+                }
+            });
+            ui.checkbox(&mut self.transform_ui.aspect, "Uniform scale / Shift");
+            ui.horizontal(|ui| {
+                ui.checkbox(&mut self.transform_ui.snap, "Snap");
+                ui.add_enabled(
+                    self.transform_ui.snap,
+                    egui::DragValue::new(&mut self.transform_ui.grid)
+                        .prefix("Grid ")
+                        .suffix(" px")
+                        .range(0.1..=1000.)
+                        .speed(1.),
+                );
+            });
         });
         design::hint(
             ui,

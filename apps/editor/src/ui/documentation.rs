@@ -123,6 +123,7 @@ impl Lab {
                 .copied()
         });
         self.controls_tab = match view {
+            "actions" => 0,
             "correctives" => 1,
             "mesh" => 2,
             "switches" => 4,

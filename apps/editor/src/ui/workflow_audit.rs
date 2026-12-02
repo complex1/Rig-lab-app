@@ -79,6 +79,7 @@ fn tick(lab: &mut Lab, ctx: &egui::Context, t: &mut f64, events: Vec<egui::Event
                 lab.desktop_navigation_input(ui, &r);
             });
             lab.desktop_floating(ctx);
+            lab.command_picker(ctx);
         },
     );
     output.textures_delta.clear();
@@ -107,6 +108,16 @@ fn pointer(
     tick(lab, ctx, t, events);
 }
 fn key(lab: &mut Lab, ctx: &egui::Context, t: &mut f64, key: egui::Key, pressed: bool) {
+    shortcut(lab, ctx, t, key, egui::Modifiers::NONE, pressed);
+}
+fn shortcut(
+    lab: &mut Lab,
+    ctx: &egui::Context,
+    t: &mut f64,
+    key: egui::Key,
+    modifiers: egui::Modifiers,
+    pressed: bool,
+) {
     tick(
         lab,
         ctx,
@@ -116,7 +127,7 @@ fn key(lab: &mut Lab, ctx: &egui::Context, t: &mut f64, key: egui::Key, pressed:
             physical_key: None,
             pressed,
             repeat: false,
-            modifiers: egui::Modifiers::NONE,
+            modifiers,
         }],
     );
 }
@@ -269,6 +280,94 @@ impl Lab {
             pass(
                 "synthetic-palette-click-activates-existing-drawing-controller-without-navigation",
             );
+            let width = self.art.width;
+            key(self, &ctx, &mut t, egui::Key::CloseBracket, true);
+            key(self, &ctx, &mut t, egui::Key::CloseBracket, false);
+            ensure!(
+                self.art.width > width,
+                "Bracket did not grow the freehand stroke"
+            );
+            key(self, &ctx, &mut t, egui::Key::OpenBracket, true);
+            key(self, &ctx, &mut t, egui::Key::OpenBracket, false);
+            ensure!(
+                self.art.width == width,
+                "Bracket did not shrink the freehand stroke"
+            );
+            shortcut(
+                self,
+                &ctx,
+                &mut t,
+                egui::Key::V,
+                egui::Modifiers::SHIFT,
+                true,
+            );
+            shortcut(
+                self,
+                &ctx,
+                &mut t,
+                egui::Key::V,
+                egui::Modifiers::SHIFT,
+                false,
+            );
+            ensure!(
+                self.current_desktop_tool() == ToolId::Freehand,
+                "Shift+V fired bare V"
+            );
+            key(self, &ctx, &mut t, egui::Key::B, true);
+            key(self, &ctx, &mut t, egui::Key::B, false);
+            ensure!(
+                self.current_desktop_tool() == ToolId::Ink,
+                "B did not select vector ink"
+            );
+            key(self, &ctx, &mut t, egui::Key::V, true);
+            key(self, &ctx, &mut t, egui::Key::V, false);
+            ensure!(
+                self.current_desktop_tool() == ToolId::SelectShape
+                    && self.document == source
+                    && self.history.undo_len() == 0,
+                "Drawing shortcuts authored artwork or failed to select"
+            );
+            pass(
+                "bare-tool-and-bracket-shortcuts-follow-the-current-tool-and-ignore-other-modifiers",
+            );
+            shortcut(
+                self,
+                &ctx,
+                &mut t,
+                egui::Key::Slash,
+                egui::Modifiers::COMMAND,
+                true,
+            );
+            shortcut(
+                self,
+                &ctx,
+                &mut t,
+                egui::Key::Slash,
+                egui::Modifiers::COMMAND,
+                false,
+            );
+            ensure!(
+                self.desktop.command_query.is_some(),
+                "Command picker did not open"
+            );
+            tick(
+                self,
+                &ctx,
+                &mut t,
+                vec![egui::Event::Text("freehand".into())],
+            );
+            ensure!(
+                self.desktop.command_query.as_deref() == Some("freehand"),
+                "Command search did not receive text"
+            );
+            key(self, &ctx, &mut t, egui::Key::Enter, true);
+            key(self, &ctx, &mut t, egui::Key::Enter, false);
+            ensure!(
+                self.desktop.command_query.is_none()
+                    && self.current_desktop_tool() == ToolId::Freehand,
+                "Command search did not run the matching tool"
+            );
+            pass("command-picker-opens-by-shortcut-and-runs-a-searched-tool-with-enter");
             self.setup = false;
             ensure!(
                 !self.activate_desktop_tool(ToolId::EditPoints) && self.document == source,
@@ -449,6 +548,23 @@ impl Lab {
             ensure!(self.playing, "Space tap did not start playback");
             self.playing = false;
             pass("space-tap-toggles-playback-through-shared-command");
+            self.art.sheet.open = true;
+            self.art.sheet.focused = true;
+            self.setup = true;
+            key(self, &ctx, &mut t, egui::Key::Space, true);
+            ensure!(
+                !self.playing && self.setup,
+                "Exposure sheet toggled before Space release"
+            );
+            key(self, &ctx, &mut t, egui::Key::Space, false);
+            ensure!(
+                self.playing && !self.setup,
+                "Exposure sheet did not start playback"
+            );
+            self.playing = false;
+            self.art.sheet.open = false;
+            self.art.sheet.focused = false;
+            pass("focused-exposure-sheet-toggles-playback-once-on-space-release");
             self.invoke_command(Command::ResetLayout, &ctx);
             ensure!(
                 self.workspace.prefs.desktop.valid()

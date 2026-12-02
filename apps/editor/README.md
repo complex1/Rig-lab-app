@@ -1,4 +1,6 @@
-Current interface: **0.31.0 W1**. See the [persistent workspace guide](../../docs/ui/persistent-workspace.md) and [refactoring checklist](../../docs/refactoring/checklist.md). Earlier page-based navigation in the historical notes below now maps to named panels in the Window menu. The engine/document format stays at schema 20/container 2.
+Version **0.34.0** adds direct drawing keys, bracket sizing, a searchable command finder, a simpler Properties panel and separate views for reusable actions and placed clips. Press **F1** for shortcuts or **Command+/** to find a tool or command. [Workspace manual](../../academy-website/dist/manual/workspace.html).
+
+The persistent workspace was introduced in **0.31.0 W1**. See the [persistent workspace guide](../../docs/ui/persistent-workspace.md) and [refactoring checklist](../../docs/refactoring/checklist.md). Earlier page-based navigation in the historical notes below now maps to named panels in the Window menu. The engine/document format stays at schema 20/container 2.
 
 Version **0.33.0 (W2)** adds tabbed dock groups for all feature panels, stable canvas scale during resizing, Standard/Drawing/Rigging/Animation/Delivery layouts, named saved layouts and offscreen floating-window recovery. Choose **Window → Workspace layouts**, drag a tab or resize handle, and use **Fit / Home** to refit deliberately. [Workspace guide](../../docs/ui/stable-layout.md).
 

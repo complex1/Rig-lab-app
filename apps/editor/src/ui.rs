@@ -194,8 +194,6 @@ pub struct Lab {
     art: art_ui::DrawingUi,
     tablet: crate::tablet::TabletInput,
     controls_tab: usize,
-    control_name: String,
-    capture_all: bool,
     selected_action: Option<Id>,
     selected_clip: Option<Id>,
     selected_corrective: Option<Id>,
@@ -470,13 +468,6 @@ impl Lab {
             selected_bone,
             show_controls: controls,
             controls_tab: control_tab.min(4),
-            control_name: document
-                .controls
-                .actions
-                .values()
-                .next()
-                .map_or("New action".into(), |a| a.name.clone()),
-            capture_all: false,
             selected_action: document.controls.actions.keys().next().copied(),
             selected_clip: document.controls.clips.keys().next().copied(),
             selected_corrective: document.controls.correctives.keys().next().copied(),
@@ -1169,9 +1160,10 @@ impl Lab {
         if self.selected.is_some() && ui.button("Layer effects…").clicked() {
             self.navigate(Workspace::Scene, workspace::Page::Effects, false);
         }
-        if let Some(node) = self
-            .selected
-            .filter(|id| self.document.artwork.texts.contains_key(id))
+        if !self.desktop.enabled
+            && let Some(node) = self
+                .selected
+                .filter(|id| self.document.artwork.texts.contains_key(id))
         {
             self.text_summary(ui, node);
             ui.separator();
@@ -1185,7 +1177,7 @@ impl Lab {
                 ),
             );
         }
-        if self.tool == Tool::Points && self.setup {
+        if !self.desktop.enabled && self.tool == Tool::Points && self.setup {
             self.point_inspector(ui);
             ui.separator();
         }
@@ -1198,11 +1190,11 @@ impl Lab {
                 "Select a layer on the canvas or in Layers. Its editable properties appear here.",
             );
         }
-        if self.rig_tab {
+        if self.rig_tab && !self.desktop.enabled {
             self.rig_inspector(ui);
             ui.separator();
         }
-        if !self.rig_tab
+        if (!self.rig_tab || self.desktop.enabled)
             && let Some(node) = self.selected.and_then(|id| {
                 if self.setup {
                     self.document.root.find(id).cloned()
@@ -1217,12 +1209,16 @@ impl Lab {
             let editable = !self.document.effective_locked(node.id);
             design::section(ui, "Selected layer");
             let mut name = node.name.clone();
-            ui.add_enabled_ui(editable, |ui| {
-                self.text_edit(ui, "Rename layer", &mut name, |name| Edit::RenameLayer {
-                    node: node.id,
-                    name,
-                })
-            });
+            if self.desktop.enabled {
+                ui.strong(&node.name);
+            } else {
+                ui.add_enabled_ui(editable, |ui| {
+                    self.text_edit(ui, "Rename layer", &mut name, |name| Edit::RenameLayer {
+                        node: node.id,
+                        name,
+                    })
+                });
+            }
             let (mut visible, mut locked) = (
                 self.layer_visibility_value(node.id).unwrap_or(node.visible),
                 node.locked,
@@ -1250,8 +1246,8 @@ impl Lab {
                 }
             });
             if self.setup && editable {
-                egui::CollapsingHeader::new("Transform and parent")
-                    .default_open(true)
+                egui::CollapsingHeader::new("Parent group")
+                    .default_open(!self.desktop.enabled)
                     .show(ui, |ui| {
                         let old = self.document.parent_of(node.id).map(|p| p.0);
                         let mut parent = old;
@@ -1296,87 +1292,101 @@ impl Lab {
                         }
                     });
             }
-            self.transform_properties(ui, node.id);
-            match node.content {
-                Content::Path { geometry, fill, .. } => {
-                    ui.label(
-                        RichText::new(format!(
-                            "{} editable points",
-                            self.document.geometries[&geometry].points.len()
-                        ))
-                        .small()
-                        .color(MUTED),
-                    );
-                    if let Some(Paint::Solid(mut color)) = fill {
-                        let r = ui
-                            .add_enabled_ui(editable, |ui| {
-                                ui.color_edit_button_rgba_unmultiplied(&mut color)
-                            })
-                            .inner;
-                        if r.changed() {
-                            if self.history.transaction_label() != Some("Change fill") {
-                                self.begin("Change fill");
+            if !self.desktop.enabled {
+                self.transform_properties(ui, node.id);
+            } else if self.document.artwork.texts.contains_key(&node.id) {
+                ui.collapsing("Text details", |ui| self.text_summary(ui, node.id));
+            }
+            if !self.desktop.enabled {
+                match node.content {
+                    Content::Path { geometry, fill, .. } => {
+                        ui.label(
+                            RichText::new(format!(
+                                "{} editable points",
+                                self.document.geometries[&geometry].points.len()
+                            ))
+                            .small()
+                            .color(MUTED),
+                        );
+                        if let Some(Paint::Solid(mut color)) = fill {
+                            let r = ui
+                                .add_enabled_ui(editable, |ui| {
+                                    ui.color_edit_button_rgba_unmultiplied(&mut color)
+                                })
+                                .inner;
+                            if r.changed() {
+                                if self.history.transaction_label() != Some("Change fill") {
+                                    self.begin("Change fill");
+                                }
+                                self.edit(
+                                    "Change fill",
+                                    Edit::SetFill {
+                                        node: node.id,
+                                        fill: Some(Paint::Solid(color)),
+                                    },
+                                );
                             }
-                            self.edit(
-                                "Change fill",
-                                Edit::SetFill {
+                            if self.history.transaction_label() == Some("Change fill")
+                                && !ui.input(|i| i.pointer.any_down())
+                            {
+                                self.history.commit();
+                            }
+                        }
+                        ui.separator();
+                        if self.workspace.prefs.workspace == workspace::Workspace::Rig {
+                            self.binding_inspector(ui, node.id, editable);
+                        }
+                    }
+                    Content::Group { mut opacity, .. } => {
+                        ui.add_enabled_ui(editable, |ui| {
+                            let r =
+                                ui.add(egui::Slider::new(&mut opacity, 0. ..=1.).text("Opacity"));
+                            self.control_change(
+                                &[r],
+                                "Group opacity",
+                                Edit::SetOpacity {
                                     node: node.id,
-                                    fill: Some(Paint::Solid(color)),
+                                    opacity,
                                 },
                             );
-                        }
-                        if self.history.transaction_label() == Some("Change fill")
-                            && !ui.input(|i| i.pointer.any_down())
-                        {
-                            self.history.commit();
+                        });
+                    }
+                    Content::Image { .. } => {
+                        ui.label("Packaged PNG");
+                        if ui.button("Rig raster mesh").clicked() {
+                            self.open_raster_mesh(node.id);
                         }
                     }
-                    ui.separator();
-                    if self.workspace.prefs.workspace == workspace::Workspace::Rig {
-                        self.binding_inspector(ui, node.id, editable);
-                    }
-                }
-                Content::Group { mut opacity, .. } => {
-                    ui.add_enabled_ui(editable, |ui| {
-                        let r = ui.add(egui::Slider::new(&mut opacity, 0. ..=1.).text("Opacity"));
-                        self.control_change(
-                            &[r],
-                            "Group opacity",
-                            Edit::SetOpacity {
-                                node: node.id,
-                                opacity,
-                            },
+                    Content::Raster { surface } => {
+                        ui.label(format!(
+                            "Raster paint · {} × {} px · {} tiles",
+                            surface.width,
+                            surface.height,
+                            surface.tiles.len()
+                        ));
+                        if ui.button("Rig raster mesh").clicked() {
+                            self.open_raster_mesh(node.id);
+                        }
+                        design::hint(
+                            ui,
+                            "Use Draw → Drawing → Raster paint or Raster eraser. Paint edits pixels in the layer's setup space; layer transforms animate normally.",
                         );
-                    });
-                }
-                Content::Image { .. } => {
-                    ui.label("Packaged PNG");
-                    if ui.button("Rig raster mesh").clicked() {
-                        self.open_raster_mesh(node.id);
                     }
-                }
-                Content::Raster { surface } => {
-                    ui.label(format!(
-                        "Raster paint · {} × {} px · {} tiles",
-                        surface.width,
-                        surface.height,
-                        surface.tiles.len()
-                    ));
-                    if ui.button("Rig raster mesh").clicked() {
-                        self.open_raster_mesh(node.id);
-                    }
-                    design::hint(
-                        ui,
-                        "Use Draw → Drawing → Raster paint or Raster eraser. Paint edits pixels in the layer's setup space; layer transforms animate normally.",
-                    );
                 }
             }
         }
         if !self.setup {
-            self.animation_inspector(ui);
-            ui.separator();
+            if self.desktop.enabled {
+                ui.collapsing("Animation channels", |ui| self.animation_inspector(ui));
+            } else {
+                self.animation_inspector(ui);
+                ui.separator();
+            }
         }
-        if !self.rig_tab && self.workspace.prefs.workspace == workspace::Workspace::Animate {
+        if !self.desktop.enabled
+            && !self.rig_tab
+            && self.workspace.prefs.workspace == workspace::Workspace::Animate
+        {
             ui.separator();
             egui::CollapsingHeader::new("Selected bone").show(ui, |ui| self.rig_inspector(ui));
         }

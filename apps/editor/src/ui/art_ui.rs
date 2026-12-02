@@ -766,6 +766,7 @@ impl Lab {
     }
     pub(super) fn cancel_drawing(&mut self) {
         self.art.text.draft = None;
+        self.art.text.focus_editor = false;
         self.art.text.composing = false;
         self.art.text.composition_source = None;
         self.art.fill_ui.vector = None;

@@ -1,6 +1,12 @@
 //! Shared menu/shortcut availability and invocation. Mutations use existing engine commands.
 use super::*;
 use panels::PanelId;
+
+enum BrushSize {
+    Raster,
+    Ink,
+    Stroke,
+}
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub(super) enum Command {
     New,
@@ -15,6 +21,9 @@ pub(super) enum Command {
     NewGroup,
     NewDrawing,
     NewRaster,
+    Brush,
+    DecreaseBrushSize,
+    IncreaseBrushSize,
     Import,
     Export,
     Shot,
@@ -35,6 +44,7 @@ pub(super) enum Command {
     Guide,
     Academy,
     Shortcuts,
+    SearchCommands,
     Recovery,
     Information,
     GpuPreview,
@@ -55,6 +65,9 @@ impl Command {
             Self::NewGroup => "New Group",
             Self::NewDrawing => "New Drawing Layer",
             Self::NewRaster => "New Paint Layer",
+            Self::Brush => "Brush",
+            Self::DecreaseBrushSize => "Decrease Brush or Stroke Size",
+            Self::IncreaseBrushSize => "Increase Brush or Stroke Size",
             Self::Import => "Import…",
             Self::Export => "Export Animation…",
             Self::Shot => "Project Settings…",
@@ -75,6 +88,7 @@ impl Command {
             Self::Guide => "Workflow Guide",
             Self::Academy => "Learning Academy…",
             Self::Shortcuts => "Keyboard Shortcuts",
+            Self::SearchCommands => "Find a Command…",
             Self::Recovery => "Recovery Files…",
             Self::Information => "Project Information…",
             Self::GpuPreview => "GPU Preview",
@@ -91,6 +105,10 @@ impl Command {
             Self::CloseTab => (M::COMMAND, Key::W),
             Self::Undo => (M::COMMAND, Key::Z),
             Self::Redo => (M::COMMAND | M::SHIFT, Key::Z),
+            Self::Duplicate => (M::COMMAND, Key::D),
+            Self::Brush => (M::NONE, Key::B),
+            Self::DecreaseBrushSize => (M::NONE, Key::OpenBracket),
+            Self::IncreaseBrushSize => (M::NONE, Key::CloseBracket),
             Self::Export => (M::COMMAND, Key::E),
             Self::Shot => (M::COMMAND | M::SHIFT, Key::P),
             Self::Import => (M::COMMAND | M::SHIFT, Key::Y),
@@ -99,12 +117,45 @@ impl Command {
             Self::Panel(PanelId::Layers) => (M::COMMAND | M::SHIFT, Key::K),
             Self::Panel(PanelId::Library) => (M::COMMAND | M::SHIFT, Key::L),
             Self::Play => (M::NONE, Key::Space),
-
+            Self::KeyPose => (M::NONE, Key::K),
             Self::Fit => (M::NONE, Key::Home),
+            Self::SearchCommands => (M::COMMAND, Key::Slash),
+            Self::Shortcuts => (M::NONE, Key::F1),
             _ => return None,
         };
         Some(egui::KeyboardShortcut::new(m, k))
     }
+    pub fn repeats(self) -> bool {
+        matches!(
+            self,
+            Self::DecreaseBrushSize | Self::IncreaseBrushSize | Self::Undo | Self::Redo
+        )
+    }
+}
+
+/// Match the requested chord exactly so a tool letter cannot fire with another modifier.
+pub(super) fn consume_binding(
+    ctx: &egui::Context,
+    binding: egui::KeyboardShortcut,
+    repeats: bool,
+) -> bool {
+    ctx.input_mut(|input| {
+        let mut pressed = false;
+        input.events.retain(|event| {
+            let matches = matches!(event, egui::Event::Key {
+                key,
+                pressed: true,
+                repeat,
+                modifiers,
+                ..
+            } if *key == binding.logical_key
+                && (repeats || !repeat)
+                && modifiers.matches_exact(binding.modifiers));
+            pressed |= matches;
+            !matches
+        });
+        pressed
+    })
 }
 pub(super) const SHORTCUTS: &[Command] = &[
     Command::SaveAs,
@@ -114,6 +165,7 @@ pub(super) const SHORTCUTS: &[Command] = &[
     Command::Save,
     Command::CloseTab,
     Command::Undo,
+    Command::Duplicate,
     Command::Panel(PanelId::Tools),
     Command::Panel(PanelId::Layers),
     Command::Panel(PanelId::Library),
@@ -124,6 +176,11 @@ pub(super) const SHORTCUTS: &[Command] = &[
     Command::Play,
     Command::KeyPose,
     Command::Fit,
+    Command::Brush,
+    Command::DecreaseBrushSize,
+    Command::IncreaseBrushSize,
+    Command::SearchCommands,
+    Command::Shortcuts,
 ];
 /// The desktop and offline documentation consume the same menu definitions.
 pub(super) const MENUS: &[(&str, &[Command])] = &[
@@ -156,6 +213,9 @@ pub(super) const MENUS: &[(&str, &[Command])] = &[
             Command::NewGroup,
             Command::NewDrawing,
             Command::NewRaster,
+            Command::Brush,
+            Command::DecreaseBrushSize,
+            Command::IncreaseBrushSize,
             Command::Panel(PanelId::Style),
             Command::Panel(PanelId::Library),
         ],
@@ -196,31 +256,196 @@ pub(super) const MENUS: &[(&str, &[Command])] = &[
     ),
 ];
 pub(super) const HELP: &[Command] = &[
+    Command::SearchCommands,
     Command::Academy,
     Command::Guide,
     Command::Shortcuts,
     Command::Recovery,
 ];
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum PickerEntry {
+    Command(Command),
+    Tool(tools::ToolId),
+}
+
+impl PickerEntry {
+    fn label(self) -> &'static str {
+        match self {
+            Self::Command(c) => c.label(),
+            Self::Tool(id) => tools::definition(id).name,
+        }
+    }
+
+    fn shortcut(self, ctx: &egui::Context) -> String {
+        match self {
+            Self::Command(c) => c.shortcut().map(|key| ctx.format_shortcut(&key)),
+            Self::Tool(id) => tools::definition(id).key.map(|key| key.name().to_owned()),
+        }
+        .unwrap_or_default()
+    }
+}
+
 impl Lab {
+    pub(super) fn command_picker(&mut self, ctx: &egui::Context) {
+        let Some(mut query) = self.desktop.command_query.take() else {
+            return;
+        };
+        let mut entries = Vec::new();
+        for c in MENUS
+            .iter()
+            .flat_map(|(_, items)| items.iter().copied())
+            .chain(PanelId::ALL.map(Command::Panel))
+            .chain([Command::ResetLayout])
+            .chain(HELP.iter().copied())
+            .filter(|c| *c != Command::SearchCommands)
+        {
+            let entry = PickerEntry::Command(c);
+            if !entries.contains(&entry) {
+                entries.push(entry);
+            }
+        }
+        entries.extend(tools::TOOLS.iter().map(|tool| PickerEntry::Tool(tool.id)));
+        let response = egui::Modal::new(egui::Id::unique("find-command")).show(ctx, |ui| {
+            ui.set_width(460.);
+            ui.heading("Find a Command");
+            let enter = ui.input(|input| input.key_pressed(egui::Key::Enter));
+            let search = ui.add(
+                egui::TextEdit::singleline(&mut query)
+                    .desired_width(f32::INFINITY)
+                    .hint_text("Search for a tool, command or shortcut"),
+            );
+            if std::mem::take(&mut self.desktop.focus_command_query) {
+                search.request_focus();
+            }
+            let use_first = enter && (search.has_focus() || search.lost_focus());
+            let query = query.trim().to_lowercase();
+            let mut matches = entries
+                .into_iter()
+                .filter_map(|entry| {
+                    let label = entry.label().to_lowercase();
+                    let shortcut = entry.shortcut(ctx);
+                    let key = shortcut.to_lowercase();
+                    let combined = format!("{label} {key}");
+                    query
+                        .split_whitespace()
+                        .all(|part| combined.contains(part))
+                        .then(|| {
+                            let rank = if query == label || query == key {
+                                0
+                            } else if label.starts_with(&query) {
+                                1
+                            } else {
+                                2
+                            };
+                            (rank, entry, shortcut)
+                        })
+                })
+                .collect::<Vec<_>>();
+            matches.sort_by_key(|(rank, _, _)| *rank);
+            let mut chosen = None;
+            egui::ScrollArea::vertical()
+                .max_height(320.)
+                .show(ui, |ui| {
+                    if matches.is_empty() {
+                        ui.label("No matching commands");
+                    }
+                    for (_, entry, shortcut) in matches {
+                        let reason = match entry {
+                            PickerEntry::Command(c) => self.command_reason(c).map(str::to_owned),
+                            PickerEntry::Tool(id) => self.desktop_tool_reason(id),
+                        };
+                        let button = egui::Button::new(entry.label())
+                            .shortcut_text(shortcut)
+                            .min_size(Vec2::new(ui.available_width(), 25.));
+                        let row = ui.add_enabled(reason.is_none(), button);
+                        if let Some(reason) = reason {
+                            row.on_disabled_hover_text(reason);
+                        } else if row.clicked()
+                            || (use_first && chosen.is_none() && !query.is_empty())
+                        {
+                            chosen = Some(entry);
+                        }
+                    }
+                });
+            chosen
+        });
+        if let Some(entry) = response.inner {
+            match entry {
+                PickerEntry::Command(c) => self.invoke_command(c, ctx),
+                PickerEntry::Tool(id) => self.activate_desktop_tool(id),
+            };
+        } else if !response.should_close() {
+            self.desktop.command_query = Some(query);
+        }
+    }
+
+    fn brush_size(&self) -> Option<BrushSize> {
+        use tools::ToolId;
+        match self.current_desktop_tool() {
+            ToolId::RasterPaint | ToolId::RasterErase => Some(BrushSize::Raster),
+            ToolId::Ink => Some(BrushSize::Ink),
+            ToolId::Freehand | ToolId::Pen | ToolId::Rectangle | ToolId::Ellipse => {
+                Some(BrushSize::Stroke)
+            }
+            _ => None,
+        }
+    }
+
+    fn adjust_brush_size(&mut self, increase: bool) {
+        let (size, limit) = match self.brush_size() {
+            Some(BrushSize::Raster) => (&mut self.art.raster.brush.diameter, 512.),
+            Some(BrushSize::Ink) => (&mut self.art.brush.diameter, 200.),
+            Some(BrushSize::Stroke) => (&mut self.art.width, 200.),
+            None => return,
+        };
+        let step = (*size * 0.15).max(1.);
+        *size = (*size + if increase { step } else { -step }).clamp(0.1, limit);
+        self.message = format!("Size {:.1} px", *size);
+    }
+
+    fn brush_tool(&self) -> tools::ToolId {
+        if self
+            .selected
+            .and_then(|id| self.document.root.find(id))
+            .is_some_and(|node| matches!(node.content, Content::Raster { .. }))
+        {
+            tools::ToolId::RasterPaint
+        } else {
+            tools::ToolId::Ink
+        }
+    }
+
     pub(super) fn command_reason(&self, c: Command) -> Option<&'static str> {
         use Command::*;
         match c {
             Undo if self.history.undo_label().is_none() => Some("Nothing to undo"),
             Redo if self.history.redo_label().is_none() => Some("Nothing to redo"),
-            Duplicate | Delete
+            Delete
                 if self.selected.is_none()
                     && self.selected_bone.is_none()
                     && self.selected_keys.is_empty() =>
             {
                 Some("Select an item first")
             }
+            Duplicate if self.selected.is_none() => Some("Select a layer or group first"),
             Duplicate if self.selected == Some(self.document.root.id) => {
                 Some("The document root cannot be duplicated")
             }
-            Play | KeyPose if self.setup && !self.art.sheet.open => Some("Switch to Animate"),
+            Play if self.setup && !self.art.sheet.open => Some("Switch to Animate"),
             Play if self.pending_cell_edit() => Some("Finish or cancel the drawing first"),
             KeyPose if self.action_open() && self.setup => {
                 Some("Action drafts use animation frames")
+            }
+            KeyPose if self.setup => Some("Switch to Animate"),
+            KeyPose if self.bone_pose.is_empty() => Some("Add bones before inserting pose keys"),
+            Brush | DecreaseBrushSize | IncreaseBrushSize | Duplicate | KeyPose
+                if self.pending_cell_edit() =>
+            {
+                Some("Finish or cancel the drawing first")
+            }
+            DecreaseBrushSize | IncreaseBrushSize if self.brush_size().is_none() => {
+                Some("Choose a drawing, paint or eraser tool")
             }
             Export if self.export_job.is_some() || self.media_ui.worker.is_some() => {
                 Some("An output job is running")
@@ -229,7 +454,7 @@ impl Lab {
                 Some("Finish or cancel the action draft first")
             }
             NewRaster if !self.setup => Some("Switch to Setup to create a paint layer"),
-            NewRaster if self.action_open() || !self.art.draft.is_empty() => {
+            NewRaster if self.action_open() || self.pending_cell_edit() => {
                 Some("Finish the active draft first")
             }
             NewDrawing if !self.art.draft.is_empty() => {
@@ -329,6 +554,10 @@ impl Lab {
                     self.activate_desktop_tool(tools::ToolId::RasterPaint);
                 }
             }
+            Brush => return self.activate_desktop_tool(self.brush_tool()),
+            DecreaseBrushSize | IncreaseBrushSize => {
+                self.adjust_brush_size(c == IncreaseBrushSize);
+            }
             Import => {
                 self.workspace.prefs.desktop.open(PanelId::Library);
                 if let Some(path) = rfd::FileDialog::new()
@@ -355,6 +584,10 @@ impl Lab {
             }
             Play => {
                 self.history.commit();
+                if self.art.sheet.open {
+                    self.setup = false;
+                    self.art.trace.mode = super::onion_ui::TraceMode::Off;
+                }
                 self.playing = !self.playing;
                 self.play_clock = None;
             }
@@ -416,6 +649,10 @@ impl Lab {
                 } else {
                     0
                 };
+            }
+            SearchCommands => {
+                self.desktop.command_query = Some(String::new());
+                self.desktop.focus_command_query = true;
             }
             Academy => {
                 self.message = match super::documentation::open_academy() {
@@ -492,6 +729,19 @@ mod tests {
             Command::Fit.shortcut().unwrap().logical_key,
             egui::Key::Home
         );
-        assert!(Command::Duplicate.shortcut().is_none());
+        assert_eq!(
+            Command::Duplicate.shortcut(),
+            Some(egui::KeyboardShortcut::new(
+                egui::Modifiers::COMMAND,
+                egui::Key::D
+            ))
+        );
+        for tool in tools::TOOLS {
+            if let Some(key) = tool.key {
+                assert!(
+                    !bindings.contains(&egui::KeyboardShortcut::new(egui::Modifiers::NONE, key))
+                );
+            }
+        }
     }
 }

@@ -2,7 +2,7 @@
 
 A new standalone HTML website. The earlier `website/` checkout is restored and remains unchanged. This site runs locally, including directly from `dist/index.html`; it has no remote fonts, APIs, runtime packages or framework.
 
-Current manual target: **Rig Lab 0.33.0 / W2**. The workspace guide explains tabbed docking, stable resizing, explicit Fit Canvas and named layouts. Native screenshot metadata supplies the actual dock rectangles used by instructional overlays.
+Current manual target is **Rig Lab 0.34.0**. The shortcut reference and drawing, Properties and Actions guides describe the updated workflows. The workspace guide explains tabbed docking, stable resizing, explicit Fit Canvas and named layouts. Native screenshot metadata supplies the actual dock rectangles used by instructional overlays.
 
 Open `dist/index.html` in a browser. For local development:
 

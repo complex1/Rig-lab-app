@@ -387,7 +387,7 @@
         {
           "id": "Duplicate",
           "label": "Duplicate Layers",
-          "shortcut": null
+          "shortcut": "Cmd+D"
         },
         {
           "id": "Delete",
@@ -413,6 +413,21 @@
           "id": "NewRaster",
           "label": "New Paint Layer",
           "shortcut": null
+        },
+        {
+          "id": "Brush",
+          "label": "Brush",
+          "shortcut": "B"
+        },
+        {
+          "id": "DecreaseBrushSize",
+          "label": "Decrease Brush or Stroke Size",
+          "shortcut": "OpenBracket"
+        },
+        {
+          "id": "IncreaseBrushSize",
+          "label": "Increase Brush or Stroke Size",
+          "shortcut": "CloseBracket"
         },
         {
           "id": "Panel(Style)",
@@ -467,7 +482,7 @@
         {
           "id": "KeyPose",
           "label": "Insert Pose Keys",
-          "shortcut": null
+          "shortcut": "K"
         },
         {
           "id": "Setup",
@@ -630,6 +645,11 @@
     {
       "commands": [
         {
+          "id": "SearchCommands",
+          "label": "Find a Command…",
+          "shortcut": "Cmd+Slash"
+        },
+        {
           "id": "Academy",
           "label": "Learning Academy…",
           "shortcut": null
@@ -642,7 +662,7 @@
         {
           "id": "Shortcuts",
           "label": "Keyboard Shortcuts",
-          "shortcut": null
+          "shortcut": "F1"
         },
         {
           "id": "Recovery",
@@ -774,7 +794,7 @@
       "hint": "Draw variable-width vector ink · release commits",
       "icon": "Brush",
       "id": "Ink",
-      "key": null,
+      "key": "I",
       "name": "Pressure Ink"
     },
     {
@@ -790,12 +810,12 @@
       "hint": "Drag ellipse · Shift circle · Alt from center",
       "icon": "Ellipse",
       "id": "Ellipse",
-      "key": null,
+      "key": "O",
       "name": "Draw Shape / Ellipse"
     },
     {
       "group": "Draw",
-      "hint": "Paint on the selected raster layer",
+      "hint": "Paint on the selected raster layer · B selects Brush",
       "icon": "Brush",
       "id": "RasterPaint",
       "key": null,
@@ -806,7 +826,7 @@
       "hint": "Erase on the selected raster layer",
       "icon": "Eraser",
       "id": "RasterErase",
-      "key": null,
+      "key": "E",
       "name": "Raster Eraser"
     },
     {
@@ -814,7 +834,7 @@
       "hint": "Select artwork · selected paints appear in Style",
       "icon": "Pointer",
       "id": "SelectShape",
-      "key": "Q",
+      "key": "V",
       "name": "Select Shape"
     },
     {
@@ -878,7 +898,7 @@
       "hint": "Drag artwork or axis handles · Shift constrains",
       "icon": "Move",
       "id": "MoveLayer",
-      "key": null,
+      "key": "M",
       "name": "Move Layer"
     },
     {
@@ -886,7 +906,7 @@
       "hint": "Drag around pivot · Shift snaps 15 degrees",
       "icon": "Rotate",
       "id": "RotateLayer",
-      "key": null,
+      "key": "R",
       "name": "Rotate Layer"
     },
     {
@@ -894,7 +914,7 @@
       "hint": "Drag scale handles · Shift keeps proportions",
       "icon": "Scale",
       "id": "ScaleLayer",
-      "key": null,
+      "key": "X",
       "name": "Scale Layer"
     },
     {
@@ -902,7 +922,7 @@
       "hint": "Click to place editable text",
       "icon": "Text",
       "id": "Text",
-      "key": null,
+      "key": "Y",
       "name": "Insert Text"
     },
     {
@@ -918,7 +938,7 @@
       "hint": "Drag to pan · right-drag is available with any tool",
       "icon": "Hand",
       "id": "PanView",
-      "key": null,
+      "key": "H",
       "name": "Pan Workspace"
     },
     {
@@ -926,9 +946,9 @@
       "hint": "Drag horizontally to zoom · Shift + right-drag with any tool",
       "icon": "Search",
       "id": "ZoomView",
-      "key": null,
+      "key": "Z",
       "name": "Zoom Workspace"
     }
   ],
-  "version": "0.33.0"
+  "version": "0.34.0"
 }

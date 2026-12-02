@@ -1,13 +1,15 @@
 use super::*;
 
+pub(super) const PLACED_CLIPS_TAB: usize = 5;
+
 impl Lab {
     fn apply_controls(&mut self, label: &str, controls: CharacterControls) {
         self.history.commit();
         self.edit(label, Edit::SetControls(Box::new(controls)));
     }
-    fn new_control(&mut self, request: NewControl) {
+    fn new_control(&mut self, request: NewControl) -> bool {
         self.history.commit();
-        self.edit("Create character control", Edit::NewControl(request));
+        self.edit("Create character control", Edit::NewControl(request))
     }
     fn delete_control(&mut self, kind: ControlKind, id: Id) {
         self.history.commit();
@@ -45,282 +47,391 @@ impl Lab {
         )
     }
     pub(super) fn character_controls(&mut self, ui: &mut egui::Ui) {
-        let previous = self.controls_tab;
-        ui.horizontal_wrapped(|ui| {
-            for (i, label) in [
-                "Actions",
-                "Correctives",
-                "Mesh / pins",
-                "IK targets",
-                "Switches",
-            ]
-            .into_iter()
-            .enumerate()
-            {
-                ui.selectable_value(&mut self.controls_tab, i, label);
-            }
-        });
-        if previous != self.controls_tab {
-            self.history.commit();
-        }
-        design::summary(
-            ui,
-            if self.setup {
-                "Setup · edit defaults and structure; switch to Animate for keys"
-            } else {
-                "Animate · key values at the current frame; Auto-key controls new keys"
-            },
-        );
-        ui.separator();
-        let owner = (
-            self.selected_action,
-            self.selected_clip,
-            self.selected_corrective,
-            self.selected_mesh,
-            self.selected_pin,
-            self.selected_ik,
-        );
-        ui.push_id((self.controls_tab, owner), |ui| match self.controls_tab {
-            0 => self.action_controls(ui),
-            1 => self.corrective_controls(ui),
-            2 => self.mesh_controls(ui),
-            3 => self.ik_controls(ui),
-            _ => self.switch_controls(ui),
-        });
-    }
-    fn action_controls(&mut self, ui: &mut egui::Ui) {
         if self.action_draft_controls(ui) {
             return;
         }
-        design::property(ui, "Action name", |ui| {
-            ui.text_edit_singleline(&mut self.control_name)
-        });
-        self.new_scoped_action(ui);
-        if self.action_open() {
-            return;
-        }
-        ui.separator();
-        design::section(ui, "Reusable actions");
 
-        ui.checkbox(&mut self.capture_all, "Capture all shot tracks");
-        if ui
-            .add_enabled(
-                self.selected_action.is_some(),
-                egui::Button::new("Rename selected action"),
-            )
-            .clicked()
-        {
-            let mut controls = self.document.controls.clone();
-            if let Some(action) = self
-                .selected_action
-                .and_then(|id| controls.actions.get_mut(&id))
-            {
-                action.name = self.control_name.clone();
-                self.apply_controls("Rename action", controls);
-            }
-        }
-
-        if ui.button("Capture action").clicked() {
-            let tracks = if self.capture_all {
-                self.document
-                    .animation
-                    .tracks
-                    .values()
-                    .filter(|t| !matches!(t.target, Channel::ActionWeight(_)))
-                    .map(|t| t.id)
-                    .collect()
-            } else {
-                let selected: Vec<_> = self
-                    .document
-                    .animation
-                    .tracks
-                    .values()
-                    .filter(|t| t.keys.iter().any(|k| self.selected_keys.contains(&k.id)))
-                    .map(|t| t.id)
-                    .collect();
-                if selected.is_empty() {
-                    self.active_track.into_iter().collect()
-                } else {
-                    selected
-                }
-            };
-            self.new_control(NewControl::Action {
-                name: self.control_name.clone(),
-                tracks,
-            });
-            self.selected_action = self.document.controls.actions.keys().next_back().copied();
-        }
-        ui.label(RichText::new("Capture samples the chosen tracks across the shot. The source keys remain editable.").small().color(MUTED));
-        let actions: Vec<_> = self.document.controls.actions.values().cloned().collect();
-        for action in actions {
-            ui.horizontal_wrapped(|ui| {
-                if ui
-                    .selectable_label(
-                        self.selected_action == Some(action.id),
-                        format!(
-                            "{} · {}f{}",
-                            action.name,
-                            action.duration,
-                            self.document
-                                .characters
-                                .set(action.owner.unwrap_or(0))
-                                .map(|(r, s)| format!(" · {}/{}", r.name, s.name))
-                                .unwrap_or_default()
-                        ),
-                    )
-                    .clicked()
-                {
-                    self.selected_action = Some(action.id);
-                    self.control_name = action.name.clone();
-                }
-                if ui.small_button("Edit keys").clicked()
-                    && let Err(e) = self.begin_action(action.id)
-                {
-                    self.message = format!("{e:#}");
-                }
-                if ui.small_button("Place here").clicked() {
-                    self.new_control(NewControl::Clip {
-                        action: action.id,
-                        start: self.frame as u32,
-                    });
-                    self.selected_clip = self.document.controls.clips.keys().next_back().copied();
-                }
-                if ui.small_button("Delete").clicked() {
-                    self.delete_control(ControlKind::Action, action.id);
+        let labels = [
+            "Actions",
+            "Correctives",
+            "Mesh / pins",
+            "IK targets",
+            "Switches",
+            "Placed clips",
+        ];
+        let previous = self.controls_tab;
+        egui::ComboBox::from_id_salt("character-control-view")
+            .selected_text(labels.get(previous).copied().unwrap_or(labels[0]))
+            .width(ui.available_width())
+            .show_ui(ui, |ui| {
+                for index in [0, PLACED_CLIPS_TAB, 1, 2, 3, 4] {
+                    ui.selectable_value(&mut self.controls_tab, index, labels[index]);
                 }
             });
+        if previous != self.controls_tab {
+            self.history.commit();
         }
-        if self.action_open() {
-            return;
-        }
-        ui.separator();
-        ui.label("Placed clips");
-        let clips: Vec<_> = self.document.controls.clips.values().cloned().collect();
-        for clip in clips {
-            ui.group(|ui| {
-                let name = self
-                    .document
-                    .controls
-                    .actions
-                    .get(&clip.action)
-                    .map_or("Action", |a| a.name.as_str());
-                if ui
-                    .selectable_label(
-                        self.selected_clip == Some(clip.id),
-                        format!("{name} · {}..{}", clip.start, clip.end),
-                    )
-                    .clicked()
-                {
-                    self.selected_clip = Some(clip.id);
-                }
-                if self.selected_clip != Some(clip.id) {
-                    return;
-                }
-                let mut c = clip.clone();
-                let mut changed = false;
-                changed |= design::number(ui, "Start", &mut c.start, " f", 0..=MAX_FRAME - 1, 1.)
-                    .changed();
-                changed |=
-                    design::number(ui, "End (exclusive)", &mut c.end, " f", 1..=MAX_FRAME, 1.)
-                        .changed();
-                changed |=
-                    design::number(ui, "Repeats", &mut c.repeats, "×", 1..=100, 1.).changed();
-                changed |= ui.checkbox(&mut c.enabled, "Enabled").changed();
-                design::advanced(
+
+        match self.controls_tab {
+            0 => self.action_controls(ui),
+            PLACED_CLIPS_TAB => self.placed_clip_controls(ui),
+            tab => {
+                design::summary(
                     ui,
-                    ("clip-mixing", c.id),
-                    "Advanced · mixing",
-                    format!("{:?} · priority {}", c.blend, c.priority),
-                    |ui| {
-                        changed |= design::number(
-                            ui,
-                            "Priority",
-                            &mut c.priority,
-                            "",
-                            i32::MIN..=i32::MAX,
-                            1.,
-                        )
-                        .changed();
-                        let blend = c.blend;
-                        design::property(ui, "Blend", |ui| {
-                            egui::ComboBox::from_id_salt(("clip-blend", c.id))
-                                .width(ui.available_width())
-                                .selected_text(format!("{:?}", c.blend))
-                                .show_ui(ui, |ui| {
-                                    ui.selectable_value(
-                                        &mut c.blend,
-                                        ActionBlend::Replace,
-                                        "Replace",
-                                    );
-                                    ui.selectable_value(
-                                        &mut c.blend,
-                                        ActionBlend::Additive,
-                                        "Additive",
-                                    );
-                                })
-                                .response
-                        });
-                        changed |= c.blend != blend;
-                        design::summary(
-                            ui,
-                            "Higher priority controls are applied later when action clips overlap.",
-                        );
+                    if self.setup {
+                        "Setup · edit defaults"
+                    } else {
+                        "Animate · edit keys"
                     },
                 );
-                if changed {
+                let owner = (
+                    self.selected_corrective,
+                    self.selected_mesh,
+                    self.selected_pin,
+                    self.selected_ik,
+                );
+                ui.push_id((tab, owner), |ui| match tab {
+                    1 => self.corrective_controls(ui),
+                    2 => self.mesh_controls(ui),
+                    3 => self.ik_controls(ui),
+                    _ => self.switch_controls(ui),
+                });
+            }
+        }
+    }
+
+    fn action_controls(&mut self, ui: &mut egui::Ui) {
+        ui.horizontal_wrapped(|ui| {
+            self.new_scoped_action(ui);
+            if !self.action_open() {
+                ui.menu_button("Capture…", |ui| self.capture_action_controls(ui));
+            }
+        });
+        if self.action_open() {
+            return;
+        }
+        ui.separator();
+
+        let mut open_action = None;
+        egui::ScrollArea::vertical()
+            .id_salt("reusable-action-list")
+            .max_height(110.)
+            .auto_shrink([false, true])
+            .show(ui, |ui| {
+                for action in self.document.controls.actions.values() {
+                    let label = format!("{} · {} f", action.name, action.duration);
+                    let response = ui
+                        .add_sized(
+                            [ui.available_width(), 26.],
+                            egui::Button::selectable(
+                                self.selected_action == Some(action.id),
+                                &label,
+                            )
+                            .truncate(),
+                        )
+                        .on_hover_text(format!("{label}\nDouble-click to edit keys"));
+                    if response.clicked() {
+                        self.selected_action = Some(action.id);
+                    }
+                    if response.double_clicked() {
+                        open_action = Some(action.id);
+                    }
+                }
+            });
+
+        let selected = self
+            .selected_action
+            .and_then(|id| self.document.controls.actions.get(&id));
+        let Some(action) = selected.or_else(|| self.document.controls.actions.values().next())
+        else {
+            design::summary(ui, "Create an action to animate reusable motion.");
+            return;
+        };
+        let (id, duration) = (action.id, action.duration);
+        let name = action.name.clone();
+        let owner = action
+            .owner
+            .and_then(|owner| self.document.characters.set(owner))
+            .map(|(rig, set)| format!("{} / {}", rig.name, set.name));
+        self.selected_action = Some(id);
+        if let Some(owner) = owner {
+            design::summary(ui, owner);
+        }
+
+        let frame = self.frame as u32;
+        ui.horizontal_wrapped(|ui| {
+            if design::button(ui, design::Icon::Key, "Edit keys", true).clicked() {
+                open_action = Some(id);
+            }
+            if ui
+                .add_enabled(
+                    frame.saturating_add(duration) <= MAX_FRAME,
+                    egui::Button::new(format!("Place at {frame}")),
+                )
+                .on_hover_text("Add a clip at the playhead")
+                .on_disabled_hover_text("This clip would exceed the frame limit")
+                .clicked()
+                && self.new_control(NewControl::Clip {
+                    action: id,
+                    start: frame,
+                })
+                && let Some(clip) = self.document.controls.clips.keys().next_back().copied()
+            {
+                self.select_action_clip(id, clip);
+                self.invoke_command(super::commands::Command::ActionClips, ui.ctx());
+            }
+            ui.menu_button("More", |ui| {
+                let pending = &mut self.art.character.action_rename;
+                if pending.as_ref().is_none_or(|(action, _)| *action != id) {
+                    *pending = Some((id, name.clone()));
+                }
+                let (_, draft) = pending.as_mut().unwrap();
+                let edit = ui.add(egui::TextEdit::singleline(draft).hint_text("Action name"));
+                let renamed = draft.trim();
+                let valid = !renamed.is_empty() && renamed != name;
+                if (ui
+                    .add_enabled(valid, egui::Button::new("Rename action"))
+                    .clicked()
+                    || (edit.lost_focus() && ui.input(|input| input.key_pressed(egui::Key::Enter))))
+                    && valid
+                {
                     let mut controls = self.document.controls.clone();
-                    controls.clips.insert(c.id, c.clone());
-                    self.apply_controls("Action clip settings", controls);
+                    controls.actions.get_mut(&id).unwrap().name = renamed.to_string();
+                    self.art.character.action_rename = None;
+                    self.apply_controls("Rename action", controls);
+                    ui.close();
                 }
-                let frame = self
-                    .document
-                    .evaluate_frame(FrameTime::frame(self.frame as u32))
-                    .ok();
-                let mut weight = frame
-                    .as_ref()
-                    .and_then(|f| f.values.get(&Channel::ActionWeight(c.id)))
-                    .and_then(|v| {
-                        if let AnimValue::Scalar(v) = v {
-                            Some(*v)
-                        } else {
-                            None
-                        }
-                    })
-                    .unwrap_or(c.weight);
-                let r = design::slider(ui, "Weight", &mut weight, 0. ..=1., " (0–1)");
-                if r.drag_started() {
-                    self.begin("Action weight");
+                if ui
+                    .button("Delete action")
+                    .on_hover_text(
+                        "Delete the action and all of its placed clips. Undo restores them.",
+                    )
+                    .clicked()
+                {
+                    self.delete_control(ControlKind::Action, id);
+                    self.art.character.action_rename = None;
+                    ui.close();
                 }
-                if r.changed() {
-                    if self.setup {
-                        let mut controls = self.document.controls.clone();
-                        controls.clips.get_mut(&c.id).unwrap().weight = weight;
-                        self.edit("Action weight", Edit::SetControls(Box::new(controls)));
+            });
+        });
+        if let Some(action) = open_action
+            && let Err(error) = self.begin_action(action)
+        {
+            self.message = format!("{error:#}");
+        }
+    }
+
+    fn capture_action_controls(&mut self, ui: &mut egui::Ui) {
+        let tracks = self.document.animation.tracks.values().filter(|track| {
+            !track.keys.is_empty() && !matches!(track.target, Channel::ActionWeight(_))
+        });
+        let all: Vec<_> = tracks.clone().map(|track| track.id).collect();
+        let mut selected: Vec<_> = tracks
+            .filter(|track| {
+                track
+                    .keys
+                    .iter()
+                    .any(|key| self.selected_keys.contains(&key.id))
+            })
+            .map(|track| track.id)
+            .collect();
+        if selected.is_empty()
+            && let Some(active) = self.active_track.filter(|track| all.contains(track))
+        {
+            selected.push(active);
+        }
+        ui.add(
+            egui::TextEdit::singleline(&mut self.art.character.capture_name)
+                .hint_text("Captured action"),
+        );
+        let duration = self.document.animation.shot.count();
+        for (label, tracks) in [
+            ("Capture selected tracks", selected),
+            ("Capture all shot tracks", all),
+        ] {
+            let enabled = !tracks.is_empty()
+                && duration <= 10000
+                && tracks.len().saturating_mul(duration as usize) <= 100000;
+            if ui
+                .add_enabled(enabled, egui::Button::new(label))
+                .on_hover_text(format!("{} tracks across {duration} frames", tracks.len()))
+                .on_disabled_hover_text(
+                    "Capture requires keyed tracks within the shot sampling limit",
+                )
+                .clicked()
+            {
+                let name = self.art.character.capture_name.trim();
+                if self.new_control(NewControl::Action {
+                    name: if name.is_empty() {
+                        "Captured action".into()
                     } else {
-                        self.control_key(
-                            Channel::ActionWeight(c.id),
-                            AnimValue::Scalar(weight),
-                            false,
-                        );
-                    }
+                        name.into()
+                    },
+                    tracks,
+                }) {
+                    self.selected_action =
+                        self.document.controls.actions.keys().next_back().copied();
+                    self.art.character.capture_name.clear();
+                    ui.close();
                 }
-                if r.drag_stopped() {
-                    self.history.commit();
+            }
+        }
+        design::summary(ui, "Capture samples motion across the shot.");
+    }
+
+    pub(super) fn select_action_clip(&mut self, action: Id, clip: Id) {
+        self.selected_action = Some(action);
+        self.selected_clip = Some(clip);
+        if self.controls_tab == 0 {
+            self.controls_tab = PLACED_CLIPS_TAB;
+        }
+    }
+
+    fn placed_clip_controls(&mut self, ui: &mut egui::Ui) {
+        let Some(clip) = self
+            .selected_clip
+            .and_then(|id| self.document.controls.clips.get(&id))
+            .or_else(|| self.document.controls.clips.values().next())
+        else {
+            design::summary(ui, "Place an action at the playhead to create a clip.");
+            if ui.button("Show actions").clicked() {
+                self.controls_tab = 0;
+            }
+            return;
+        };
+        let mut c = clip.clone();
+        let clip_label = |clip: &ActionClip| {
+            let name = self
+                .document
+                .controls
+                .actions
+                .get(&clip.action)
+                .map_or("Action", |action| action.name.as_str());
+            format!("{name} · {}–{}", clip.start, clip.end - 1)
+        };
+        self.selected_clip = Some(c.id);
+        let mut selected = c.id;
+        egui::ComboBox::from_id_salt("placed-clip")
+            .selected_text(clip_label(&c))
+            .width(ui.available_width())
+            .show_ui(ui, |ui| {
+                for clip in self.document.controls.clips.values() {
+                    ui.selectable_value(&mut selected, clip.id, clip_label(clip));
                 }
-                ui.horizontal_wrapped(|ui| {
-                    if design::key_button(ui, !self.setup, "Key weight").clicked() {
-                        self.history.commit();
-                        self.control_key(
-                            Channel::ActionWeight(c.id),
-                            AnimValue::Scalar(weight),
-                            true,
-                        );
-                    }
+            });
+        if selected != c.id {
+            self.history.commit();
+            c = self.document.controls.clips[&selected].clone();
+            self.select_action_clip(c.action, c.id);
+        }
+
+        ui.push_id(c.id, |ui| {
+            let mut remove = false;
+            ui.horizontal_wrapped(|ui| {
+                if ui.button("Show on timeline").clicked() {
+                    self.invoke_command(super::commands::Command::ActionClips, ui.ctx());
+                }
+                ui.menu_button("More", |ui| {
                     if ui.button("Remove clip").clicked() {
-                        self.delete_control(ControlKind::Clip, c.id);
+                        remove = true;
+                        ui.close();
                     }
                 });
             });
+            if remove {
+                self.delete_control(ControlKind::Clip, c.id);
+                return;
+            }
+
+            self.action_clip_weight(ui, &mut c);
+            let mut changed = ui.checkbox(&mut c.enabled, "Enabled").changed();
+            changed |= design::number(ui, "Repeats", &mut c.repeats, "×", 1..=100, 1.).changed();
+            design::advanced(
+                ui,
+                "clip-timing-and-mixing",
+                "Timing and mixing",
+                format!("{:?} · priority {}", c.blend, c.priority),
+                |ui| {
+                    changed |= design::number(ui, "Start", &mut c.start, " f", 0..=c.end - 1, 1.)
+                        .changed();
+                    changed |= design::number(
+                        ui,
+                        "End (exclusive)",
+                        &mut c.end,
+                        " f",
+                        c.start + 1..=MAX_FRAME,
+                        1.,
+                    )
+                    .changed();
+                    changed |= design::number(
+                        ui,
+                        "Priority",
+                        &mut c.priority,
+                        "",
+                        i32::MIN..=i32::MAX,
+                        1.,
+                    )
+                    .changed();
+                    let before = c.blend;
+                    design::property(ui, "Blend", |ui| {
+                        egui::ComboBox::from_id_salt("clip-blend")
+                            .width(ui.available_width())
+                            .selected_text(format!("{:?}", c.blend))
+                            .show_ui(ui, |ui| {
+                                ui.selectable_value(&mut c.blend, ActionBlend::Replace, "Replace");
+                                ui.selectable_value(
+                                    &mut c.blend,
+                                    ActionBlend::Additive,
+                                    "Additive",
+                                );
+                            })
+                            .response
+                    })
+                    .on_hover_text("Higher priority clips mix later when clips overlap.");
+                    changed |= c.blend != before;
+                },
+            );
+            if changed {
+                let mut controls = self.document.controls.clone();
+                controls.clips.insert(c.id, c);
+                self.apply_controls("Action clip settings", controls);
+            }
+        });
+    }
+
+    fn action_clip_weight(&mut self, ui: &mut egui::Ui, clip: &mut ActionClip) {
+        let target = Channel::ActionWeight(clip.id);
+        let mut weight = clip.weight;
+        if !self.setup
+            && let Some(AnimValue::Scalar(value)) = self
+                .document
+                .animation
+                .track(&target)
+                .and_then(|track| track.sample(FrameTime::frame(self.frame as u32)))
+        {
+            weight = value;
+        }
+        let response = design::slider(ui, "Weight", &mut weight, 0. ..=1., "");
+        if response.drag_started() {
+            self.begin("Action weight");
+        }
+        if response.changed() {
+            if self.setup {
+                let mut controls = self.document.controls.clone();
+                controls.clips.get_mut(&clip.id).unwrap().weight = weight;
+                if self.edit("Action weight", Edit::SetControls(Box::new(controls))) {
+                    clip.weight = weight;
+                }
+            } else {
+                self.control_key(target.clone(), AnimValue::Scalar(weight), false);
+            }
+        }
+        if response.drag_stopped() {
+            self.history.commit();
+        }
+        if !self.setup && design::key_button(ui, true, "Key weight").clicked() {
+            self.history.commit();
+            self.control_key(target, AnimValue::Scalar(weight), true);
         }
     }
     fn corrective_controls(&mut self, ui: &mut egui::Ui) {

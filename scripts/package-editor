@@ -18,8 +18,8 @@ cat > "$bundle/Contents/Info.plist" <<'PLIST'
 <key>CFBundleDisplayName</key><string>Rig Lab Editor</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleIconFile</key><string>RigLab.icns</string>
-<key>CFBundleShortVersionString</key><string>0.33.0</string>
-<key>CFBundleVersion</key><string>34</string>
+<key>CFBundleShortVersionString</key><string>0.34.0</string>
+<key>CFBundleVersion</key><string>35</string>
 <key>NSMicrophoneUsageDescription</key><string>Record a voice take for your animation. Audio stays on this Mac until you insert or export it.</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>NSSupportsAutomaticGraphicsSwitching</key><true/>

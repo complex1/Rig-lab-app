@@ -1,6 +1,6 @@
 {
   "simple-face-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "b5842fdda55597762fb0b2fa1a18854bd263d727ba7c23c1adaf569752a5a079",
     "flags": [
       "--academy-view",
@@ -14,7 +14,7 @@
       "Eye left",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -74,13 +74,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/simple-face/checkpoint.riglab",
-    "sha256": "76a707eead7461bc1325208315f9f0fc078aa3acc7c6d451c69c42586e7e3997",
-    "originalSha256": "f62a255371c473ac6a156856ae3248bb8b4ea8278b7bc85f752f33de32a1d298",
-    "capturedUtc": "2026-12-02T08:00:56.689444+00:00",
+    "sha256": "a738afc7e6fb3ee2d575f4af8b9f5197138af284f3ead71b21bd7141ef9138e9",
+    "originalSha256": "f2163c17ac454aeb9a5c4eb83f7bcfb8a7887c9c3aae9cfb638c50f3c9aec15a",
+    "capturedUtc": "2026-12-02T11:21:23.307416+00:00",
     "native": true
   },
   "simple-face-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "ff12cd4016e7dc5e9943aa2257d66841a260719873c31a5184a3765c53db5cff",
     "flags": [
       "--academy-view",
@@ -94,7 +94,7 @@
       "Head",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -154,13 +154,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/simple-face/start.riglab",
-    "sha256": "a959ce69fe430ba943c7189ccb60108ee0532072ae61f99c986e67bad7a044fa",
-    "originalSha256": "f3c0bf97037e3a3dcec72c906e1a05364507ba8d4935b290a22efcacf11d4f6e",
-    "capturedUtc": "2026-12-02T08:00:56.690042+00:00",
+    "sha256": "d3a538b404c04b963edf56c75fd24f069a8a55c459afc160f3f35d9373f1ae42",
+    "originalSha256": "ee25f7df3577ce2e5d50e6850562d6a7f62c8c8f7d92280e0986d4ca19254414",
+    "capturedUtc": "2026-12-02T11:21:23.312209+00:00",
     "native": true
   },
   "simple-face-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "50c3a60ec3e5420ab3afb60f7575b722c90d34386749b724a44a103e53762fc0",
     "flags": [
       "--academy-view",
@@ -174,7 +174,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -234,13 +234,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/simple-face/finished.riglab",
-    "sha256": "cdcf34e83be14b9c59687150c9ec7f33057a990b27e0eee28c0600ed955858f4",
-    "originalSha256": "bf5e7fa92a3044dd66e62af1aff280a859e96befb0c2338694b63d6ff626a8fd",
-    "capturedUtc": "2026-12-02T08:00:57.861902+00:00",
+    "sha256": "d07808935ef6c805d5d13647293419acd64426da4c9930a2abbad9b2d826392b",
+    "originalSha256": "6568307a0ac6a14c29877f298204b7c8edc8812ac00d6d47fd7c0c77689c82a2",
+    "capturedUtc": "2026-12-02T11:21:24.858602+00:00",
     "native": true
   },
   "cartoon-character-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "dd44409ce6d966b73bb7be68114e7770ce01908dfb175d2e87688c4db9689e10",
     "flags": [
       "--academy-view",
@@ -254,7 +254,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -314,13 +314,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/start.riglab",
-    "sha256": "c48d47209043a53352c925c44ce4f786cebf4a1e030e3661ed88155881e43b7a",
-    "originalSha256": "942139115e793c5288ec944b5d72f63e0a6712018cd96efa63f24ff46543b8a0",
-    "capturedUtc": "2026-12-02T08:00:57.872345+00:00",
+    "sha256": "5c369756cc604bf3f07794e90ea9dba76695d0d5d03f42482e9f0bd2aded9b82",
+    "originalSha256": "7b89661fa77e3ed05f60abd9875bc22aaf0b77f28c74a4bfce4aa30861633f5a",
+    "capturedUtc": "2026-12-02T11:21:24.843546+00:00",
     "native": true
   },
   "cartoon-character-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -334,7 +334,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -394,13 +394,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "87f91b177e2b92ef3390da7cc2d8bd795e8df568bdd2664a9227941c816db17e",
-    "originalSha256": "27560960fb06d15dcf0ac13bf81099bae521436119efb87f1ae353a75a62a7d5",
-    "capturedUtc": "2026-12-02T08:00:59.003672+00:00",
+    "sha256": "10f7d21d4a0a3fa4cf60c9e44ed56746c3f7788b861899f3dfbd2b02b8a87361",
+    "originalSha256": "4fe6084e68418420d92a022b49ccaec27c1154f91ebba0f16b3e3ef16950849a",
+    "capturedUtc": "2026-12-02T11:21:26.449882+00:00",
     "native": true
   },
   "cartoon-character-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "f4da40d5d2866c576f335a271a80b32699068a6d74b0c83ccb117db6bba353c4",
     "flags": [
       "--academy-view",
@@ -414,7 +414,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -474,13 +474,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/checkpoint.riglab",
-    "sha256": "2c5c9177c852b865682764327c2294836c31f7eb7d3020d7ece98db341217a43",
-    "originalSha256": "4bae9ddac7bfd4461b3866c19717e7a359cc3615fabbc5aa56df5c718a30d6da",
-    "capturedUtc": "2026-12-02T08:00:58.997879+00:00",
+    "sha256": "f5535621bac0f4761a60d60a085b0c49b4f6fd988d1321e8ecd2012faaf98a6f",
+    "originalSha256": "1032e205757ca3e0bd73d0d0900d72c772c14ea18f25d3a87e1be24afd0cee56",
+    "capturedUtc": "2026-12-02T11:21:26.428433+00:00",
     "native": true
   },
   "bouncing-ball-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "53db1b7bc67d5124038b12edea4b5a190374fa3d778c1ab6752eb313c1ba61c6",
     "flags": [
       "--academy-view",
@@ -493,7 +493,7 @@
       "--select-layer",
       "Ball"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -553,13 +553,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/bouncing-ball/checkpoint.riglab",
-    "sha256": "f2b114ec4ae17f39a4f29ea603936f26573fe8fede82b97ba767b36251384090",
-    "originalSha256": "859ae76b0f13a0a4a2200b184a15f9ce67181aa9ff85e9c99427a05f5ab8a305",
-    "capturedUtc": "2026-12-02T08:01:00.208575+00:00",
+    "sha256": "412c12bf35621118132611872fa950d8cb547700a20bd829e0f9707e66d0007d",
+    "originalSha256": "aec12aa6e53d93c778acd5e28f67751fc0267c647812ddc51a9aa3af62f7368b",
+    "capturedUtc": "2026-12-02T11:21:27.843731+00:00",
     "native": true
   },
   "bouncing-ball-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "64db53b7d61abe5238bc757b32fd8178f3875562e9a27015d7bf9b60aaf9be8d",
     "flags": [
       "--academy-view",
@@ -573,7 +573,7 @@
       "Ball",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -633,13 +633,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/bouncing-ball/start.riglab",
-    "sha256": "3d9b3822145a3d487bc2bf476445d201e4b38d4e2f94fce498c034918b1c526a",
-    "originalSha256": "f39a2f520aadd3571bb9a31b06a65c27854d922342406f04c5891d881a137ec7",
-    "capturedUtc": "2026-12-02T08:01:00.197568+00:00",
+    "sha256": "8cff64727f5b229a2e572a1becf71f1ba97a2fd0db0f730672b98d9bcddf0bec",
+    "originalSha256": "081da5d6363d2eee71b5f5c2e1ccce8e66aa4cdb340d74dec295903e30555928",
+    "capturedUtc": "2026-12-02T11:21:27.852027+00:00",
     "native": true
   },
   "blinking-eyes-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "9e13e4b97118a9fd8129c8c4ab53eed7c212cf16dd5fa7e296c51e0e0b8ffd87",
     "flags": [
       "--academy-view",
@@ -653,7 +653,7 @@
       "Eyes",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -713,13 +713,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/blinking-eyes/start.riglab",
-    "sha256": "89ce4387ae1dbf690d808ca08cb4f513713ced0a0d584962c95b8f011f8ddbb9",
-    "originalSha256": "165ee937aa4920262f28b7c559b238d8c2ca6670e3d75e1634b9633e26de9b22",
-    "capturedUtc": "2026-12-02T08:01:01.432710+00:00",
+    "sha256": "ef6fa36e300a608cfaa65ccd4690e51021e64300279a06b5cbfd875fda576f2c",
+    "originalSha256": "6e49ed83791e3b1ce67a7c0491a4d0b4ff0d11ff506621876fe2c259abd62989",
+    "capturedUtc": "2026-12-02T11:21:29.445429+00:00",
     "native": true
   },
   "bouncing-ball-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "47d39b59ebc7f049af7f69731ad9d2513fd49375dab94d4b14b150632d9939d4",
     "flags": [
       "--academy-view",
@@ -732,7 +732,7 @@
       "--select-layer",
       "Ball"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -792,13 +792,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/bouncing-ball/finished.riglab",
-    "sha256": "0c6ab322b88db7d800feabb394ecac8b3ddd080f0cb03fe05d9d5d8530c57092",
-    "originalSha256": "5bc8aa99b69cbabe71e07ef206daec224e59ac4f579fa9daa4673dc32503700b",
-    "capturedUtc": "2026-12-02T08:01:01.415390+00:00",
+    "sha256": "edfa4c143447c87109090a4bf05836c43fefaf3e0cffa495242f86104cacb269",
+    "originalSha256": "9138c9931735a4532a60f98f599093c2f33ba0c2103bbdd40931167e966f8f88",
+    "capturedUtc": "2026-12-02T11:21:29.517014+00:00",
     "native": true
   },
   "blinking-eyes-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "ce6de4b3fdcd4305e6ea9c34b294adc53369fdcb1b1b191e9fa3db821483ada4",
     "flags": [
       "--academy-view",
@@ -811,7 +811,7 @@
       "--select-layer",
       "Eyes"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -871,13 +871,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/blinking-eyes/finished.riglab",
-    "sha256": "2ff862d08731dd9ff426bc1a801cc067fe2216f4d757b8c973d41154e7065ffb",
-    "originalSha256": "0b6e682b4b051853e136a16e178046b8517c6b336041687e5d15a6b04a29ef00",
-    "capturedUtc": "2026-12-02T08:01:02.643295+00:00",
+    "sha256": "9506d23fad70173546bb4da0e653f261aa69d32c49a616c4758cb84fe1345a72",
+    "originalSha256": "155175c2c7f3419f03d5d96df382572577e0f45255761186b85f36f4f6eaf457",
+    "capturedUtc": "2026-12-02T11:21:32.049957+00:00",
     "native": true
   },
   "blinking-eyes-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "e04f27d2fb4d4ba7446d0a4043b894b167c5fd29cf45e4f11a769a4002a517a9",
     "flags": [
       "--academy-view",
@@ -890,7 +890,7 @@
       "--select-layer",
       "Eyes"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -950,13 +950,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/blinking-eyes/checkpoint.riglab",
-    "sha256": "3861641bc2057aca06b8136e157e2e9ee6abe8c96a820788a46294a1a24f0648",
-    "originalSha256": "dc772844aaccdd275424cb5140d76e27a4a6590093720e5ff57915a69e33d3c2",
-    "capturedUtc": "2026-12-02T08:01:02.641100+00:00",
+    "sha256": "da89aaf448369783bda5ee552b307c92d6aafa763e41310981b6687a15bf08ce",
+    "originalSha256": "83ff1b537d468f75ba407032d1f380256dad4b93bcc837c8905e1ae87155192a",
+    "capturedUtc": "2026-12-02T11:21:31.523266+00:00",
     "native": true
   },
   "mouth-switches-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "19c91501bd39978d6e5b1b8da6ddd6a57e18df817120a15997694de5357fb614",
     "flags": [
       "--academy-view",
@@ -969,7 +969,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1029,13 +1029,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/mouth-switches/checkpoint.riglab",
-    "sha256": "4b12a8786a3fbae3c6cdbfd586ff3869e619220541826525c3d27cb5cf509146",
-    "originalSha256": "be47161f980f37a33b32e58b6141b8a389e296d64748433165542c790fd039e8",
-    "capturedUtc": "2026-12-02T08:01:03.820741+00:00",
+    "sha256": "a5783ee3ddfdd23842681735e5cad5563cb498403cd0097503bf7f69a9e96d67",
+    "originalSha256": "d00362a35c975bdd7d95e94b38e5af0eb8d8e7cee942f523a3d6438d6298a305",
+    "capturedUtc": "2026-12-02T11:21:34.219892+00:00",
     "native": true
   },
   "mouth-switches-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "01b99ef5fdc6e643f099e9ef8da6e55661533549f831340e432ea0ec6c467397",
     "flags": [
       "--academy-view",
@@ -1049,7 +1049,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1109,13 +1109,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/mouth-switches/start.riglab",
-    "sha256": "39ba9d593a36b126aa1b7826faeb2d79f0f91ac8b2f9569b7349f8235f49bfe5",
-    "originalSha256": "a01db25c3eef396c654635fd9e9dbc5ff6da6d22d6c142fae6c4205daac58ff4",
-    "capturedUtc": "2026-12-02T08:01:03.826639+00:00",
+    "sha256": "dd841de76464e0c2b0c9a7605e6a0cb02aefca1909b05723a3bf7818defdc1b2",
+    "originalSha256": "4b0129671eee58e6e33a43eaa325d53fe9f3fa3ef202aaea9b7be51317bbd9ef",
+    "capturedUtc": "2026-12-02T11:21:33.758487+00:00",
     "native": true
   },
   "pendulum-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "be8b199e7e7981682c0fb615bc7aaf41be12978683f77326a3534ce7b9333960",
     "flags": [
       "--academy-view",
@@ -1129,7 +1129,7 @@
       "Pendulum",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1189,13 +1189,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/pendulum/start.riglab",
-    "sha256": "462b5bac829ce9a5224f287686a5d5cf924152d400f642e0309bc9ba1e1ebf20",
-    "originalSha256": "0d011bf59cbc7495cf829e4f2ad82a41ed6d39f6b57c165fa19dac9c31ad8888",
-    "capturedUtc": "2026-12-02T08:01:04.962086+00:00",
+    "sha256": "f3d59947beed882012ecc71a3b4c4905b9141ad4fd72147e69b8a915f72849a3",
+    "originalSha256": "aa7c46dcc67e35e8de3bbcf32e9bc8616cd29cb7eeb791c2cd1dc2ebb285bda2",
+    "capturedUtc": "2026-12-02T11:21:36.847697+00:00",
     "native": true
   },
   "mouth-switches-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "4cc99064ea00b48b3ef6c9e4cf7f7f246a9f0d4c1bdf560982bf0f515d7e9234",
     "flags": [
       "--academy-view",
@@ -1208,7 +1208,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1268,13 +1268,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/mouth-switches/finished.riglab",
-    "sha256": "56a284ff4265f39f406aa5bd1b5fba0ac058438d17646a0e9e7d88d298853f14",
-    "originalSha256": "28038fac205861d0cbe61da97ec84d97e8f8a4d1877ce64aab3144d412cdea8d",
-    "capturedUtc": "2026-12-02T08:01:04.970131+00:00",
+    "sha256": "64feff02c76001463cd7efec5f828d50789561d20059e8ae5d0b580708f3cb36",
+    "originalSha256": "f4f9f4740620a85fc52d18a6ab390a090f3a903291d4333cdbaf79ec863df17a",
+    "capturedUtc": "2026-12-02T11:21:36.087384+00:00",
     "native": true
   },
   "pendulum-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "941d76d9e749eaaa1ff608006567a54a51ec093321cc650c9a7b50e034d94627",
     "flags": [
       "--academy-view",
@@ -1287,7 +1287,7 @@
       "--select-layer",
       "Pendulum"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1347,13 +1347,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/pendulum/checkpoint.riglab",
-    "sha256": "0c81fc12a3073c6eda3ab8ecd550c10cc0826feb2cdcab9dd97a65a88825db89",
-    "originalSha256": "cb52800c268444ac36bb6990abcf9c7f4d62e5fd0519615972d58a9b3d20d6f1",
-    "capturedUtc": "2026-12-02T08:01:06.211445+00:00",
+    "sha256": "f7ff4ce66725c210b9d75713a58139500ea7c909b1b1b3d516f6f1e3a15565db",
+    "originalSha256": "5e9ad18b14f44ee11e750a2bc83ec4ba8514dbc9e2d36d0fd7e19e47889b8286",
+    "capturedUtc": "2026-12-02T11:21:38.181598+00:00",
     "native": true
   },
   "pendulum-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "894162d816bf8ce3bc950d2235881660d0197a0ddd568e116194a77c1aadd231",
     "flags": [
       "--academy-view",
@@ -1366,7 +1366,7 @@
       "--select-layer",
       "Pendulum"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1426,13 +1426,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/pendulum/finished.riglab",
-    "sha256": "125cb0caac5f92115a6140218fca3a48903a170b2c48ed322ac8edaf9e637eac",
-    "originalSha256": "80e07b7aa2dd70b63a3d60d16a93762a6f2195f8d68cdb9333136330a42eb398",
-    "capturedUtc": "2026-12-02T08:01:06.204544+00:00",
+    "sha256": "ecb84bc14958cb5a085e59ab0fcf8f2b709ffbf5318ca26467a1debd7389692a",
+    "originalSha256": "34867d4f706c4a977e021ad25a590e7c5d4af2eb0b683305a5fc19719cbbfbd1",
+    "capturedUtc": "2026-12-02T11:21:39.143030+00:00",
     "native": true
   },
   "arm-rig-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
     "flags": [
       "--academy-view",
@@ -1446,7 +1446,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1506,13 +1506,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/start.riglab",
-    "sha256": "a03467b29fa2f292085bfa9b3fedcda6b3e712f6c9a55834109eb85ef460519c",
-    "originalSha256": "75d4ffcf05d888458def1a979db92172f598eaea4045d8de2e85e5157e5ad634",
-    "capturedUtc": "2026-12-02T08:01:07.714321+00:00",
+    "sha256": "b38e93057f9fe4ed6bb746cb333c31fe53e7b964f28da3ccf96e91b541fec5c6",
+    "originalSha256": "0dc1cea899189aeebac13b9a81194872fa1cc80e8b7d84f6c9133565cdac54f9",
+    "capturedUtc": "2026-12-02T11:21:40.091772+00:00",
     "native": true
   },
   "arm-rig-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "ba297828e436d5a265e76a4478e0df16292350ea089fbbff524583ca4d948700",
     "flags": [
       "--academy-view",
@@ -1526,7 +1526,7 @@
       "Front forearm",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1586,13 +1586,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/checkpoint.riglab",
-    "sha256": "bfd0c50418d2cca172a79362f4adc7038442681aa5231f2a6a037a11061ff260",
-    "originalSha256": "9f323b519abe3716b016e6c0e130d36f731edef61ea509b6e4326960586732b3",
-    "capturedUtc": "2026-12-02T08:01:07.735239+00:00",
+    "sha256": "e4d6e53c8974ed7fd84eb1081225c031a595ecbd6a773318eb42a834fd754489",
+    "originalSha256": "67489e79d96cf229474993e9f9dc9dfa79963c8f31402f995156b433aab6241f",
+    "capturedUtc": "2026-12-02T11:21:41.148767+00:00",
     "native": true
   },
   "leg-rig-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
     "flags": [
       "--academy-view",
@@ -1606,7 +1606,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1666,13 +1666,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/leg-rig/start.riglab",
-    "sha256": "a03467b29fa2f292085bfa9b3fedcda6b3e712f6c9a55834109eb85ef460519c",
-    "originalSha256": "75d4ffcf05d888458def1a979db92172f598eaea4045d8de2e85e5157e5ad634",
-    "capturedUtc": "2026-12-02T08:01:09.282919+00:00",
+    "sha256": "b38e93057f9fe4ed6bb746cb333c31fe53e7b964f28da3ccf96e91b541fec5c6",
+    "originalSha256": "0dc1cea899189aeebac13b9a81194872fa1cc80e8b7d84f6c9133565cdac54f9",
+    "capturedUtc": "2026-12-02T11:21:43.473002+00:00",
     "native": true
   },
   "arm-rig-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -1686,7 +1686,7 @@
       "Front forearm",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1746,13 +1746,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "bfd0c50418d2cca172a79362f4adc7038442681aa5231f2a6a037a11061ff260",
-    "originalSha256": "9f323b519abe3716b016e6c0e130d36f731edef61ea509b6e4326960586732b3",
-    "capturedUtc": "2026-12-02T08:01:09.284736+00:00",
+    "sha256": "e4d6e53c8974ed7fd84eb1081225c031a595ecbd6a773318eb42a834fd754489",
+    "originalSha256": "67489e79d96cf229474993e9f9dc9dfa79963c8f31402f995156b433aab6241f",
+    "capturedUtc": "2026-12-02T11:21:42.152279+00:00",
     "native": true
   },
   "leg-rig-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "583c811fa5c1f859e2083cacc90777cc5a44d48c240fdfdf1862a5e240dab990",
     "flags": [
       "--academy-view",
@@ -1766,7 +1766,7 @@
       "Front shin artwork",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1826,13 +1826,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/leg-rig/checkpoint.riglab",
-    "sha256": "8a6ddc05ed83dd7424970a4ee93b29bb06f2b3f01f49eb0fd3433530a546aa01",
-    "originalSha256": "425d6fd014c926634c59a7995ddb1afc9c244bad3a32e1bc2f7ac35143c05c14",
-    "capturedUtc": "2026-12-02T08:01:10.568261+00:00",
+    "sha256": "ace2841f5cb5f5006a5be88eb3d6657d2255eb1657336f3d06f418dd18676517",
+    "originalSha256": "5029847f17cfbcf5aea12604908f91dd4d38a8779a116cd400e7fe68c7da84f1",
+    "capturedUtc": "2026-12-02T11:21:44.260282+00:00",
     "native": true
   },
   "leg-rig-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "598b2c5aa6354f7f628ea8e693cd6b21d545c9f7e0c3f0618a426dad45898149",
     "flags": [
       "--academy-view",
@@ -1846,7 +1846,7 @@
       "Front shin artwork",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1906,13 +1906,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/leg-rig/finished.riglab",
-    "sha256": "8a6ddc05ed83dd7424970a4ee93b29bb06f2b3f01f49eb0fd3433530a546aa01",
-    "originalSha256": "425d6fd014c926634c59a7995ddb1afc9c244bad3a32e1bc2f7ac35143c05c14",
-    "capturedUtc": "2026-12-02T08:01:10.563259+00:00",
+    "sha256": "ace2841f5cb5f5006a5be88eb3d6657d2255eb1657336f3d06f418dd18676517",
+    "originalSha256": "5029847f17cfbcf5aea12604908f91dd4d38a8779a116cd400e7fe68c7da84f1",
+    "capturedUtc": "2026-12-02T11:21:45.653335+00:00",
     "native": true
   },
   "full-body-skeleton-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
     "flags": [
       "--academy-view",
@@ -1926,7 +1926,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -1986,13 +1986,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/full-body-skeleton/start.riglab",
-    "sha256": "a03467b29fa2f292085bfa9b3fedcda6b3e712f6c9a55834109eb85ef460519c",
-    "originalSha256": "75d4ffcf05d888458def1a979db92172f598eaea4045d8de2e85e5157e5ad634",
-    "capturedUtc": "2026-12-02T08:01:12.154783+00:00",
+    "sha256": "b38e93057f9fe4ed6bb746cb333c31fe53e7b964f28da3ccf96e91b541fec5c6",
+    "originalSha256": "0dc1cea899189aeebac13b9a81194872fa1cc80e8b7d84f6c9133565cdac54f9",
+    "capturedUtc": "2026-12-02T11:21:46.486145+00:00",
     "native": true
   },
   "full-body-skeleton-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "914a55d8bd43c439bb8f27d12c97ac0064e13777133af4598410aad960e9ff67",
     "flags": [
       "--academy-view",
@@ -2006,7 +2006,7 @@
       "Front shin artwork",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2066,13 +2066,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/full-body-skeleton/checkpoint.riglab",
-    "sha256": "241731068124b126c2e1d6a7e0b6e7f5428e6173dd5eefb79330f6cc6775af73",
-    "originalSha256": "d91f0bec0206a93b13e1c65b9c6d38165b0c47996a8c85c423ec81419b18ca76",
-    "capturedUtc": "2026-12-02T08:01:12.113470+00:00",
+    "sha256": "58ee86d947828d6a3b37defb0baf972dde44e6bf593c6285bfbbd0669277488c",
+    "originalSha256": "3bed3e83fa32513caae2ea1bfb38a38fa7e0a46b4a65d677328a409548a2723c",
+    "capturedUtc": "2026-12-02T11:21:47.480905+00:00",
     "native": true
   },
   "full-body-skeleton-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
     "flags": [
       "--academy-view",
@@ -2086,7 +2086,7 @@
       "Front shin artwork",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2146,13 +2146,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/full-body-skeleton/finished.riglab",
-    "sha256": "241731068124b126c2e1d6a7e0b6e7f5428e6173dd5eefb79330f6cc6775af73",
-    "originalSha256": "d91f0bec0206a93b13e1c65b9c6d38165b0c47996a8c85c423ec81419b18ca76",
-    "capturedUtc": "2026-12-02T08:01:13.359791+00:00",
+    "sha256": "58ee86d947828d6a3b37defb0baf972dde44e6bf593c6285bfbbd0669277488c",
+    "originalSha256": "3bed3e83fa32513caae2ea1bfb38a38fa7e0a46b4a65d677328a409548a2723c",
+    "capturedUtc": "2026-12-02T11:21:48.370919+00:00",
     "native": true
   },
   "waving-hand-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6f27aa58d34a7705e47669c809bfb32f65cec2b4c423c60c9913598397438f39",
     "flags": [
       "--academy-view",
@@ -2166,7 +2166,7 @@
       "Front forearm",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2226,13 +2226,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/waving-hand/start.riglab",
-    "sha256": "3ab165883f866b686f935df7ce44a2be3e7e65be599e4d0f9ff96164a346c14d",
-    "originalSha256": "c6095cbd42b3978386180790e76e56bf386e96ed9d9107aa5564054b1736a4c1",
-    "capturedUtc": "2026-12-02T08:01:13.382646+00:00",
+    "sha256": "bc1ca046898623252927f58bfe2727895504a00879a9a4504f8982640125c673",
+    "originalSha256": "21226bc7efb470ee9d735a6ea8ff45288cc801f8ebc8a6a52f5b874cf7e1ba15",
+    "capturedUtc": "2026-12-02T11:21:49.264089+00:00",
     "native": true
   },
   "waving-hand-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "ed2c28796df75b41ff8d9e6e881d86c5602e180fea911c1a7160eecffb5c8a9f",
     "flags": [
       "--academy-view",
@@ -2245,7 +2245,7 @@
       "--select-layer",
       "Front forearm"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2305,13 +2305,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/waving-hand/checkpoint.riglab",
-    "sha256": "bcf1c429e77b2bfa7f3ffdc760656d60a27bd14783218b5c0674d37b7fab1d34",
-    "originalSha256": "3f39293703e75fb6659560172f757521a0a58e932e86f89ce5d7279dccc3c390",
-    "capturedUtc": "2026-12-02T08:01:14.603885+00:00",
+    "sha256": "b2e1083252f3ef3ffff88b6a26bc88db0b1589ec19d4e43ba95bfcc483d92895",
+    "originalSha256": "6a8086f23d3b029542123fc55cc68a0073751803e147c9e426f391a13a7ddd08",
+    "capturedUtc": "2026-12-02T11:21:50.046170+00:00",
     "native": true
   },
   "waving-hand-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "89f2e877a9c04eb8fcb0f3dc860e7906913d0e99d1f040af3a8adb3b22a00eed",
     "flags": [
       "--academy-view",
@@ -2324,7 +2324,7 @@
       "--select-layer",
       "Front forearm"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2384,13 +2384,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/waving-hand/finished.riglab",
-    "sha256": "8ad687f109ba18640f132dcbff0f09916d28343fe35b3e97cf9f4a08e82ec4dc",
-    "originalSha256": "965da38de90d8aa1b0437afac6d12a8106ebd5e411f03ea159014419a65d58ce",
-    "capturedUtc": "2026-12-02T08:01:14.617322+00:00",
+    "sha256": "8d72fafebb0465a3728a171ba60bdda928151698e1630236596fa3f3f28daf10",
+    "originalSha256": "8f441f736c89ae4bad4b1cfbc34bb932302940caffb1716c8dc751125495846a",
+    "capturedUtc": "2026-12-02T11:21:51.027083+00:00",
     "native": true
   },
   "walk-cycle-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "3ff7e9be44796487ca0152e88c136bfbec481ead19458ece3b66e714ff6706c9",
     "flags": [
       "--academy-view",
@@ -2403,7 +2403,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2463,13 +2463,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/walk-cycle/checkpoint.riglab",
-    "sha256": "a4a939b2560066d6e6713e363699b3694c085a3f78f1d8ac093438d5540962bf",
-    "originalSha256": "af1fcc3d8e51deabb466bcd47fea9b3e180f536cc845dd0cc65d850d5da503f8",
-    "capturedUtc": "2026-12-02T08:01:16.493296+00:00",
+    "sha256": "3f6f96644b213236e3d0e59870f62a3058f6db6cff5beeda5d68390c02139740",
+    "originalSha256": "bf653b21ab9d0bb1ca89303c2da09dbc7ba575258a44157156497a8060fe7205",
+    "capturedUtc": "2026-12-02T11:21:52.599326+00:00",
     "native": true
   },
   "walk-cycle-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
     "flags": [
       "--academy-view",
@@ -2483,7 +2483,7 @@
       "Nova",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2543,13 +2543,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/walk-cycle/start.riglab",
-    "sha256": "5447ee1dadf8cd09d71e1f7e0fde6a03733217866cfd1350f07b66a499eb8d41",
-    "originalSha256": "307acff78e3f1eb1dae1f7ba9696ed8d01d834c330e9601880ce6fd58fab94d7",
-    "capturedUtc": "2026-12-02T08:01:16.460332+00:00",
+    "sha256": "c7e0d3d757977099f428d09098c5390f60ca8b85042a9c36081b8f1c8641c2bf",
+    "originalSha256": "d1030647293a844b77c7869903a675fce2628709c3e0615cd7ccd9efc7c36fa0",
+    "capturedUtc": "2026-12-02T11:21:51.810340+00:00",
     "native": true
   },
   "walk-cycle-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d57f9cfef72ad7e91f8529e2bdddb778363863cfb96637b5fecb24b975b55605",
     "flags": [
       "--academy-view",
@@ -2562,7 +2562,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2622,13 +2622,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/walk-cycle/finished.riglab",
-    "sha256": "ffa1bfdf8601aeaadc2a34e75bde947242640e013be01e29a12ab5ebe8ae5ea6",
-    "originalSha256": "7ef5dcaa134290eb6cd8901897fa48dc9f4fb42509f8dd75f7fde2db0ad9bda6",
-    "capturedUtc": "2026-12-02T08:01:18.375830+00:00",
+    "sha256": "6ffce8a617ae2e41bd39bc429d306d0355f91074d5eb04bb9f4d4275c9c595c2",
+    "originalSha256": "52d62e90106d694783afa4ae6ce79d96fae8b62071652bc64cc3611a1dfb9eb5",
+    "capturedUtc": "2026-12-02T11:21:53.459859+00:00",
     "native": true
   },
   "head-turn-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "21ddead6c254e5ec64d01020c9511b4c6d80e50c5483fcc27387769324e83cef",
     "flags": [
       "--academy-view",
@@ -2642,7 +2642,7 @@
       "Head views",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2702,13 +2702,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/head-turn/start.riglab",
-    "sha256": "e0042abe31a089fe683e96859c714b241797dd9442026a114d4f634760fa5a5c",
-    "originalSha256": "86de40373ef25976ff1c82376151f7ee10eb9cc5c4f754c806b3e03cee27edd3",
-    "capturedUtc": "2026-12-02T08:01:18.420205+00:00",
+    "sha256": "0a16d1b26c6fcd4b60b833163e6937638536203fc8953db1834c7cca2557eb85",
+    "originalSha256": "09617705ff030203447926da95c1d6123f98bc88feaff3386de037da01b17a48",
+    "capturedUtc": "2026-12-02T11:21:54.344053+00:00",
     "native": true
   },
   "head-turn-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cf526cb701611abe11848eb479a9b2da93cc0718489cb212a35ab04111ad0185",
     "flags": [
       "--academy-view",
@@ -2721,7 +2721,7 @@
       "--select-layer",
       "Head views"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2781,13 +2781,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/head-turn/finished.riglab",
-    "sha256": "9bdbae5e987131dda295524b03fbc9b31f040ab3b1284353dac46257aa7510b0",
-    "originalSha256": "9327cb382fa2762809ce48177448cfb199a8da7f403072be24a36d97babdd3ee",
-    "capturedUtc": "2026-12-02T08:01:20.225974+00:00",
+    "sha256": "27ff908020c80c2b2ee6175fda8a090a8416f5f4850aebb548cc6d031cb00679",
+    "originalSha256": "dbef76d1b4545aca391929e05e2f43e972d98d16e9a7d6abdd2beb937bd42a1c",
+    "capturedUtc": "2026-12-02T11:21:55.888142+00:00",
     "native": true
   },
   "head-turn-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "f1e3d3760b72fc20651c5746f81e767b369c15f219ef1558aa9cf8983c7faf90",
     "flags": [
       "--academy-view",
@@ -2801,7 +2801,7 @@
       "Head views",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2861,13 +2861,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/head-turn/checkpoint.riglab",
-    "sha256": "e4e68dade05b02048bf1e1c5462ed4ebb8a3e682b2cf2cf01f4e997ce46b0d48",
-    "originalSha256": "0119c998c60f95d070880ccecb26df0c0a67938c9359a6e29bc6aa55003edf66",
-    "capturedUtc": "2026-12-02T08:01:20.339581+00:00",
+    "sha256": "3f34b36c542aa91ee6e9ee179c110611a79b79cf76e8cb9c02d6d88af6011401",
+    "originalSha256": "87fc72f6d5968e4e742497d5308d15270271bf02f498f8c105c09a2848901773",
+    "capturedUtc": "2026-12-02T11:21:55.111761+00:00",
     "native": true
   },
   "facial-expressions-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "9ef326761fe12a9ea993464e298ab5abdaa65a02fcebc281ba02a1a93cf471ea",
     "flags": [
       "--academy-view",
@@ -2881,7 +2881,7 @@
       "Face expressions",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -2941,13 +2941,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-expressions/checkpoint.riglab",
-    "sha256": "96431a3b1676f5b8f17ef7a034a80881725b8ec78cb9ee387e4d7b2498bdae5d",
-    "originalSha256": "61f51bc577ef48f7ae7a9640769b8e85520a8c8ab675523559669fda003baa19",
-    "capturedUtc": "2026-12-02T08:01:21.941423+00:00",
+    "sha256": "ff1a01ba8aea258d84a1938866edfe70c9fcef6c26e7433af8493c8213758756",
+    "originalSha256": "24208107cfbb3f0d7ceddba86dd2aa9ffc5eb01a98e28d13bd69cb147b2a4b73",
+    "capturedUtc": "2026-12-02T11:21:57.620722+00:00",
     "native": true
   },
   "facial-expressions-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "682733040fc050f94923ef7f2f2380b1d8cfa129af51244011f57ce892c35758",
     "flags": [
       "--academy-view",
@@ -2961,7 +2961,7 @@
       "Face expressions",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3021,13 +3021,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-expressions/start.riglab",
-    "sha256": "75ee633af5e304fd79797bc00d8f14def464d2b2517dd08b66620eedb623ef16",
-    "originalSha256": "17efaf2d975c70e81480d46957e98874c761cc586e3c27d08ddda0b4d771f08c",
-    "capturedUtc": "2026-12-02T08:01:21.987472+00:00",
+    "sha256": "eff1dfa35e112230eddc02092df5ae172803cc7a54bca9f00c3677a7582a5a19",
+    "originalSha256": "fc313f8a8f3852e14866b7e5d3b5aa7ce95206dc4e62fc5f1f063c3c30c84be8",
+    "capturedUtc": "2026-12-02T11:21:56.852708+00:00",
     "native": true
   },
   "facial-expressions-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "b268b844c7feea7c05110284da3792fd98cf103c01718404fa9d5ff0f6ad1b40",
     "flags": [
       "--academy-view",
@@ -3040,7 +3040,7 @@
       "--select-layer",
       "Face expressions"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3100,13 +3100,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-expressions/finished.riglab",
-    "sha256": "febc38efb180f9148de5d40c2609f93fafca602d0091522ae9239739dd487267",
-    "originalSha256": "751a0ea16adf55a2a87b3504337def65cb9f6ceed10ac4888167f3084b8223cf",
-    "capturedUtc": "2026-12-02T08:01:23.692741+00:00",
+    "sha256": "cc883395c66b096526e65aace9735e444a620ff3400d4c7afffd8bda17fba681",
+    "originalSha256": "6057ed3d14a8102c1ca36d9b41f46ee81ee29621cf24997754bcee57e001b3dd",
+    "capturedUtc": "2026-12-02T11:21:58.482801+00:00",
     "native": true
   },
   "talking-character-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "4752113ab88cf1bd8b5fe93eb1f9e6e43cb03fa78649ca581291dd39f3a318cb",
     "flags": [
       "--academy-view",
@@ -3120,7 +3120,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3180,13 +3180,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/talking-character/start.riglab",
-    "sha256": "a6ea02ce74d63e1b021088ce1c2f27b85722f5ad5eef1c760462333d996147d5",
-    "originalSha256": "bb4b7968fe28e1e1750a4118b623b1b29f463eb0e1b0a6b58192fbc4d49964f6",
-    "capturedUtc": "2026-12-02T08:01:23.726465+00:00",
+    "sha256": "01030d8ea5631b97d2cbc1e0ab23ef61ee4f72ae45142a3c02da7997f899c2ef",
+    "originalSha256": "5edf8596fecac832b2ab078c2af69c6bef60049b8867a04ffe57ce0a632b163a",
+    "capturedUtc": "2026-12-02T11:21:59.567936+00:00",
     "native": true
   },
   "talking-character-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "669da572d98a306b0a0ab794ebc8d546e1b7db740aece9bcfd6fa6006ded9c2b",
     "flags": [
       "--academy-view",
@@ -3199,7 +3199,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3259,13 +3259,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/talking-character/checkpoint.riglab",
-    "sha256": "4711526684ad0a92434fabe3960fee9956f691db321bd6ea4c29315d0a926191",
-    "originalSha256": "10456564f09b6502e702c41cdbd645815734031e48e54b022f6146f190d81b1a",
-    "capturedUtc": "2026-12-02T08:01:25.119078+00:00",
+    "sha256": "d9bbe264b24ebac6060b5e2a90ba7552b5a83bce55e2788d88e919545661e0f3",
+    "originalSha256": "be753558f9af1ebf1e74a6f89054613d841b960fb3392ad7affbc243b33ac96a",
+    "capturedUtc": "2026-12-02T11:22:00.370488+00:00",
     "native": true
   },
   "talking-character-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "2e7d73020e61917ce471a4d38d149472cba505d5b20a2d191293b4cb0c7cc9b6",
     "flags": [
       "--academy-view",
@@ -3278,7 +3278,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3338,13 +3338,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/talking-character/finished.riglab",
-    "sha256": "e26873f35b2814de00cd9075808400cc1b020f83b3593163b3b75e872ea5a209",
-    "originalSha256": "a94348419b85e9734a4854f088015d73d89b29ac2ad831677028b1c5f5b3f2dc",
-    "capturedUtc": "2026-12-02T08:01:25.119977+00:00",
+    "sha256": "185b8728f7155d8a6e73ccad239d39676fadabc12806fc4432281b73d4bda56b",
+    "originalSha256": "04c556bfa321b558d7370437c61ada158a48aa69d9d342e65aa47b63510b6a1c",
+    "capturedUtc": "2026-12-02T11:22:01.607657+00:00",
     "native": true
   },
   "reusable-rig-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
     "flags": [
       "--academy-view",
@@ -3358,7 +3358,7 @@
       "Nova",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3418,13 +3418,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/reusable-rig/start.riglab",
-    "sha256": "5447ee1dadf8cd09d71e1f7e0fde6a03733217866cfd1350f07b66a499eb8d41",
-    "originalSha256": "307acff78e3f1eb1dae1f7ba9696ed8d01d834c330e9601880ce6fd58fab94d7",
-    "capturedUtc": "2026-12-02T08:01:26.643043+00:00",
+    "sha256": "c7e0d3d757977099f428d09098c5390f60ca8b85042a9c36081b8f1c8641c2bf",
+    "originalSha256": "d1030647293a844b77c7869903a675fce2628709c3e0615cd7ccd9efc7c36fa0",
+    "capturedUtc": "2026-12-02T11:22:02.642467+00:00",
     "native": true
   },
   "facial-correctives-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "417afe1c03e1f8434269843032692d67958f33dc62b2b035b5e587f4b1d564a9",
     "flags": [
       "--academy-view",
@@ -3438,7 +3438,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3498,13 +3498,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-correctives/start.riglab",
-    "sha256": "cdcf34e83be14b9c59687150c9ec7f33057a990b27e0eee28c0600ed955858f4",
-    "originalSha256": "bf5e7fa92a3044dd66e62af1aff280a859e96befb0c2338694b63d6ff626a8fd",
-    "capturedUtc": "2026-12-02T08:01:28.011339+00:00",
+    "sha256": "d07808935ef6c805d5d13647293419acd64426da4c9930a2abbad9b2d826392b",
+    "originalSha256": "6568307a0ac6a14c29877f298204b7c8edc8812ac00d6d47fd7c0c77689c82a2",
+    "capturedUtc": "2026-12-02T11:22:04.970597+00:00",
     "native": true
   },
   "facial-correctives-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "7e63032a49de4fe8d53a1abb3fb9dc431cb23f17878cf84dec355ac22f6959b1",
     "flags": [
       "--academy-view",
@@ -3518,7 +3518,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3578,13 +3578,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-correctives/checkpoint.riglab",
-    "sha256": "49a70d8614dc5df9a15b82a4728b87e4c8062408952ec79489a1d5af0304b324",
-    "originalSha256": "8489b0ec6084a5f7236e9eae3ecc19c41b65431873846b76a34accf102dd1ebe",
-    "capturedUtc": "2026-12-02T08:01:29.313254+00:00",
+    "sha256": "bd9a8ec7f02d6fb4c74b0826abdd8b5ae780d28d83d9091ed41f83b72a3932d7",
+    "originalSha256": "47eb4d653cbd3e526c01a92e483686e870663ee24f467fcaacda3ee3ebf13fe7",
+    "capturedUtc": "2026-12-02T11:22:05.810069+00:00",
     "native": true
   },
   "facial-correctives-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "4c9c73da3d99380e47a1b17553759af4f25598bfd934fe10a2803cade0c27f53",
     "flags": [
       "--academy-view",
@@ -3597,7 +3597,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3657,13 +3657,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/facial-correctives/finished.riglab",
-    "sha256": "f0cf00f648d63f1ae084a412dc91fe02531092be0bd90706fcce767a267824ea",
-    "originalSha256": "201100e9d8e23f160777645f306cbfddde112846404088ceaadf8abdfd2e7d19",
-    "capturedUtc": "2026-12-02T08:01:29.321714+00:00",
+    "sha256": "930f59f70ae04ba931f0b5930a3cdbb455567cc00a8bef2534e25d49bb650ff2",
+    "originalSha256": "b87e81476b746765b79b59887e949a89a34827a30462b462915a0a14982b8364",
+    "capturedUtc": "2026-12-02T11:22:06.615767+00:00",
     "native": true
   },
   "limb-mesh-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
     "flags": [
       "--academy-view",
@@ -3677,7 +3677,7 @@
       "Front forearm",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3737,13 +3737,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/limb-mesh/start.riglab",
-    "sha256": "4ce745570151946d466c0b1108a3b50c57aefc09b60d100211b068f7e6eebbd5",
-    "originalSha256": "00b8b545feba07be83167f43a97cb84d35004e60008bf02e5b39ad44b9bb832f",
-    "capturedUtc": "2026-12-02T08:01:30.571924+00:00",
+    "sha256": "2169f7ed6534c1c691b8083cd535f31376a1bf9f11184b7dd68507cf93ea683d",
+    "originalSha256": "b3ca99849baf9a0426782b8be2de683c99d633388eba80ffcd3b7c2c8ffffae3",
+    "capturedUtc": "2026-12-02T11:22:07.524115+00:00",
     "native": true
   },
   "limb-mesh-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "f5eb28e85eee8e60f276a14403bdc401fd1fa9636b98d5b07cf6a8a77464350b",
     "flags": [
       "--academy-view",
@@ -3757,7 +3757,7 @@
       "Front forearm",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3817,13 +3817,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/limb-mesh/checkpoint.riglab",
-    "sha256": "eb2392c4319dc537028978c7adb50085bf6837038d56f010322815efe23b8817",
-    "originalSha256": "1f3fe057ea789d28faaf17e90bc2bddee027be4243fd8b2ff76012ca1c765873",
-    "capturedUtc": "2026-12-02T08:01:30.559459+00:00",
+    "sha256": "f7dc154766f133072cb344e90921664c6ae4f00a7fed42ab1578edec9200b357",
+    "originalSha256": "6a909d32f980f9629ddb047e40c8e3b99581754a73c9bfaa9d36e77cf8634913",
+    "capturedUtc": "2026-12-02T11:22:08.534800+00:00",
     "native": true
   },
   "limb-mesh-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "c21cc0e280247507004a568a3b198594e985cc80464c042b14ff74a0b95156fd",
     "flags": [
       "--academy-view",
@@ -3836,7 +3836,7 @@
       "--select-layer",
       "Front forearm"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3896,13 +3896,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/limb-mesh/finished.riglab",
-    "sha256": "234c1bdb4bad20ebd2b85366f70043291774435a5f7129a4aba6420028190910",
-    "originalSha256": "9d6c9ff081999e88ba00fba6a21b08c519433d25185e97afcbd7cc08b2c6d4f4",
-    "capturedUtc": "2026-12-02T08:01:31.807296+00:00",
+    "sha256": "4fc20337ec40592f67ad62e8f92b9471a60b771ccdf5f55283679bd2342b603b",
+    "originalSha256": "7f32fe77ca55f0503b301cb5e0171a8a0773f49ac428aed0956501304d59f9a6",
+    "capturedUtc": "2026-12-02T11:22:09.292196+00:00",
     "native": true
   },
   "run-cycle-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
     "flags": [
       "--academy-view",
@@ -3916,7 +3916,7 @@
       "Nova",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -3976,13 +3976,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/run-cycle/start.riglab",
-    "sha256": "5447ee1dadf8cd09d71e1f7e0fde6a03733217866cfd1350f07b66a499eb8d41",
-    "originalSha256": "307acff78e3f1eb1dae1f7ba9696ed8d01d834c330e9601880ce6fd58fab94d7",
-    "capturedUtc": "2026-12-02T08:01:31.793780+00:00",
+    "sha256": "c7e0d3d757977099f428d09098c5390f60ca8b85042a9c36081b8f1c8641c2bf",
+    "originalSha256": "d1030647293a844b77c7869903a675fce2628709c3e0615cd7ccd9efc7c36fa0",
+    "capturedUtc": "2026-12-02T11:22:09.986288+00:00",
     "native": true
   },
   "run-cycle-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "ce18d559ad8692f0ddb9eda2974c3b9bbeff2e36f447cc335ee2b1b34b93a03a",
     "flags": [
       "--academy-view",
@@ -3995,7 +3995,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4055,13 +4055,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/run-cycle/checkpoint.riglab",
-    "sha256": "08917cc4539a5f9ae22e6e244a63eb1043dddaa1ec8a91b66a02493a993dcc42",
-    "originalSha256": "7ae6c19eabf05c1cf128e5c12124cb06158fac54962ff0dd7e4a573a26188b63",
-    "capturedUtc": "2026-12-02T08:01:32.949948+00:00",
+    "sha256": "e890068e2dd9bd1d41f8cf740e0bf123db8ab8882ef501014d3e20f47a011c56",
+    "originalSha256": "9f467b690431cf1b660227df053559a7a84797f03b15f4e1935f3d31d1934a9f",
+    "capturedUtc": "2026-12-02T11:22:10.875348+00:00",
     "native": true
   },
   "run-cycle-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "1ccb53e9d36ddf4f843e41516fd4b8a11f30ae95169b7d7ec78751eb37a51ac7",
     "flags": [
       "--academy-view",
@@ -4074,7 +4074,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4134,13 +4134,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/run-cycle/finished.riglab",
-    "sha256": "562355353806ee3478dfb1fcd90864761ee9fff9f99a611679c5e1c171f10776",
-    "originalSha256": "c2960dc7b1c298514f16f07823f6f66e9d828e998d4e0149711c375b66679f6b",
-    "capturedUtc": "2026-12-02T08:01:32.958984+00:00",
+    "sha256": "362368aa397897d790ce8f8b867a0c9bdda547abf089bd01a28e69f12438e76b",
+    "originalSha256": "c369eff4591f16d10a0bde4ca124dcebf907f454c38b647bafd9f35691caf382",
+    "capturedUtc": "2026-12-02T11:22:11.777646+00:00",
     "native": true
   },
   "acting-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "23ddc79198090f5210675e66361cdb7826628ab4327df22d8ee4a924d6a3d81b",
     "flags": [
       "--academy-view",
@@ -4154,7 +4154,7 @@
       "Nova",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4214,13 +4214,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/acting/start.riglab",
-    "sha256": "d861669a82dd52955ac7adb699c96a1b8f94a118b92f5e38c9f77c88eac080bc",
-    "originalSha256": "190cfd8141f709b5891bfd1cd2c0d006f72650e670e2dea026e3123f83f49091",
-    "capturedUtc": "2026-12-02T08:01:34.221765+00:00",
+    "sha256": "83a97ded10514be459ec006fa3574c6d21c3b2bcec18e5eb13e08436c8c98987",
+    "originalSha256": "7004a64a170cd3b49fae6e728adf7dd7bfda3fbd7f95934a98f52ea676831332",
+    "capturedUtc": "2026-12-02T11:22:12.415479+00:00",
     "native": true
   },
   "acting-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "8d11e20a57e9c1e2683ef77ed1b06250ad9b2e8fefe1ec83857fb86ae945196d",
     "flags": [
       "--academy-view",
@@ -4233,7 +4233,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4293,13 +4293,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/acting/checkpoint.riglab",
-    "sha256": "a305e1d079db38cb0482d0d438978db7d718bbb07f34dfee11ad20fc0b420a01",
-    "originalSha256": "630a9fd4e6af9bb171ab3a8eb6fb4dba6390587613b60d0222cbb61aab98f24e",
-    "capturedUtc": "2026-12-02T08:01:34.173404+00:00",
+    "sha256": "26d01fcb492a60c01148a4bb5895320b117c15983ce844b0469d32650c7112bb",
+    "originalSha256": "c275855013010fa5c849bf302d867b787b3f085164eea5d3931b77fc4578a95a",
+    "capturedUtc": "2026-12-02T11:22:13.466678+00:00",
     "native": true
   },
   "acting-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "629286cf652f8eef8e202d85e031b979f57fd886ace8659e4781053ad87c595d",
     "flags": [
       "--academy-view",
@@ -4312,7 +4312,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4372,13 +4372,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/acting/finished.riglab",
-    "sha256": "7c52a7138d057c6ba43ee9bd5c513679570534734eece0e1413f4d4a66d57b89",
-    "originalSha256": "1a47fa62a61d5462759d68286282f357ef0acf361b28141a95f005b87af7067d",
-    "capturedUtc": "2026-12-02T08:01:35.386625+00:00",
+    "sha256": "fca11a66caa78a9a371154c2d8378fe4014a32c70738688c308364c7bac8fc2a",
+    "originalSha256": "42cf92303a097c4b600c502eff3676611d912754eb8673c66a3d37afacf45ecc",
+    "capturedUtc": "2026-12-02T11:22:13.722999+00:00",
     "native": true
   },
   "conversation-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "9d45ce74c27f3a69bac14f45c036f0b4dab1c5f9bad805e3cd95d53da4ee62fc",
     "flags": [
       "--academy-view",
@@ -4392,7 +4392,7 @@
       "Mouth",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4452,13 +4452,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/conversation/start.riglab",
-    "sha256": "04a4ea83bfa05551a19f6d3e1356c48bcd44171788c525122505b95b8398d89c",
-    "originalSha256": "9d2a4320965feb6346c773e85ac170f18488f9c5ae080c6c23d0c6e62739eafc",
-    "capturedUtc": "2026-12-02T08:01:35.390114+00:00",
+    "sha256": "3eed5a30f535740cb76e9cd21741672fcebdebe943384e1fae37cea4410f4744",
+    "originalSha256": "e057016b49b7effa8d9337643db4ba5c2230f64b72b906f8b58e9c25295ec887",
+    "capturedUtc": "2026-12-02T11:22:14.929045+00:00",
     "native": true
   },
   "camera-scene-start": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "efd795bdc351443e2797fbf3dfc8fb0940b18e04a70ab794b001913626873025",
     "flags": [
       "--academy-view",
@@ -4472,7 +4472,7 @@
       "Nova",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4532,13 +4532,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/start.riglab",
-    "sha256": "0a6909f920adc64b7a30cb53339b201a887611ef8b5a9bc6067283cc8d1a43ae",
-    "originalSha256": "3dfa701a0f1024cba07790ac4c1ff12f5c1e2a00b7ccda4295938653249a4924",
-    "capturedUtc": "2026-12-02T08:01:37.842339+00:00",
+    "sha256": "e578e837ac31256d602e9e41432625533acf327d4bc44d8c7f21981b2ad6f120",
+    "originalSha256": "c494bd244cbe2241234175720a4117857e2728dee56a6fc8995b7ed94b754575",
+    "capturedUtc": "2026-12-02T11:22:16.651830+00:00",
     "native": true
   },
   "camera-scene-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "f6ef1f6bb0040c2cccabb0983d9c9cbdfef98cea0966cf88a775144452fa2c1d",
     "flags": [
       "--academy-view",
@@ -4551,7 +4551,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4611,13 +4611,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/checkpoint.riglab",
-    "sha256": "39b94a775b8487ae6d1dd6a5cf1c1f1b90279f1a1d461fdf1c15bfcfec21ed2f",
-    "originalSha256": "56f6b000f066ee6f0c7899a4500b633c55829e7f89e11fbc3123a7ff91ce2dab",
-    "capturedUtc": "2026-12-02T08:01:37.814304+00:00",
+    "sha256": "586222ce1d133c2e0305c14a8251b0169202917349db96abfe38354cfa69e92a",
+    "originalSha256": "5fa2a5d8e9aad2de87c41c35efac4099b3564da7326d1872fde261719af6fc0e",
+    "capturedUtc": "2026-12-02T11:22:17.661844+00:00",
     "native": true
   },
   "workspace": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d57f9cfef72ad7e91f8529e2bdddb778363863cfb96637b5fecb24b975b55605",
     "flags": [
       "--academy-view",
@@ -4630,7 +4630,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4690,13 +4690,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/walk-cycle/finished.riglab",
-    "sha256": "6ab4e16c8a05207233ea15f7c1fe0f8fdef8379a764f9847ae9e5f9f5bff9061",
-    "originalSha256": "a9b57a95a611424d51638aa69ba29e35c6a802a5d7a8b245320faebfc78a32ad",
-    "capturedUtc": "2026-12-02T08:01:38.946432+00:00",
+    "sha256": "f2b90d6ab7f97b87eae2eba8039a75e73b3904f96ae20f9285f6d68de12d9ece",
+    "originalSha256": "4e99f5a619c12709adcb3b5fcf9f9614f313dd87748bf308cf18ddd4fe95fcac",
+    "capturedUtc": "2026-12-02T11:22:19.034331+00:00",
     "native": true
   },
   "drawing": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -4712,7 +4712,7 @@
       "--academy-tool",
       "Freehand"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4772,13 +4772,13 @@
     "setup": true,
     "tool": "Freehand",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "a82db0522f6573919d988f54c92c72244a47e57e290ae6b387886fc41e4a09a2",
-    "originalSha256": "ffa0caf8cf48be57123672e52c25e03ec7cccc34516d4b3fdcbde171b673182f",
-    "capturedUtc": "2026-12-02T08:01:39.988383+00:00",
+    "sha256": "7727f0e8aabd0c50814a2c28febca346fd9d3ba0296b333f27f0398a42a38564",
+    "originalSha256": "d4530f99f5704133f186f28451f2d329af47f55e6cde32d53a9f639baa0521e4",
+    "capturedUtc": "2026-12-02T11:22:20.116316+00:00",
     "native": true
   },
   "points": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -4794,7 +4794,7 @@
       "--academy-tool",
       "EditPoints"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4854,13 +4854,13 @@
     "setup": true,
     "tool": "EditPoints",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "38695458eb7ed76cd2b0f293aa1d2f33ff8d4de589e52aa0816f18453504c8a9",
-    "originalSha256": "06ba3dd3d15e4b127c6f5052afc0197734b66fcd12313268066e3dc703eb0260",
-    "capturedUtc": "2026-12-02T08:01:41.052823+00:00",
+    "sha256": "a33ba019cb455e285acd7a65e0eb902c30a10d96bcc3a2473c51f3431dd5baa2",
+    "originalSha256": "69286e0105b92ac5e191a062031b04e1a1af001a42ba055bdce1dde247230208",
+    "capturedUtc": "2026-12-02T11:22:21.025995+00:00",
     "native": true
   },
   "camera-scene-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
     "flags": [
       "--academy-view",
@@ -4873,7 +4873,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -4933,13 +4933,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/finished.riglab",
-    "sha256": "85820ac694d3d3a5675f4cf748e0fb765a3e0ceff70f81ee2002c8205213d61d",
-    "originalSha256": "b05fcf196d53e3a3010056cbc5adb0b4f6c7459095466366ceabebceebeb16c1",
-    "capturedUtc": "2026-12-02T08:01:40.730592+00:00",
+    "sha256": "63fe2430e0591d520efbdc08f51de40cc9061e44194e6d624974ec499aea8609",
+    "originalSha256": "1b27a45146108b4e89d9b4d7d6bcadf9c6457f8158fa1c58745904873de9f089",
+    "capturedUtc": "2026-12-02T11:22:19.852111+00:00",
     "native": true
   },
   "layers": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -4953,7 +4953,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5013,13 +5013,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "87f91b177e2b92ef3390da7cc2d8bd795e8df568bdd2664a9227941c816db17e",
-    "originalSha256": "27560960fb06d15dcf0ac13bf81099bae521436119efb87f1ae353a75a62a7d5",
-    "capturedUtc": "2026-12-02T08:01:42.224016+00:00",
+    "sha256": "10f7d21d4a0a3fa4cf60c9e44ed56746c3f7788b861899f3dfbd2b02b8a87361",
+    "originalSha256": "4fe6084e68418420d92a022b49ccaec27c1154f91ebba0f16b3e3ef16950849a",
+    "capturedUtc": "2026-12-02T11:22:22.238984+00:00",
     "native": true
   },
   "shapes": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "50c3a60ec3e5420ab3afb60f7575b722c90d34386749b724a44a103e53762fc0",
     "flags": [
       "--academy-view",
@@ -5035,7 +5035,7 @@
       "--academy-tool",
       "Ellipse"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5095,13 +5095,13 @@
     "setup": true,
     "tool": "Ellipse",
     "sourceProject": "academy-website/dist/assets/projects/simple-face/finished.riglab",
-    "sha256": "dedc6e47d66d3ec7e3c10e4df673ab354c7b48bef5ee062879641e1c1a740b5d",
-    "originalSha256": "c00faed9b2ac7e44773c73203253cc7e1ab9bf6baa0fbf2505047cf6c82e27a6",
-    "capturedUtc": "2026-12-02T08:01:41.801503+00:00",
+    "sha256": "619059c3a95d0e729e4d2c56bd4ba780fb5b0dc24f9eca606a445b7cf3900c3e",
+    "originalSha256": "b5833f9bfc95cc935262c3bfbdd1be485ae0519b4b952c9f97b8d065f0014d3a",
+    "capturedUtc": "2026-12-02T11:22:21.579140+00:00",
     "native": true
   },
   "bones": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
     "flags": [
       "--academy-view",
@@ -5117,7 +5117,7 @@
       "--academy-tool",
       "AddBone"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5177,13 +5177,13 @@
     "setup": true,
     "tool": "AddBone",
     "sourceProject": "academy-website/dist/assets/projects/full-body-skeleton/finished.riglab",
-    "sha256": "6f3fad2cb8daf369c1bab30b76d42244d1eabf628135622667f2d67a95b32ce5",
-    "originalSha256": "4b93930d2f9426de88583d4eeabb47297f8d74e0e926dbfa6e7e1aaa6c06ade1",
-    "capturedUtc": "2026-12-02T08:01:42.877860+00:00",
+    "sha256": "8c633ccf4da214fa000f501d46aff0e6b7d8fde5c065819e08881c8e150c7e23",
+    "originalSha256": "3f5cacae0bef96d87988f416594445c6cc7d07f90ec6afef9a94aef59accec3d",
+    "capturedUtc": "2026-12-02T11:22:22.908684+00:00",
     "native": true
   },
   "binding": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -5199,7 +5199,7 @@
       "--academy-tool",
       "Weights"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5259,13 +5259,13 @@
     "setup": true,
     "tool": "Weights",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "698302e328a7878a407e344ebb8c78fe30f7336eb56422f2901618e9c125c6d3",
-    "originalSha256": "b12702e1962869640733db91d21db3c38898d6b9969f586335e876e9ff6cb62b",
-    "capturedUtc": "2026-12-02T08:01:43.416948+00:00",
+    "sha256": "6c4532d293427cf05f1cd5dd4438d459936d09056b5c17ada7e02ffdfa36d6ad",
+    "originalSha256": "7fdc1b4036e1bed8740242be618c7d74a0816fa5893fa8c6f61553643b10437d",
+    "capturedUtc": "2026-12-02T11:22:23.930767+00:00",
     "native": true
   },
   "weights": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -5281,7 +5281,7 @@
       "--academy-tool",
       "Weights"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5341,13 +5341,13 @@
     "setup": true,
     "tool": "Weights",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "698302e328a7878a407e344ebb8c78fe30f7336eb56422f2901618e9c125c6d3",
-    "originalSha256": "b12702e1962869640733db91d21db3c38898d6b9969f586335e876e9ff6cb62b",
-    "capturedUtc": "2026-12-02T08:01:44.452400+00:00",
+    "sha256": "6c4532d293427cf05f1cd5dd4438d459936d09056b5c17ada7e02ffdfa36d6ad",
+    "originalSha256": "7fdc1b4036e1bed8740242be618c7d74a0816fa5893fa8c6f61553643b10437d",
+    "capturedUtc": "2026-12-02T11:22:24.479233+00:00",
     "native": true
   },
   "rig-test": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -5363,7 +5363,7 @@
       "--academy-tool",
       "TestBones"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5423,13 +5423,13 @@
     "setup": true,
     "tool": "TestBones",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "c5980ea7ec861471efb9f879fe1c94f0e345ad85ab1e3763a8793af831e768de",
-    "originalSha256": "14ad50b53cad6072f0256bd9a8fb9cce87787727a9d72f2f04da4c125b79b76f",
-    "capturedUtc": "2026-12-02T08:01:44.829463+00:00",
+    "sha256": "63825397bc61a10cfd5fcd2b946329cdd3e5b13f3be9c4ee65a657806dc6ca94",
+    "originalSha256": "fe35748dba274b3d1c3023190d45facec770da30dc04cae08f57c29ae962c63e",
+    "capturedUtc": "2026-12-02T11:22:25.266160+00:00",
     "native": true
   },
   "timeline": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d57f9cfef72ad7e91f8529e2bdddb778363863cfb96637b5fecb24b975b55605",
     "flags": [
       "--academy-view",
@@ -5442,7 +5442,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5502,13 +5502,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/walk-cycle/finished.riglab",
-    "sha256": "6ab4e16c8a05207233ea15f7c1fe0f8fdef8379a764f9847ae9e5f9f5bff9061",
-    "originalSha256": "a9b57a95a611424d51638aa69ba29e35c6a802a5d7a8b245320faebfc78a32ad",
-    "capturedUtc": "2026-12-02T08:01:45.682078+00:00",
+    "sha256": "f2b90d6ab7f97b87eae2eba8039a75e73b3904f96ae20f9285f6d68de12d9ece",
+    "originalSha256": "4e99f5a619c12709adcb3b5fcf9f9614f313dd87748bf308cf18ddd4fe95fcac",
+    "capturedUtc": "2026-12-02T11:22:25.679304+00:00",
     "native": true
   },
   "curves": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "47d39b59ebc7f049af7f69731ad9d2513fd49375dab94d4b14b150632d9939d4",
     "flags": [
       "--academy-view",
@@ -5521,7 +5521,7 @@
       "--select-layer",
       "Ball"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5581,13 +5581,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/bouncing-ball/finished.riglab",
-    "sha256": "0c6ab322b88db7d800feabb394ecac8b3ddd080f0cb03fe05d9d5d8530c57092",
-    "originalSha256": "5bc8aa99b69cbabe71e07ef206daec224e59ac4f579fa9daa4673dc32503700b",
-    "capturedUtc": "2026-12-02T08:01:46.129513+00:00",
+    "sha256": "edfa4c143447c87109090a4bf05836c43fefaf3e0cffa495242f86104cacb269",
+    "originalSha256": "9138c9931735a4532a60f98f599093c2f33ba0c2103bbdd40931167e966f8f88",
+    "capturedUtc": "2026-12-02T11:22:26.802062+00:00",
     "native": true
   },
   "correctives": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "4c9c73da3d99380e47a1b17553759af4f25598bfd934fe10a2803cade0c27f53",
     "flags": [
       "--academy-view",
@@ -5602,7 +5602,7 @@
       "--academy-tool",
       "Corrective"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5662,13 +5662,13 @@
     "setup": false,
     "tool": "Corrective",
     "sourceProject": "academy-website/dist/assets/projects/facial-correctives/finished.riglab",
-    "sha256": "d1406c642ec3eff0a1a716263ebaabd265a09be7f209f4e263f652fed8168933",
-    "originalSha256": "d4c94f9051d6fa2cd336ca471259591c611019f3ffa0c6c522fbece0842b9920",
-    "capturedUtc": "2026-12-02T08:01:47.443522+00:00",
+    "sha256": "62d00a78569628192314ca361790494486933c550a791bdee0ab2668265b6e69",
+    "originalSha256": "96ba3907ef43d74ea17790ee5844d3a8977661fd74a3c410fcee29b00a211ee6",
+    "capturedUtc": "2026-12-02T11:22:27.865910+00:00",
     "native": true
   },
   "mesh": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "c21cc0e280247507004a568a3b198594e985cc80464c042b14ff74a0b95156fd",
     "flags": [
       "--academy-view",
@@ -5681,7 +5681,7 @@
       "--select-layer",
       "Front forearm"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5741,13 +5741,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/limb-mesh/finished.riglab",
-    "sha256": "234c1bdb4bad20ebd2b85366f70043291774435a5f7129a4aba6420028190910",
-    "originalSha256": "9d6c9ff081999e88ba00fba6a21b08c519433d25185e97afcbd7cc08b2c6d4f4",
-    "capturedUtc": "2026-12-02T08:01:48.562216+00:00",
+    "sha256": "4fc20337ec40592f67ad62e8f92b9471a60b771ccdf5f55283679bd2342b603b",
+    "originalSha256": "7f32fe77ca55f0503b301cb5e0171a8a0773f49ac428aed0956501304d59f9a6",
+    "capturedUtc": "2026-12-02T11:22:28.814795+00:00",
     "native": true
   },
   "switches": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "cf526cb701611abe11848eb479a9b2da93cc0718489cb212a35ab04111ad0185",
     "flags": [
       "--academy-view",
@@ -5760,7 +5760,7 @@
       "--select-layer",
       "Head views"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5820,13 +5820,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/head-turn/finished.riglab",
-    "sha256": "58b3a2de57305a8933f1f6da8953af3b39752e2706ba148eb7d62b5d9767a668",
-    "originalSha256": "d32c4084b3595ef0c0c347d17a558017dd3447c2dd3137246f3100a7adeba306",
-    "capturedUtc": "2026-12-02T08:01:48.582728+00:00",
+    "sha256": "e89520180d7d0c30133238fe6955ea31346c382656b79e3389928f220a88e100",
+    "originalSha256": "4892649453dcc25b2a83396d13a23af761cdf588face2147fd12ffdc6436618f",
+    "capturedUtc": "2026-12-02T11:22:29.519790+00:00",
     "native": true
   },
   "raster": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
     "flags": [
       "--academy-view",
@@ -5840,7 +5840,7 @@
       "Woven paint",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -5900,13 +5900,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "output/r1-woven-motion.riglab",
-    "sha256": "df766e957894e5143ab4c1bde026df1f16b1fd73d261014514a14c4f1e5b48b3",
-    "originalSha256": "069f2ad6c76f4deafa752153bda3e1b04663568cd90434b24e20ba7cac70d8ab",
-    "capturedUtc": "2026-12-02T08:01:49.815371+00:00",
+    "sha256": "3139c3ff74e33530db30e8e0434d047d6ef8efaf82ccdd77e5b092465ca79f3d",
+    "originalSha256": "b63ee25b463484157c0d878df42446b873ad8ac733c66e3829dc8df78e2c23c6",
+    "capturedUtc": "2026-12-02T11:22:30.256007+00:00",
     "native": true
   },
   "text": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "77cba7b4e60143e0922730622f7dbf8a407ef420ff79c5fb6c3b813dc4491c82",
     "flags": [
       "--academy-view",
@@ -5920,19 +5920,19 @@
       "--academy-tool",
       "Text"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
-        102.0,
+        94.0,
         1022.5,
-        673.0
+        681.0
       ],
       "context": [
         0.0,
         61.0,
         1440.0,
-        41.0
+        33.0
       ],
       "floating": {},
       "groups": {
@@ -5949,16 +5949,16 @@
           "active": "Layers",
           "rect": [
             1145.0,
-            368.0,
+            360.0,
             289.0,
-            401.0
+            409.0
           ]
         },
         "Inspector": {
           "active": "Style / Properties",
           "rect": [
             1148.0,
-            111.0,
+            103.0,
             283.0,
             253.0
           ]
@@ -5980,13 +5980,13 @@
     "setup": true,
     "tool": "Text",
     "sourceProject": "output/d4-text.riglab",
-    "sha256": "35a79b2c1aa3d898b0684f0cfde900f3b27b74872cb3437704c78ecc0da1efa2",
-    "originalSha256": "2fca67ea26882f3552c3c097b584c50c6b7a6fbf5086919c308d8f1301a8e4c8",
-    "capturedUtc": "2026-12-02T08:01:49.728879+00:00",
+    "sha256": "52392076146faf4f98a600604bf7ddf6e50703158fd5ed0d0c3d6a26a03068e9",
+    "originalSha256": "3a26e8788b022d8287b70c94fad5cbc274d792525f7b1de6f2db051050750efd",
+    "capturedUtc": "2026-12-02T11:22:31.004066+00:00",
     "native": true
   },
   "exposures": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "eb20d7cc2cb998dc0863ec0407d2f5680fbd4689977ca97fb9f7eef5be3d5317",
     "flags": [
       "--academy-view",
@@ -5999,7 +5999,7 @@
       "--select-layer",
       "Ball \u00b7 bounce"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6059,13 +6059,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/f1-timing.riglab",
-    "sha256": "0d8bf9f721efd00dd0822a495822fc9dd00840b0872127863158a2ef4f242988",
-    "originalSha256": "70af6e83f94f5a2a359327cbab723f19a5a5bb6d6de8f5479caa3afad785eff7",
-    "capturedUtc": "2026-12-02T08:01:51.169623+00:00",
+    "sha256": "97c32f7da7b53541a840bdba67e51e5427eee63eea12e3d8064b6fab2625524b",
+    "originalSha256": "57dd946761c9bd4e04f7ba7d2bb6427fe098887f01f79fbc16e769e0c5fc89d1",
+    "capturedUtc": "2026-12-02T11:22:31.679615+00:00",
     "native": true
   },
   "onions": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "eb20d7cc2cb998dc0863ec0407d2f5680fbd4689977ca97fb9f7eef5be3d5317",
     "flags": [
       "--academy-view",
@@ -6078,7 +6078,7 @@
       "--select-layer",
       "Ball \u00b7 bounce"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6138,13 +6138,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/f1-timing.riglab",
-    "sha256": "f2f459db1831475b2b9b220461f97b6c638590559b837e062188381a38bbff31",
-    "originalSha256": "ef76d82772390404634a112bb3055cc431fd360d3b5c681db08545411c7b8d0d",
-    "capturedUtc": "2026-12-02T08:01:51.173900+00:00",
+    "sha256": "f524a0f964c15accf28255b7504256a1cd9bedb81ed1cfbc268337b12d5d4e45",
+    "originalSha256": "498246eb98037690afcee961b036a35510cdc419863820609c6d60070ca3a54d",
+    "capturedUtc": "2026-12-02T11:22:32.413554+00:00",
     "native": true
   },
   "camera": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
     "flags": [
       "--academy-view",
@@ -6157,7 +6157,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6217,13 +6217,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/finished.riglab",
-    "sha256": "85820ac694d3d3a5675f4cf748e0fb765a3e0ceff70f81ee2002c8205213d61d",
-    "originalSha256": "b05fcf196d53e3a3010056cbc5adb0b4f6c7459095466366ceabebceebeb16c1",
-    "capturedUtc": "2026-12-02T08:01:53.859709+00:00",
+    "sha256": "63fe2430e0591d520efbdc08f51de40cc9061e44194e6d624974ec499aea8609",
+    "originalSha256": "1b27a45146108b4e89d9b4d7d6bcadf9c6457f8158fa1c58745904873de9f089",
+    "capturedUtc": "2026-12-02T11:22:34.855811+00:00",
     "native": true
   },
   "3d": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "c295bde9254641f39f762143ed464346eb2aa9837983378cb1914fcf47e10bdd",
     "flags": [
       "--academy-view",
@@ -6236,7 +6236,7 @@
       "--select-layer",
       "Teal cube"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6296,13 +6296,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/sc1-depth-studio.riglab",
-    "sha256": "dc528e4eebe735340928f547f96d7cd9d8031037add32c566bdec7349b5816ce",
-    "originalSha256": "1bc224fc4064a9469b9280e100150665568bc6cb14c19697eddb9e8c49331df8",
-    "capturedUtc": "2026-12-02T08:01:54.528260+00:00",
+    "sha256": "7549dd1b1aaac44bf3aa32b2f97cb091423f9f1d00f5fde94679200944ead354",
+    "originalSha256": "2dd36036f91f7865c990f8423b99c903e54ba248e3bfa7313fa3190f45561d38",
+    "capturedUtc": "2026-12-02T11:22:35.760796+00:00",
     "native": true
   },
   "effects": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "d3aa6377373e285c8e9aff9d98915f43659d6ef6ab07f2cc2fa6e94ba59b7a57",
     "flags": [
       "--academy-view",
@@ -6315,7 +6315,7 @@
       "--select-layer",
       "Luminance reveal"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6375,13 +6375,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/e1-light-and-shade.riglab",
-    "sha256": "0000692843a05ade946e051788ed8a899cd3d317131369e2bc4e15cee6597e19",
-    "originalSha256": "c662f7c1845261414a65f5be6c655fd7730890dd0cc9adff5b701ada4a5f2377",
-    "capturedUtc": "2026-12-02T08:01:54.955093+00:00",
+    "sha256": "88a62d1ad1e360396848db4d138d041b00bc7c2e4d83bb85549e364f972a7091",
+    "originalSha256": "047a8d87bd560cf4605d88bf20d915be50506f657201727f37ec423a0c22197b",
+    "capturedUtc": "2026-12-02T11:22:36.564243+00:00",
     "native": true
   },
   "audio": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "2e7d73020e61917ce471a4d38d149472cba505d5b20a2d191293b4cb0c7cc9b6",
     "flags": [
       "--academy-view",
@@ -6394,7 +6394,7 @@
       "--select-layer",
       "Mouth"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6454,13 +6454,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/talking-character/finished.riglab",
-    "sha256": "e26873f35b2814de00cd9075808400cc1b020f83b3593163b3b75e872ea5a209",
-    "originalSha256": "a94348419b85e9734a4854f088015d73d89b29ac2ad831677028b1c5f5b3f2dc",
-    "capturedUtc": "2026-12-02T08:01:55.600780+00:00",
+    "sha256": "185b8728f7155d8a6e73ccad239d39676fadabc12806fc4432281b73d4bda56b",
+    "originalSha256": "04c556bfa321b558d7370437c61ada158a48aa69d9d342e65aa47b63510b6a1c",
+    "capturedUtc": "2026-12-02T11:22:36.796165+00:00",
     "native": true
   },
   "tracking": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "26cba09e3a1ab634e0363f6c579811659ce07a0e6bd73d7f109e05b61da84c50",
     "flags": [
       "--academy-view",
@@ -6471,7 +6471,7 @@
       "1440",
       "1020"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6531,13 +6531,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/tr1-surface-studio.riglab",
-    "sha256": "103ec517bf35091ec23215207154fdb6125fd9ebc501a50fc40097ad095b93b6",
-    "originalSha256": "0651edbe13ad270758132bd7ca926e11689ab0a736c648db7d1d603df7709111",
-    "capturedUtc": "2026-12-02T08:01:56.050667+00:00",
+    "sha256": "da67e253dcf1ff9963c3c11ccfe77ad436c3efba6caa1f7ea4c4ea3622e49456",
+    "originalSha256": "65352dcdbe63c12581bf1c30670040de5611f1fd6e16cb2ff68f795fff34a148",
+    "capturedUtc": "2026-12-02T11:22:38.004273+00:00",
     "native": true
   },
   "delivery": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
     "flags": [
       "--academy-view",
@@ -6550,7 +6550,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6610,13 +6610,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/finished.riglab",
-    "sha256": "cede7bfd3ae2aa771e79aadb2339835061a2b26c8e8f6a29e4358e1f4954c860",
-    "originalSha256": "86f92145b918d7e3740357935b6089dcb79729bc4908de74263b149e7dbcac89",
-    "capturedUtc": "2026-12-02T08:01:58.503874+00:00",
+    "sha256": "93249e0d88195e919a50bac173bc1cf508f23f4d344effae5026e9bba16d7164",
+    "originalSha256": "a5089b0f14fb8660e0fe4dfd398d0135d39c146b9bf15c9bdf80782e17671afb",
+    "capturedUtc": "2026-12-02T11:22:39.649067+00:00",
     "native": true
   },
   "output": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
     "flags": [
       "--academy-view",
@@ -6629,7 +6629,7 @@
       "--select-layer",
       "Nova"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6689,13 +6689,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/finished.riglab",
-    "sha256": "a28ddfce49533e9bb71ca428b7ff4074780ab6b6b47b6aa3173226b4cae0b5d8",
-    "originalSha256": "b2a549e33f538e4587658fb9d2334acb7c7e7651dba2aa18faac0eabbf23be68",
-    "capturedUtc": "2026-12-02T08:01:58.783798+00:00",
+    "sha256": "01f08b1a1c97423fa420eafd748825c793fba2bd497c3477cbeae350e43da173",
+    "originalSha256": "3b5afac74710eab50ddd35fa0232494a0ca67877a3ba86a7c7cebe31c985d3d5",
+    "capturedUtc": "2026-12-02T11:22:40.788028+00:00",
     "native": true
   },
   "import": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -6709,7 +6709,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6769,13 +6769,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "eb8f442eb24116833e9105e628c38f2501d5ddfe29009c1b9cbd8664ce7ec30a",
-    "originalSha256": "3922741d4eadc1390667f4142a070278a1fd2eb608de4ea4bd00230f39210566",
-    "capturedUtc": "2026-12-02T08:01:59.559209+00:00",
+    "sha256": "688cc83c7e2a354e24a00dfb247d8d7f4bd522371165dd3d0b361cd502ac287a",
+    "originalSha256": "cffd193534155dd4da196be432cb2f5b68106ef8845e3d55217d46a8892a56cf",
+    "capturedUtc": "2026-12-02T11:22:40.712031+00:00",
     "native": true
   },
   "project-settings": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -6789,7 +6789,7 @@
       "Torso",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6849,13 +6849,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "8209062bc16d29360ae8fa49196f5d6027a4380f4a858d3de7e5f7cdcb6918cd",
-    "originalSha256": "a714b2e0d4c5a8b50b298f431471c037dee1110e43edad533f9a3f80bf8d1e3c",
-    "capturedUtc": "2026-12-02T08:01:59.832884+00:00",
+    "sha256": "a2df30a74d1042f661d202557bbf2708e645da649661e7763f4be777b18f893d",
+    "originalSha256": "2c7a7d332e86898e110aa04fefd882171a8115b8b2db0559c3c00acb9f8e2214",
+    "capturedUtc": "2026-12-02T11:22:42.093469+00:00",
     "native": true
   },
   "procedural": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "5e12551ef4c008988e215b32a2d1c36b6f356fe201534d016a33b68fae474ef8",
     "flags": [
       "--academy-view",
@@ -6866,7 +6866,7 @@
       "1440",
       "1020"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -6926,13 +6926,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "output/m7-motion.riglab",
-    "sha256": "71ecbb2f9e0346c2a299cf203725fe659295c188d71611f1d630ebbf46436526",
-    "originalSha256": "1f6a7d9c3e6e0f330a43b794c505cb5aa9ca92138dc7db1b1c1da4b87b72370b",
-    "capturedUtc": "2026-12-02T08:02:00.911430+00:00",
+    "sha256": "533c2493bc9f25a0492134dfb8f9546c65c081d7769fe2de50289e3b3022fc18",
+    "originalSha256": "ab22daa5edd59d2d24d69bf82f8c39b6ac4511f4111070626c07d50768ed13ba",
+    "capturedUtc": "2026-12-02T11:22:43.203765+00:00",
     "native": true
   },
   "tool-EditPoints": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -6948,7 +6948,7 @@
       "--academy-tool",
       "EditPoints"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7008,13 +7008,13 @@
     "setup": true,
     "tool": "EditPoints",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "38695458eb7ed76cd2b0f293aa1d2f33ff8d4de589e52aa0816f18453504c8a9",
-    "originalSha256": "06ba3dd3d15e4b127c6f5052afc0197734b66fcd12313268066e3dc703eb0260",
-    "capturedUtc": "2026-12-02T08:02:01.649865+00:00",
+    "sha256": "a33ba019cb455e285acd7a65e0eb902c30a10d96bcc3a2473c51f3431dd5baa2",
+    "originalSha256": "69286e0105b92ac5e191a062031b04e1a1af001a42ba055bdce1dde247230208",
+    "capturedUtc": "2026-12-02T11:22:43.190760+00:00",
     "native": true
   },
   "tool-InsertAnchor": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7030,7 +7030,7 @@
       "--academy-tool",
       "InsertAnchor"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7090,13 +7090,13 @@
     "setup": true,
     "tool": "InsertAnchor",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "b3d6dc38c64889d2ebe73efc5168a6f4566fd655e77bf9ae4bc062d2f3a8856e",
-    "originalSha256": "8537f8603b85c3cf3b229abf6025650a9d57b79dacdf688bebe3e7a3b8f95997",
-    "capturedUtc": "2026-12-02T08:02:01.980612+00:00",
+    "sha256": "94b3e818c6d5f5074f8b77cf08dc994b90c7be667d01cda470fe7c02d3743da3",
+    "originalSha256": "f5e70c65be67c0093db0302ecdbbc7a8e3c8b1c8c333bc3acd1ea5152bdabb9c",
+    "capturedUtc": "2026-12-02T11:22:44.383951+00:00",
     "native": true
   },
   "tool-Pen": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7112,7 +7112,7 @@
       "--academy-tool",
       "Pen"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7172,13 +7172,13 @@
     "setup": true,
     "tool": "Pen",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "f6289d06043c94e741842e4f244ee5f12c54416e9538182f17e65196c5f65439",
-    "originalSha256": "11b4c998c1de3ba257fbe082207f68873e3dc0177d1c695b8ef745e2cda7ed48",
-    "capturedUtc": "2026-12-02T08:02:02.730563+00:00",
+    "sha256": "7542bc72ad6da6ade6e58584c37f4b028c27d9c005abef72156d1833d12cf25c",
+    "originalSha256": "0f8add89bc75d46f272c8877d174e154e9e0e2000cefebb48fb1a15a0a5c9553",
+    "capturedUtc": "2026-12-02T11:22:44.438349+00:00",
     "native": true
   },
   "tool-Freehand": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7194,7 +7194,7 @@
       "--academy-tool",
       "Freehand"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7254,13 +7254,13 @@
     "setup": true,
     "tool": "Freehand",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "a82db0522f6573919d988f54c92c72244a47e57e290ae6b387886fc41e4a09a2",
-    "originalSha256": "ffa0caf8cf48be57123672e52c25e03ec7cccc34516d4b3fdcbde171b673182f",
-    "capturedUtc": "2026-12-02T08:02:03.035876+00:00",
+    "sha256": "7727f0e8aabd0c50814a2c28febca346fd9d3ba0296b333f27f0398a42a38564",
+    "originalSha256": "d4530f99f5704133f186f28451f2d329af47f55e6cde32d53a9f639baa0521e4",
+    "capturedUtc": "2026-12-02T11:22:45.475202+00:00",
     "native": true
   },
   "tool-Ink": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7276,7 +7276,7 @@
       "--academy-tool",
       "Ink"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7336,13 +7336,13 @@
     "setup": true,
     "tool": "Ink",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "4d635a1e6e181a9900657f803efae0a1348bc2e608ce9198d0ad6ea00911e923",
-    "originalSha256": "b23f239aee66bb0287d247abca2f877ceead1a7c5b362c2c4a8f89b78ffb93e5",
-    "capturedUtc": "2026-12-02T08:02:03.805339+00:00",
+    "sha256": "ec2a29d07872829aa42ceb2aca8aaa2d99cd48449eed67f06165902afec77ebb",
+    "originalSha256": "394ed05613cd3cbfd8617e7bd0a9762cf8cdf6a930fea88372e08f1efad8a241",
+    "capturedUtc": "2026-12-02T11:22:45.439390+00:00",
     "native": true
   },
   "tool-Rectangle": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7358,7 +7358,7 @@
       "--academy-tool",
       "Rectangle"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7418,13 +7418,13 @@
     "setup": true,
     "tool": "Rectangle",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "8aa3458bfa599dc6e7bf4d0cc5550612bdaab352ceec6c63802395961cbbd0fd",
-    "originalSha256": "1a03a5af5cf1b2e250c84728b9bde540ae9b2e3ca36a6f173f81a49ea08703dc",
-    "capturedUtc": "2026-12-02T08:02:04.065308+00:00",
+    "sha256": "d287c558b79f190c025e9289f9d39dd18e0df4073b6566a9be64e5c82f375269",
+    "originalSha256": "436f3aebf4fbfe140a23310f45c55cc5591ef52d30a39d1c7d258f9b93aa16c6",
+    "capturedUtc": "2026-12-02T11:22:46.477317+00:00",
     "native": true
   },
   "tool-Ellipse": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7440,7 +7440,7 @@
       "--academy-tool",
       "Ellipse"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7500,13 +7500,13 @@
     "setup": true,
     "tool": "Ellipse",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "588e73eb671c0298c81312207819f5d98d4e4c52a350a4c279823de9be726f0b",
-    "originalSha256": "4e0ff94074d74873ab2b5b3fe003987f4fe910c2188d86ee4498006a681bea90",
-    "capturedUtc": "2026-12-02T08:02:04.851041+00:00",
+    "sha256": "1520a0b05c451509dd5254a7dc79827a6e99410e4d5657a16e891009b775df55",
+    "originalSha256": "1ac8c747be9d94268533dcf63296339220f586c052c58fedd6495c45b38ca9bb",
+    "capturedUtc": "2026-12-02T11:22:46.464077+00:00",
     "native": true
   },
   "tool-RasterPaint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
     "flags": [
       "--academy-view",
@@ -7522,7 +7522,7 @@
       "--academy-tool",
       "RasterPaint"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7582,13 +7582,13 @@
     "setup": true,
     "tool": "RasterPaint",
     "sourceProject": "output/r1-woven-motion.riglab",
-    "sha256": "63bf1e4cd4aaaa5f099518980778852193f5da8c3100564732f3aa0428e60c5d",
-    "originalSha256": "82bd263b88712dc575e09c3f0129778c7d851194b08cdbce3793fb101f338523",
-    "capturedUtc": "2026-12-02T08:02:05.204480+00:00",
+    "sha256": "0147fb47c846650781b349321bd32a8044c0f7e4a20fa6d2710861d4c10dac98",
+    "originalSha256": "0232f4133f7f6df815999fba8851fc2350b16dce4e0a53b1551dd6bba83770ce",
+    "capturedUtc": "2026-12-02T11:22:47.528734+00:00",
     "native": true
   },
   "tool-RasterErase": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
     "flags": [
       "--academy-view",
@@ -7604,7 +7604,7 @@
       "--academy-tool",
       "RasterErase"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7664,13 +7664,13 @@
     "setup": true,
     "tool": "RasterErase",
     "sourceProject": "output/r1-woven-motion.riglab",
-    "sha256": "a8500c27d0ccb64bf973e0f38de4ae6c16e021ea3daa391cb1ccf2f799a42ba0",
-    "originalSha256": "25e1cc4d3187bbfd008e7cc24e5e453fdf93881a9d1d9c950a84c21c9bbed643",
-    "capturedUtc": "2026-12-02T08:02:06.042037+00:00",
+    "sha256": "82b0f6a0173e69e3b74b86be7e4c3bae5179c0fc25f8db497e2b97176493abc0",
+    "originalSha256": "944d90d5888a3d5a8532fb44372e77a77d1636fa86eed8a28e8f3324eab95694",
+    "capturedUtc": "2026-12-02T11:22:47.548284+00:00",
     "native": true
   },
   "tool-VectorFill": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7686,7 +7686,7 @@
       "--academy-tool",
       "VectorFill"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7746,13 +7746,13 @@
     "setup": true,
     "tool": "VectorFill",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "79950b21866e6147d6ae08db5fd5aa29d82a596e6876728e90bcfd29c6aaf847",
-    "originalSha256": "824c5b45d6920b60938a57ba85505ec75db2e1e34801da358f35de99238fc6af",
-    "capturedUtc": "2026-12-02T08:02:07.290097+00:00",
+    "sha256": "c47a9fe6f7e41d08aaf778f02810bf9e3c66264184c0247114f9de4c6d92657e",
+    "originalSha256": "d2fb4d0037b880b5202f7fb3898c2b9cfad1f1afb3155fb4742708a05c56aee1",
+    "capturedUtc": "2026-12-02T11:22:48.595553+00:00",
     "native": true
   },
   "tool-SelectShape": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -7768,7 +7768,7 @@
       "--academy-tool",
       "SelectShape"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7828,13 +7828,13 @@
     "setup": true,
     "tool": "SelectShape",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "6f35f1ae5cf4aa906150d30e2f052c4d6d60fed1524c7be863829a536139c631",
-    "originalSha256": "e0b4e338bc1ccb64f79751c628eedc35b8e0831d37fc3411e9353b376abb5987",
-    "capturedUtc": "2026-12-02T08:02:06.242886+00:00",
+    "sha256": "43937bc9814c056226656b8079106d84a0ab998dd393bf28850b9c86efc093ad",
+    "originalSha256": "3e96bf711c3dad044922ab0415d380e40817c00ee1796e3b109ec82e85f9fa8d",
+    "capturedUtc": "2026-12-02T11:22:48.594917+00:00",
     "native": true
   },
   "tool-AddBone": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -7850,7 +7850,7 @@
       "--academy-tool",
       "AddBone"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7910,13 +7910,13 @@
     "setup": true,
     "tool": "AddBone",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "9805444717dd75e9ae0ecd88da8036e9e3475eaf96fc75674bd7c41a00b0b4cf",
-    "originalSha256": "a5101305575085ef5bac91c5142298b60de2fb10dfad4c697ae5136f6b89a275",
-    "capturedUtc": "2026-12-02T08:02:08.739974+00:00",
+    "sha256": "f47717c2ad65ae36babda7694b077c123e6704f323200eb1f7c287be5fa7947d",
+    "originalSha256": "65f3e2644cdca58ae49067b0076841862d5675afe8b30b42761625bed25cc5fb",
+    "capturedUtc": "2026-12-02T11:22:49.895700+00:00",
     "native": true
   },
   "tool-RasterFill": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
     "flags": [
       "--academy-view",
@@ -7932,7 +7932,7 @@
       "--academy-tool",
       "RasterFill"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -7992,13 +7992,13 @@
     "setup": true,
     "tool": "RasterFill",
     "sourceProject": "output/r1-woven-motion.riglab",
-    "sha256": "02d68d23dca4d88927f88701238adb1934d37fe12a38cb656683780ba38bdc8b",
-    "originalSha256": "7635c31d2acc95423d476ff822dc2b239eb357effdd9e55dafa558283f2abb5a",
-    "capturedUtc": "2026-12-02T08:02:07.436527+00:00",
+    "sha256": "3dd42b094d7e30e22d577dfa86a15c21a3586006eec8b0d808ed48ba174492d5",
+    "originalSha256": "8f605a10e1739dafe9c3470d1f694d1da17345c4ae3b5475023e2eb023eced44",
+    "capturedUtc": "2026-12-02T11:22:49.929208+00:00",
     "native": true
   },
   "tool-PoseBones": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -8013,7 +8013,7 @@
       "--academy-tool",
       "PoseBones"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8073,13 +8073,13 @@
     "setup": false,
     "tool": "PoseBones",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "c8baafd4f76f4061c41d693f72ee81ad5ebb6fe78e5728b5f7f5fd16323d89a7",
-    "originalSha256": "be9981d6355aee4e84ac59a7b0bd0cf4eea43251e399156448354a8e95366fb9",
-    "capturedUtc": "2026-12-02T08:02:08.756293+00:00",
+    "sha256": "223a9a0d3be96823f70b67b16c7419a600d783832ec2e6bb5798f173d79b675e",
+    "originalSha256": "97f2fffffe73550d9b675c53907ad982cd1d886faffa5bbf05debc5331b85fec",
+    "capturedUtc": "2026-12-02T11:22:50.872980+00:00",
     "native": true
   },
   "tool-TestBones": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -8095,7 +8095,7 @@
       "--academy-tool",
       "TestBones"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8155,13 +8155,13 @@
     "setup": true,
     "tool": "TestBones",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "c5980ea7ec861471efb9f879fe1c94f0e345ad85ab1e3763a8793af831e768de",
-    "originalSha256": "14ad50b53cad6072f0256bd9a8fb9cce87787727a9d72f2f04da4c125b79b76f",
-    "capturedUtc": "2026-12-02T08:02:10.104177+00:00",
+    "sha256": "63825397bc61a10cfd5fcd2b946329cdd3e5b13f3be9c4ee65a657806dc6ca94",
+    "originalSha256": "fe35748dba274b3d1c3023190d45facec770da30dc04cae08f57c29ae962c63e",
+    "capturedUtc": "2026-12-02T11:22:50.855425+00:00",
     "native": true
   },
   "tool-Corrective": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "4c9c73da3d99380e47a1b17553759af4f25598bfd934fe10a2803cade0c27f53",
     "flags": [
       "--academy-view",
@@ -8176,7 +8176,7 @@
       "--academy-tool",
       "Corrective"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8236,13 +8236,13 @@
     "setup": false,
     "tool": "Corrective",
     "sourceProject": "academy-website/dist/assets/projects/facial-correctives/finished.riglab",
-    "sha256": "d1406c642ec3eff0a1a716263ebaabd265a09be7f209f4e263f652fed8168933",
-    "originalSha256": "d4c94f9051d6fa2cd336ca471259591c611019f3ffa0c6c522fbece0842b9920",
-    "capturedUtc": "2026-12-02T08:02:11.227277+00:00",
+    "sha256": "62d00a78569628192314ca361790494486933c550a791bdee0ab2668265b6e69",
+    "originalSha256": "96ba3907ef43d74ea17790ee5844d3a8977661fd74a3c410fcee29b00a211ee6",
+    "capturedUtc": "2026-12-02T11:22:51.902352+00:00",
     "native": true
   },
   "tool-Weights": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
     "flags": [
       "--academy-view",
@@ -8258,7 +8258,7 @@
       "--academy-tool",
       "Weights"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8318,13 +8318,13 @@
     "setup": true,
     "tool": "Weights",
     "sourceProject": "academy-website/dist/assets/projects/arm-rig/finished.riglab",
-    "sha256": "698302e328a7878a407e344ebb8c78fe30f7336eb56422f2901618e9c125c6d3",
-    "originalSha256": "b12702e1962869640733db91d21db3c38898d6b9969f586335e876e9ff6cb62b",
-    "capturedUtc": "2026-12-02T08:02:10.130222+00:00",
+    "sha256": "6c4532d293427cf05f1cd5dd4438d459936d09056b5c17ada7e02ffdfa36d6ad",
+    "originalSha256": "7fdc1b4036e1bed8740242be618c7d74a0816fa5893fa8c6f61553643b10437d",
+    "capturedUtc": "2026-12-02T11:22:51.936039+00:00",
     "native": true
   },
   "tool-MoveLayer": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -8340,7 +8340,7 @@
       "--academy-tool",
       "MoveLayer"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8400,13 +8400,13 @@
     "setup": true,
     "tool": "MoveLayer",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "430f8bec8c7ed75c66a54239bb405b6e67eb9db83d0fae3b8427c075612955c1",
-    "originalSha256": "4d0646d158bacb597fe0ac1c38989cb6f36598819c26b9c3d7be352254318612",
-    "capturedUtc": "2026-12-02T08:02:11.188837+00:00",
+    "sha256": "65930ed2a3c697d98bd4fbaf1818a01529f7d62ffb73268cdbcf98b3f7ce0d93",
+    "originalSha256": "118ebcc5feb114b1613c2aa5a75a914f047ed96ee973a9c4dadd3c9e2046c8ba",
+    "capturedUtc": "2026-12-02T11:22:52.899029+00:00",
     "native": true
   },
   "tool-RotateLayer": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -8422,7 +8422,7 @@
       "--academy-tool",
       "RotateLayer"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8482,13 +8482,13 @@
     "setup": true,
     "tool": "RotateLayer",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "8091a68467871e07530b70fd789188f22c5370a3346684dd0e285dce1a75285f",
-    "originalSha256": "6d2681a86c81bc7dac0e7c839a2aa1f21f78e5d2991c42a988d23531cb10d69d",
-    "capturedUtc": "2026-12-02T08:02:12.269210+00:00",
+    "sha256": "b090066fd5555af8f43d4ef86d0d11aab7beb02c74c56af68248cadd549a8355",
+    "originalSha256": "2d33b214c2ce310e7a983d24b85f1c67d1770f8b30904126b5bb07f0b0c274bd",
+    "capturedUtc": "2026-12-02T11:22:52.911408+00:00",
     "native": true
   },
   "tool-ScaleLayer": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -8504,7 +8504,7 @@
       "--academy-tool",
       "ScaleLayer"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8564,13 +8564,13 @@
     "setup": true,
     "tool": "ScaleLayer",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "6fd1c4e802c8f17d592885d8128c3468900462c09e110f0d06db4edd96aa98ee",
-    "originalSha256": "142cac25b8ad157d1b7f47043ae4f4fa854d41291d16885d68edf8363f523d1f",
-    "capturedUtc": "2026-12-02T08:02:12.264299+00:00",
+    "sha256": "18c5bc3025d93e85753c32739316afbda7f0ee2a4133e0cfec796a3ec3a7604e",
+    "originalSha256": "49873259ae559f0ac285785ab27bb2c8cb83801e0d423c5e313f520b82f4461c",
+    "capturedUtc": "2026-12-02T11:22:54.239045+00:00",
     "native": true
   },
   "tool-Text": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "50c3a60ec3e5420ab3afb60f7575b722c90d34386749b724a44a103e53762fc0",
     "flags": [
       "--academy-view",
@@ -8586,19 +8586,19 @@
       "--academy-tool",
       "Text"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
-        102.0,
+        94.0,
         1022.5,
-        673.0
+        681.0
       ],
       "context": [
         0.0,
         61.0,
         1440.0,
-        41.0
+        33.0
       ],
       "floating": {},
       "groups": {
@@ -8615,16 +8615,16 @@
           "active": "Layers",
           "rect": [
             1145.0,
-            368.0,
+            360.0,
             289.0,
-            401.0
+            409.0
           ]
         },
         "Inspector": {
           "active": "Style / Properties",
           "rect": [
             1148.0,
-            111.0,
+            103.0,
             283.0,
             253.0
           ]
@@ -8646,13 +8646,13 @@
     "setup": true,
     "tool": "Text",
     "sourceProject": "academy-website/dist/assets/projects/simple-face/finished.riglab",
-    "sha256": "c847a31959f24916b4d44e32f7c841e9e36e4d94b22650be46cbd05de5ec97b6",
-    "originalSha256": "563cf103843ecb1d0711a9255123ad8999626edf9861ed11524f2cb6a1a6c40c",
-    "capturedUtc": "2026-12-02T08:02:13.313758+00:00",
+    "sha256": "62e084e0bac28d28448f183763117e05b8e5949db84456f090c1bdb92aae9739",
+    "originalSha256": "89e6b7c11d8403f04f3586aad38c8237ea03c4bb22d43a685d167957ee00f29e",
+    "capturedUtc": "2026-12-02T11:22:54.417210+00:00",
     "native": true
   },
   "tool-PanView": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -8668,7 +8668,7 @@
       "--academy-tool",
       "PanView"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8728,13 +8728,13 @@
     "setup": true,
     "tool": "PanView",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "3cae4d2b6be28f1f375eb9a02c056ab0f298ce784268a3b97c2279554882a86f",
-    "originalSha256": "a285100ecf21fd8fe8551d1d925188c4fdd95d42fab6da60f4cedf5d6ca3dcff",
-    "capturedUtc": "2026-12-02T08:02:14.331780+00:00",
+    "sha256": "f3ab69de1a91a0638f972b82be9481dde20d468794409bd913d86cf54e48dce9",
+    "originalSha256": "bed995eabaa7119b6d8b6c46828309e6d8c1816e4d622ad9842235021de4a565",
+    "capturedUtc": "2026-12-02T11:22:55.361361+00:00",
     "native": true
   },
   "tool-ZoomView": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
     "flags": [
       "--academy-view",
@@ -8750,7 +8750,7 @@
       "--academy-tool",
       "ZoomView"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8810,13 +8810,13 @@
     "setup": true,
     "tool": "ZoomView",
     "sourceProject": "academy-website/dist/assets/projects/cartoon-character/finished.riglab",
-    "sha256": "75e5796a34ed759470a88e064555252fad69940d3500621d52208852ebff2405",
-    "originalSha256": "bd4f287953ccb5e887451588cfcc7ed4322d1906b3a28b94f8ea88833355d964",
-    "capturedUtc": "2026-12-02T08:02:15.304192+00:00",
+    "sha256": "94191ca8c4f5d708625a48d1a67c418a4f69abaf4ac9c4bf16b5a4c9e544fa76",
+    "originalSha256": "b0113082802b9456ae6ddffb718b0ab004ec03020339d38abaa31dd74926b84e",
+    "capturedUtc": "2026-12-02T11:22:56.334087+00:00",
     "native": true
   },
   "tool-CameraPan": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
     "flags": [
       "--academy-view",
@@ -8831,7 +8831,7 @@
       "--academy-tool",
       "CameraPan"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8891,13 +8891,13 @@
     "setup": false,
     "tool": "CameraPan",
     "sourceProject": "academy-website/dist/assets/projects/camera-scene/finished.riglab",
-    "sha256": "293f8d382f0ccadc9491acb2ddc58019ce084ce9b2d831246b33a4546d0e2d43",
-    "originalSha256": "501aa7f22660796395ada5717b4c8162a4e83c67fea2b781c043fca28d01e2ec",
-    "capturedUtc": "2026-12-02T08:02:15.135531+00:00",
+    "sha256": "9a23090a2e345dad0274db279966c7cbb8dfcd59dbd2ca49a73c462649c3b7aa",
+    "originalSha256": "bba2f543cbb0cf81698f636181c328717d4502d9474e59a14b8407a39283aae5",
+    "capturedUtc": "2026-12-02T11:22:58.447175+00:00",
     "native": true
   },
   "reusable-rig-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "3b8f5c5a02081c17a84f105b360fafcf1bec6959710d5a003bbc1cc066b28d0c",
     "flags": [
       "--academy-view",
@@ -8911,7 +8911,7 @@
       "character",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -8971,13 +8971,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/reusable-rig/checkpoint.riglab",
-    "sha256": "89dbc429a7cf361273105bbe5ca080621054231b77e0a971c90476db31d5143c",
-    "originalSha256": "010f46fe13c2c5ddc187496ef89c8d37c3bb44db73ef2103d9f55cd6c0bf18c6",
-    "capturedUtc": "2026-12-02T08:01:26.634187+00:00",
+    "sha256": "cdc517c9b1f303456b388b39b16e47d792b7311198b12273ae3a89767ff3d5f6",
+    "originalSha256": "7d83455352e05418069c30b41a32292600ab4822c3e02db5ca015317e18b7a49",
+    "capturedUtc": "2026-12-02T11:22:03.519630+00:00",
     "native": true
   },
   "reusable-rig-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "afb6cab6cd601d6b57c62f2ca06ee081dd912e4d74f0b3f194e0293e9ab0ec76",
     "flags": [
       "--academy-view",
@@ -8990,7 +8990,7 @@
       "--select-layer",
       "character"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -9050,13 +9050,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/reusable-rig/finished.riglab",
-    "sha256": "9f0371243dda4ca84f89b4e17c6a5b1aedcd73f705a088069acef1d6a21063f3",
-    "originalSha256": "b673ce1a0af4911030352874afac9e714fbf68d8a82bdc92b80411e8d78dbf40",
-    "capturedUtc": "2026-12-02T08:01:28.000616+00:00",
+    "sha256": "0ee04912e316094f18a20c08a4b11569cd58d3b30c9862ae2217fbb371ff0d48",
+    "originalSha256": "143575d7a1ee7e15a2e1569d1ae4fd1103f42bd35d7a307ea1cb5f4a1856dbb0",
+    "capturedUtc": "2026-12-02T11:22:04.188431+00:00",
     "native": true
   },
   "conversation-checkpoint": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "229f2ada49aeeb8e0ff4f39a4a73be6c9f9e01b3a302523720016ed856defa9f",
     "flags": [
       "--academy-view",
@@ -9070,7 +9070,7 @@
       "backdrop",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -9130,13 +9130,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/conversation/checkpoint.riglab",
-    "sha256": "dae628fb28efc6c411892d7da0cc0bbebfc917831009a30f91f4b922ddccd1de",
-    "originalSha256": "3ee7ab3cdeb2362674c4d6dc89e712d6fbf9f6f0a67ad8037ae7d94867d97f1c",
-    "capturedUtc": "2026-12-02T08:01:36.645671+00:00",
+    "sha256": "8693bc4ee923ce6508fd38f4ee1bc2b357527917a66fa24e05722c360158cf17",
+    "originalSha256": "19c2f57439fed61ae6ddae82344b741c2b5643066f0f7e1a5ef3fb259286b92d",
+    "capturedUtc": "2026-12-02T11:22:15.236021+00:00",
     "native": true
   },
   "conversation-finished": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "aebacda6ce5bcfaff4e532a6a8bb28bac699e9fa33540d53534bc920676baaa2",
     "flags": [
       "--academy-view",
@@ -9149,7 +9149,7 @@
       "--select-layer",
       "backdrop"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -9209,13 +9209,13 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/conversation/finished.riglab",
-    "sha256": "daf7b06d97fb5ea517dd9b0e072992299200fb5241bf699b40dce95901dc4624",
-    "originalSha256": "39a9872d41319420a1acf47168e62bfee85b947385590dbd276285c85c152aa6",
-    "capturedUtc": "2026-12-02T08:01:36.642466+00:00",
+    "sha256": "9d318281bc4fa13215fe1eef0b3c8e266eaa75c675e9db82288b5e85dc3304ae",
+    "originalSha256": "633cf3a179e948fc9cbbc90704b58eaf2d9a0ea45cdf6d59ecde567e24f42640",
+    "capturedUtc": "2026-12-02T11:22:16.291313+00:00",
     "native": true
   },
   "characters": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "afb6cab6cd601d6b57c62f2ca06ee081dd912e4d74f0b3f194e0293e9ab0ec76",
     "flags": [
       "--academy-view",
@@ -9229,7 +9229,7 @@
       "character",
       "--setup"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -9289,13 +9289,13 @@
     "setup": true,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/reusable-rig/finished.riglab",
-    "sha256": "7b15481ab4bce0014b135f16473dcbfb0283726406de26974b690a60ba9cb1dd",
-    "originalSha256": "dafe633f8d59f3c77c6bf40f37ba3d7e700c910a697ef5e140162c5859bdc6cd",
-    "capturedUtc": "2026-12-02T08:02:00.580767+00:00",
+    "sha256": "9ffd909171ccb48cadbc6c8a1ba4051fd3430e83aa24421e534d8da35594c391",
+    "originalSha256": "a9db446720798e2107637a84be42e8d04bea2f88e7c128444463af26f1333e7b",
+    "capturedUtc": "2026-12-02T11:22:42.098715+00:00",
     "native": true
   },
   "actions": {
-    "binarySha256": "87e7aaaaf60836f5f15a4f24377e4a4f9a11e692bd4983a4494d3872e00521db",
+    "binarySha256": "840bd8b187135d82771ec6a734a32ef06690ac5f340671f8251fa843349d44af",
     "projectSha256": "afb6cab6cd601d6b57c62f2ca06ee081dd912e4d74f0b3f194e0293e9ab0ec76",
     "flags": [
       "--academy-view",
@@ -9308,7 +9308,7 @@
       "--select-layer",
       "character"
     ],
-    "version": "0.33.0",
+    "version": "0.34.0",
     "ui": {
       "canvas": [
         108.0,
@@ -9368,9 +9368,9 @@
     "setup": false,
     "tool": null,
     "sourceProject": "academy-website/dist/assets/projects/reusable-rig/finished.riglab",
-    "sha256": "9f0371243dda4ca84f89b4e17c6a5b1aedcd73f705a088069acef1d6a21063f3",
-    "originalSha256": "b673ce1a0af4911030352874afac9e714fbf68d8a82bdc92b80411e8d78dbf40",
-    "capturedUtc": "2026-12-02T08:01:47.069665+00:00",
+    "sha256": "0ee04912e316094f18a20c08a4b11569cd58d3b30c9862ae2217fbb371ff0d48",
+    "originalSha256": "143575d7a1ee7e15a2e1569d1ae4fd1103f42bd35d7a307ea1cb5f4a1856dbb0",
+    "capturedUtc": "2026-12-02T11:22:27.128702+00:00",
     "native": true
   }
 }

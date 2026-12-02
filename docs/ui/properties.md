@@ -1,5 +1,9 @@
 # Property forms · UX6
 
+> In **0.34.0**, the drawing bar holds color, size and pressure. Properties shows options for the active drawing tool or the selected layer. Layer Settings contains visibility, locking, parenting and disclosed animation or compositing controls. Actions lets you switch between reusable actions and placed clips. See the [current workspace manual](../../academy-website/dist/manual/workspace.html) and [shortcut reference](../../academy-website/dist/manual/shortcuts.html).
+
+The 0.34 interface draws on selection-specific properties and secondary disclosure in Illustrator, tool and object scopes in Animate, and direct brush shortcuts in Krita. [Illustrator Properties](https://helpx.adobe.com/illustrator/desktop/get-started/learn-the-basics/properties-panel-overview.html) · [Animate authoring panels](https://helpx.adobe.com/animate/desktop/workspace-and-workflow/authoring-panels.html) · [Krita shortcut guide](https://docs.krita.org/en/user_manual/introduction_from_other_software/introduction_from_photoshop.html)
+
 > Navigation in 0.31.0: earlier workspace/page names in this guide map to tools and named windows in the Window menu. See the [persistent workspace guide](persistent-workspace.md). Earlier captures show the interface at their recorded milestone.
 
 Rig Lab **0.17.0** standardizes the remaining feature inspectors with shared labeled rows, explicit units, compact layouts, summaries and progressive disclosure. Project schema remains **12**.

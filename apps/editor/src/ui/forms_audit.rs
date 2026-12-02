@@ -403,6 +403,7 @@ impl Lab {
                 Panel::Controls(2),
                 Panel::Controls(3),
                 Panel::Controls(4),
+                Panel::Controls(super::controls_ui::PLACED_CLIPS_TAB),
                 Panel::Motion(0),
                 Panel::Motion(1),
                 Panel::Motion(2),

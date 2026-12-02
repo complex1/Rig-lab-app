@@ -16,6 +16,8 @@ pub(super) struct DesktopUi {
     pub audio_tab: usize,
     pub space_armed: bool,
     pub space_panned: bool,
+    pub command_query: Option<String>,
+    pub focus_command_query: bool,
     pub tools: std::collections::BTreeMap<ToolId, Rect>,
     pub commands: std::collections::BTreeMap<String, Rect>,
     pub canvas: Option<Rect>,
@@ -41,6 +43,8 @@ impl Default for DesktopUi {
             audio_tab: 0,
             space_armed: false,
             space_panned: false,
+            command_query: None,
+            focus_command_query: false,
             tools: Default::default(),
             commands: Default::default(),
             canvas: None,
@@ -59,6 +63,30 @@ impl Default for DesktopUi {
         }
     }
 }
+fn paint_swatch(
+    ui: &mut egui::Ui,
+    paint: Option<&Paint>,
+    fallback: [f32; 4],
+    label: &str,
+) -> Option<[f32; 4]> {
+    let mut color = match paint {
+        Some(Paint::Solid(color)) => *color,
+        Some(Paint::Linear { .. } | Paint::Radial { .. }) => {
+            ui.label("Gradient");
+            fallback
+        }
+        None => fallback,
+    };
+    let hint = if matches!(paint, Some(Paint::Linear { .. } | Paint::Radial { .. })) {
+        "Replace gradient with a solid color"
+    } else {
+        label
+    };
+    ui.color_edit_button_rgba_unmultiplied(&mut color)
+        .on_hover_text(hint)
+        .changed()
+        .then_some(color)
+}
 impl Lab {
     pub(super) fn desktop_help(&mut self, ctx: &egui::Context) {
         let mut open = self.workspace.guide;
@@ -68,16 +96,16 @@ impl Lab {
                 2=>{egui::Grid::new("desktop-shortcut-reference").striped(true).show(ui,|ui|{
                     for c in commands::SHORTCUTS{if let Some(shortcut)=c.shortcut(){ui.label(ctx.format_shortcut(&shortcut));ui.label(c.label());ui.end_row();}}
                     for d in tools::TOOLS{if let Some(key)=d.key{ui.label(format!("{key:?}"));ui.label(d.name);ui.end_row();}}
-                    for (key,label) in [("Right drag","Pan workspace"),("Shift + right drag","Zoom workspace"),("Space + drag","Pan without starting playback"),("Escape","Cancel active gesture"),("Left / Right","Previous / next animation frame")]{ui.label(key);ui.label(label);ui.end_row();}
+                    for (key,label) in [("Q","Select Shape (alternate)"),("Right drag","Pan workspace"),("Shift + right drag","Zoom workspace"),("Space + drag","Pan without starting playback"),("Escape","Cancel active gesture"),("Left / Right","Previous / next animation frame")]{ui.label(key);ui.label(label);ui.end_row();}
                 });},
                 1=>{egui::Grid::new("desktop-icon-reference").num_columns(4).show(ui,|ui|{for (i,(icon,label)) in design::ICONS.iter().enumerate(){design::icon_button(ui,*icon,label,false);ui.label(*label);if i%2==1{ui.end_row();}}});ui.separator();design::slider(ui,"Preview",&mut self.workspace.sample,0. ..=1.,"");ui.checkbox(&mut self.workspace.sample_toggle,"Sample state");},
                 3=>{let mut name=self.document.name.clone();self.text_edit(ui,"Rename project",&mut name,Edit::RenameProject);ui.label(format!("{} × {} px · {:.3} fps · {} bones",self.document.width,self.document.height,self.document.animation.shot.fps(),self.document.skeleton.bones.len()));ui.label(self.file.as_ref().map_or("Not saved to a project file".into(),|p|p.display().to_string()));ui.separator();ui.strong("Import diagnostics");if self.document.diagnostics.is_empty(){ui.label("No import diagnostics.");}for note in &self.document.diagnostics{ui.label(note);}ui.separator();ui.label(format!("Rig Lab {} · private development application",env!("CARGO_PKG_VERSION")));},
                 _=>{for (title,body) in [
-                    ("Draw","Choose a destination group in Layers, select Freehand or a shape tool, then draw on the canvas. Paint defaults appear in Style. Pen Path finishes with Enter; Escape cancels a draft."),
+                    ("Draw","Press B for the brush, V to select, or F1 to see all shortcuts. Set color and size above the canvas. Press [ or ] to resize a brush or stroke. Pen Path finishes with Enter. Escape cancels a draft."),
                     ("Rig","Use Setup to create the rest skeleton. Add Bone draws head to tip. Pose Bones selects existing bones. Test Bones previews a temporary deformation and restores it when you switch tools. Point Weights exposes binding for a selected vector shape."),
                     ("Animate","Switch to Animate, choose a frame and pose or transform your selection. Auto-key controls new keys. Use Channels or Motion Graph for timing and curves. Exposures edits drawing cells; Action Clips arranges reusable actions."),
-                    ("Panels","Use Window to open named panels. Click a panel heading to collapse it, float it with its header button, or right-click the heading for placement. Drag borders to resize. Restore Default Layout restores the dock arrangement."),
-                    ("Properties","Style follows your tool and selection. Layer Settings contains layer, masking and compositing controls. Actions, Characters, Deformation, Camera / 3D, Effects, Library, Audio / Recording, Tracking and Delivery remain available in Window."),
+                    ("Panels","Open panels from Window. Drag a tab to move it or use its Panel menu. Drag a resize handle to change the dock size. Window → Workspace layouts has presets and saved layouts."),
+                    ("Properties","Properties follows your tool and selection. Select artwork to edit its appearance. Layer Settings contains visibility, parenting and compositing. Actions has separate views for reusable actions and placed clips."),
                 ]{ui.strong(title);ui.label(body);ui.add_space(8.);}}
             }});
         });
@@ -158,6 +186,16 @@ impl Lab {
                         if design::icon_button(ui, design::Icon::Save, "Save", false).clicked() {
                             self.invoke_command(Command::Save, ui.ctx());
                         }
+                        let find_hint = format!(
+                            "Find a Command · {}",
+                            ui.ctx()
+                                .format_shortcut(&Command::SearchCommands.shortcut().unwrap())
+                        );
+                        if design::icon_button(ui, design::Icon::Search, &find_hint, false)
+                            .clicked()
+                        {
+                            self.invoke_command(Command::SearchCommands, ui.ctx());
+                        }
                         ui.label(
                             RichText::new(if self.history.is_dirty() {
                                 "Modified"
@@ -184,6 +222,9 @@ impl Lab {
                     let d = tools::definition(id);
                     design::icon_button(ui, d.icon, &format!("{}\n{}", d.name, d.hint), true);
                     ui.label(d.name).on_hover_text(d.hint);
+                    if let Some(key) = d.key {
+                        design::summary(ui, format!("{key:?}"));
+                    }
                     ui.separator();
                     if ui
                         .small_button("Fit")
@@ -194,48 +235,20 @@ impl Lab {
                     }
                     ui.separator();
                     if self.tool == Tool::Drawing {
-                        let pending = !self.art.draft.is_empty();
-                        if pending {
-                            if ui.small_button("Finish").clicked() {
+                        if self.pending_cell_edit() {
+                            if ui.small_button("Finish").on_hover_text("Enter").clicked() {
                                 self.finish_drawing();
                             }
-                            if ui.small_button("Cancel").clicked() {
+                            if ui.small_button("Cancel").on_hover_text("Escape").clicked() {
                                 self.cancel_drawing();
                             }
                         } else {
-                            ui.add_enabled_ui(!pending, |ui| {
-                                if self.art.mode.raster() {
-                                    ui.add(
-                                        egui::DragValue::new(&mut self.art.raster.brush.diameter)
-                                            .prefix("Size ")
-                                            .suffix(" px")
-                                            .range(0.1..=512.),
-                                    );
-                                    ui.color_edit_button_rgba_unmultiplied(
-                                        &mut self.art.raster.brush.color,
-                                    );
-                                } else if self.art.mode == art_ui::DrawMode::Brush {
-                                    ui.add(
-                                        egui::DragValue::new(&mut self.art.brush.diameter)
-                                            .prefix("Size ")
-                                            .suffix(" px")
-                                            .range(0.1..=200.),
-                                    );
-                                    ui.checkbox(&mut self.art.pressure, "Pressure");
-                                    ui.color_edit_button_rgba_unmultiplied(
-                                        &mut self.art.stroke_rgba,
-                                    );
-                                } else if self.art.mode != art_ui::DrawMode::Text {
-                                    ui.checkbox(&mut self.art.fill, "Auto-fill");
-                                    ui.checkbox(&mut self.art.stroke, "Auto-stroke");
-                                    ui.add_enabled(
-                                        self.art.stroke,
-                                        egui::DragValue::new(&mut self.art.width)
-                                            .suffix(" px")
-                                            .range(0.1..=200.),
-                                    );
-                                }
-                            });
+                            self.desktop_drawing_options(ui);
+                        }
+                        if !self.workspace.prefs.desktop.visible(PanelId::Style)
+                            && ui.small_button("Tool settings").clicked()
+                        {
+                            self.workspace.prefs.desktop.open(PanelId::Style);
                         }
                     } else if self.tool == Tool::Points {
                         ui.checkbox(&mut self.points_ui.show_handles, "Handles");
@@ -315,6 +328,70 @@ impl Lab {
                 });
             });
         self.desktop.context_rect = Some(response.response.rect);
+    }
+    fn desktop_drawing_options(&mut self, ui: &mut egui::Ui) {
+        use art_ui::DrawMode;
+        match self.art.mode {
+            DrawMode::RasterPaint | DrawMode::RasterErase => {
+                if self.art.mode == DrawMode::RasterPaint {
+                    ui.color_edit_button_rgba_unmultiplied(&mut self.art.raster.brush.color)
+                        .on_hover_text("Paint color");
+                }
+                ui.add(
+                    egui::DragValue::new(&mut self.art.raster.brush.diameter)
+                        .prefix("Size ")
+                        .suffix(" px")
+                        .range(1. ..=512.),
+                );
+                ui.checkbox(&mut self.art.pressure, "Pressure");
+                let has_paint_layer = self
+                    .selected
+                    .and_then(|id| self.document.root.find(id))
+                    .is_some_and(|node| matches!(node.content, Content::Raster { .. }));
+                if !has_paint_layer {
+                    let reason = self.command_reason(Command::NewRaster);
+                    let mut button =
+                        ui.add_enabled(reason.is_none(), egui::Button::new("New paint layer"));
+                    if let Some(reason) = reason {
+                        button = button.on_disabled_hover_text(reason);
+                    }
+                    if button.clicked() {
+                        self.invoke_command(Command::NewRaster, ui.ctx());
+                    }
+                }
+            }
+            DrawMode::Brush => {
+                ui.color_edit_button_rgba_unmultiplied(&mut self.art.stroke_rgba)
+                    .on_hover_text("Ink color");
+                ui.add(
+                    egui::DragValue::new(&mut self.art.brush.diameter)
+                        .prefix("Size ")
+                        .suffix(" px")
+                        .range(0.1..=200.),
+                );
+                ui.checkbox(&mut self.art.pressure, "Pressure");
+            }
+            DrawMode::Pen | DrawMode::Pencil | DrawMode::Rectangle | DrawMode::Ellipse => {
+                ui.checkbox(&mut self.art.fill, "Fill")
+                    .on_hover_text("Fill new shapes");
+                ui.add_enabled_ui(self.art.fill, |ui| {
+                    ui.color_edit_button_rgba_unmultiplied(&mut self.art.fill_rgba)
+                        .on_hover_text("Fill color");
+                });
+                ui.checkbox(&mut self.art.stroke, "Stroke")
+                    .on_hover_text("Outline new shapes");
+                ui.add_enabled_ui(self.art.stroke, |ui| {
+                    ui.color_edit_button_rgba_unmultiplied(&mut self.art.stroke_rgba)
+                        .on_hover_text("Stroke color");
+                    ui.add(
+                        egui::DragValue::new(&mut self.art.width)
+                            .suffix(" px")
+                            .range(0.1..=200.),
+                    );
+                });
+            }
+            DrawMode::Text | DrawMode::VectorFill | DrawMode::RasterBucket => {}
+        }
     }
     pub(super) fn desktop_panel_header(&mut self, ui: &mut egui::Ui, id: PanelId) -> bool {
         let state = self.workspace.prefs.desktop.state(id).clone();
@@ -427,59 +504,29 @@ impl Lab {
             });
     }
     fn desktop_style(&mut self, ui: &mut egui::Ui) {
-        if self.tool == Tool::Drawing {
-            match self.art.mode {
-                art_ui::DrawMode::Text => self.text_panel(ui),
-                mode if mode.raster() => self.raster_controls(ui, !self.art.draft.is_empty()),
-                art_ui::DrawMode::Brush => self.brush_controls(ui, !self.art.draft.is_empty()),
-                art_ui::DrawMode::VectorFill => {
-                    self.vector_fill_controls(ui, !self.art.draft.is_empty())
-                }
-                _ => {
-                    ui.add_enabled_ui(self.art.draft.is_empty(), |ui| {
-                        ui.horizontal(|ui| {
-                            ui.checkbox(&mut self.art.fill, "Fill");
-                            ui.color_edit_button_rgba_unmultiplied(&mut self.art.fill_rgba);
-                        });
-                        ui.horizontal(|ui| {
-                            ui.checkbox(&mut self.art.stroke, "Stroke");
-                            ui.color_edit_button_rgba_unmultiplied(&mut self.art.stroke_rgba);
-                        });
-                        ui.checkbox(&mut self.art.smooth, "Smooth");
-                        ui.checkbox(&mut self.art.closed, "Closed");
-                    });
-                    if let Ok((parent, _)) = self.drawing_destination() {
-                        ui.label(
-                            RichText::new(
-                                self.document
-                                    .root
-                                    .find(parent)
-                                    .map_or("", |n| n.name.as_str()),
-                            )
-                            .small(),
-                        )
-                        .on_hover_text(
-                            "Drawing destination · select a group in Layers to change it",
-                        );
-                    }
-                    ui.collapsing("Saved styles", |ui| self.style_panel(ui));
-                }
+        match self.tool {
+            Tool::Drawing => {
+                self.desktop_tool_properties(ui);
+                return;
             }
-            return;
-        }
-        if self.tool == Tool::Points {
-            self.point_inspector(ui);
-            return;
-        }
-        if self.rig_tab || self.tool == Tool::Bone {
-            self.rig_inspector(ui);
-            return;
-        }
-        if self.tool == Tool::Weight {
-            if let Some(node) = self.selected {
-                self.binding_inspector(ui, node, !self.document.effective_locked(node));
+            Tool::Points => {
+                design::section(ui, "Points");
+                self.point_inspector(ui);
+                return;
             }
-            return;
+            Tool::Weight => {
+                if let Some(node) = self.selected {
+                    self.binding_inspector(ui, node, !self.document.effective_locked(node));
+                } else {
+                    design::hint(ui, "Select a bound vector shape.");
+                }
+                return;
+            }
+            _ if self.rig_tab || self.tool == Tool::Bone => {
+                self.rig_inspector(ui);
+                return;
+            }
+            _ => {}
         }
         let Some(node) = self.selected.and_then(|id| {
             if self.setup {
@@ -491,111 +538,221 @@ impl Lab {
                     .and_then(|f| f.root.find(id).cloned())
             }
         }) else {
-            ui.label(RichText::new("No selection").small().color(MUTED));
+            design::hint(ui, "Select artwork to edit its properties.");
             return;
         };
-        ui.add_enabled_ui(!self.document.effective_locked(node.id), |ui| {
+        let locked = self.document.effective_locked(node.id);
+        let is_text = self.document.artwork.texts.contains_key(&node.id);
+        let kind = match &node.content {
+            Content::Path { .. } if is_text => "Text",
+            Content::Path { .. } => "Vector shape",
+            Content::Group { .. } => "Group",
+            Content::Raster { .. } => "Paint layer",
+            Content::Image { .. } => "Image",
+        };
+        design::section(ui, if locked { "Locked layer" } else { kind });
+        ui.add_enabled_ui(!locked, |ui| {
             let mut name = node.name.clone();
-            self.text_edit(ui, "Rename layer", &mut name, |name| Edit::RenameLayer {
-                node: node.id,
-                name,
-            });
-            if self.document.artwork.texts.contains_key(&node.id) {
-                self.text_summary(ui, node.id);
-                if ui.button("Edit text…").clicked() {
-                    self.art.mode = art_ui::DrawMode::Text;
-                    self.tool = Tool::Drawing;
-                }
-                return;
-            }
-            if let Content::Path { fill, outline, .. } = &node.content {
-                let mut fill_on = fill.is_some();
-                let mut color = match fill {
-                    Some(Paint::Solid(c)) => *c,
-                    _ => self.art.fill_rgba,
-                };
-                let changed = ui
-                    .horizontal(|ui| {
-                        ui.checkbox(&mut fill_on, "Fill").changed()
-                            | ui.color_edit_button_rgba_unmultiplied(&mut color).changed()
-                    })
-                    .inner;
-                if changed {
-                    self.history.commit();
-                    self.edit(
-                        "Shape fill",
-                        Edit::SetFill {
-                            node: node.id,
-                            fill: fill_on.then_some(Paint::Solid(color)),
-                        },
-                    );
-                    self.history.commit();
-                }
-                let mut stroke = outline.is_some();
-                let mut o = outline.clone().unwrap_or_else(|| {
-                    Box::new(Outline {
-                        paint: Paint::Solid(self.art.stroke_rgba),
-                        width: self.art.width,
-                        cap: 1,
-                        join: 1,
-                        miter_limit: 4.,
-                        dash: vec![],
-                        dash_offset: 0.,
-                    })
+            ui.scope(|ui| {
+                ui.set_width(ui.available_width());
+                self.text_edit(ui, "Rename layer", &mut name, |name| Edit::RenameLayer {
+                    node: node.id,
+                    name,
                 });
-                let mut rgb = match o.paint {
-                    Paint::Solid(c) => c,
-                    _ => self.art.stroke_rgba,
-                };
-                let changed = ui
-                    .horizontal(|ui| {
-                        ui.checkbox(&mut stroke, "Stroke").changed()
-                            | ui.color_edit_button_rgba_unmultiplied(&mut rgb).changed()
-                    })
-                    .inner;
-                let width = ui.add(
-                    egui::DragValue::new(&mut o.width)
-                        .prefix("Width ")
-                        .suffix(" px")
-                        .range(0.1..=200.),
-                );
-                if changed || width.changed() {
-                    o.paint = Paint::Solid(rgb);
-                    self.history.commit();
-                    self.edit(
-                        "Shape stroke",
-                        ArtEdit::SetOutline {
-                            node: node.id,
-                            outline: stroke.then_some(o),
-                        }
-                        .into(),
-                    );
-                    self.history.commit();
-                }
-            }
-            if let Content::Group { mut opacity, .. } = node.content {
-                let r = ui.add(egui::Slider::new(&mut opacity, 0. ..=1.).text("Opacity"));
-                self.control_change(
-                    &[r],
-                    "Group opacity",
-                    Edit::SetOpacity {
-                        node: node.id,
-                        opacity,
-                    },
-                );
-            }
-            if matches!(node.content, Content::Image { .. } | Content::Raster { .. })
-                && ui.button("Raster mesh…").clicked()
-            {
-                self.open_raster_mesh(node.id);
-            }
-            if ui.button("Layer settings…").clicked() {
-                self.workspace.prefs.desktop.open(PanelId::LayerSettings);
-            }
-            ui.collapsing("Layer transform", |ui| {
-                self.transform_properties(ui, node.id)
             });
         });
+        if self.layers_ui.selection.len() > 1 {
+            design::summary(ui, "Editing the active layer in the selection");
+        }
+        if locked {
+            design::summary(ui, "Use Layers to unlock the layer or its parent.");
+        }
+        let transform_tool = matches!(self.tool, Tool::Move | Tool::Rotate | Tool::Scale);
+        if transform_tool {
+            self.transform_properties(ui, node.id);
+        }
+        ui.add_enabled_ui(!locked, |ui| {
+            if is_text {
+                ui.horizontal_wrapped(|ui| {
+                    if ui
+                        .add_enabled(self.setup, egui::Button::new("Edit text"))
+                        .clicked()
+                    {
+                        self.begin_text_edit(node.id);
+                    }
+                    if let Some(text) = self.document.artwork.texts.get(&node.id) {
+                        design::summary(
+                            ui,
+                            format!("{} · {:.0} px", text.source.family, text.source.size),
+                        );
+                    }
+                });
+            } else {
+                match &node.content {
+                    Content::Path { fill, outline, .. } => {
+                        if let Some(style) = self
+                            .document
+                            .artwork
+                            .links
+                            .get(&node.id)
+                            .and_then(|id| self.document.artwork.styles.get(id))
+                        {
+                            design::summary(ui, format!("Linked style · {}", style.name));
+                            ui.collapsing("Saved styles", |ui| self.style_panel(ui));
+                        } else {
+                            self.desktop_appearance(ui, node.id, fill, outline);
+                        }
+                    }
+                    Content::Group { opacity, .. } => {
+                        let mut percent = opacity * 100.;
+                        let r = design::slider(ui, "Opacity", &mut percent, 0. ..=100., "%");
+                        self.control_change(
+                            &[r],
+                            "Group opacity",
+                            Edit::SetOpacity {
+                                node: node.id,
+                                opacity: percent / 100.,
+                            },
+                        );
+                    }
+                    Content::Image { width, height, .. } => {
+                        design::summary(ui, format!("{width} × {height} px"));
+                        if ui.small_button("Edit mesh…").clicked() {
+                            self.open_raster_mesh(node.id);
+                        }
+                    }
+                    Content::Raster { surface } => {
+                        design::summary(ui, format!("{} × {} px", surface.width, surface.height));
+                        if ui.small_button("Edit mesh…").clicked() {
+                            self.open_raster_mesh(node.id);
+                        }
+                    }
+                }
+            }
+        });
+        if !transform_tool {
+            ui.collapsing("Transform", |ui| self.transform_properties(ui, node.id));
+        }
+        if ui.small_button("Layer settings…").clicked() {
+            self.workspace.prefs.desktop.open(PanelId::LayerSettings);
+        }
+    }
+    fn desktop_tool_properties(&mut self, ui: &mut egui::Ui) {
+        use art_ui::DrawMode;
+        let pending = self.pending_cell_edit();
+        match self.art.mode {
+            DrawMode::Text => self.text_panel(ui),
+            mode if mode.raster() => self.raster_controls(ui, pending),
+            DrawMode::Brush => self.brush_controls(ui, pending),
+            DrawMode::VectorFill => self.vector_fill_controls(ui, pending),
+            _ => {
+                design::section(ui, "Path options");
+                ui.add_enabled_ui(!pending, |ui| {
+                    ui.horizontal_wrapped(|ui| {
+                        if matches!(self.art.mode, DrawMode::Pencil | DrawMode::Pen) {
+                            ui.checkbox(&mut self.art.closed, "Close path");
+                        }
+                        if self.art.mode == DrawMode::Pencil {
+                            ui.checkbox(&mut self.art.smooth, "Smooth freehand");
+                        }
+                    });
+                    if matches!(self.art.mode, DrawMode::Rectangle | DrawMode::Ellipse) {
+                        design::hint(
+                            ui,
+                            "Hold Shift for equal sides or Alt to draw from the center.",
+                        );
+                    }
+                    if let Ok((parent, _)) = self.drawing_destination()
+                        && let Some(node) = self.document.root.find(parent)
+                    {
+                        design::summary(ui, format!("Drawing into {}", node.name));
+                    }
+                    ui.collapsing("Saved styles", |ui| self.style_panel(ui));
+                });
+            }
+        }
+    }
+    fn desktop_appearance(
+        &mut self,
+        ui: &mut egui::Ui,
+        node: Id,
+        fill: &Option<Paint>,
+        outline: &Option<Box<Outline>>,
+    ) {
+        let mut fill_on = fill.is_some();
+        let (fill_toggle, fill_color) = ui
+            .horizontal(|ui| {
+                let toggle = ui.checkbox(&mut fill_on, "Fill");
+                let color = fill_on
+                    .then(|| paint_swatch(ui, fill.as_ref(), self.art.fill_rgba, "Fill color"));
+                (toggle, color.flatten())
+            })
+            .inner;
+        if fill_toggle.changed() || fill_color.is_some() {
+            let paint = fill_color
+                .map(Paint::Solid)
+                .or_else(|| fill.clone())
+                .unwrap_or(Paint::Solid(self.art.fill_rgba));
+            self.history.commit();
+            self.edit(
+                "Shape fill",
+                Edit::SetFill {
+                    node,
+                    fill: fill_on.then_some(paint),
+                },
+            );
+        }
+        let mut stroke_on = outline.is_some();
+        let mut stroke = outline.clone().unwrap_or_else(|| {
+            Box::new(Outline {
+                paint: Paint::Solid(self.art.stroke_rgba),
+                width: self.art.width,
+                cap: 1,
+                join: 1,
+                miter_limit: 4.,
+                dash: vec![],
+                dash_offset: 0.,
+            })
+        });
+        let (toggle, color, width) = ui
+            .horizontal_wrapped(|ui| {
+                let toggle = ui.checkbox(&mut stroke_on, "Stroke");
+                let mut color = None;
+                let mut width = None;
+                if stroke_on {
+                    color = paint_swatch(
+                        ui,
+                        Some(&stroke.paint),
+                        self.art.stroke_rgba,
+                        "Stroke color",
+                    );
+                    width = Some(
+                        ui.add(
+                            egui::DragValue::new(&mut stroke.width)
+                                .suffix(" px")
+                                .range(0.1..=200.)
+                                .clamp_existing_to_range(false),
+                        )
+                        .on_hover_text("Stroke width"),
+                    );
+                }
+                (toggle, color, width)
+            })
+            .inner;
+        if let Some(color) = color {
+            stroke.paint = Paint::Solid(color);
+        }
+        let edit = ArtEdit::SetOutline {
+            node,
+            outline: stroke_on.then_some(stroke),
+        }
+        .into();
+        if toggle.changed() || color.is_some() {
+            self.history.commit();
+            self.edit("Shape stroke", edit);
+        } else if let Some(width) = width {
+            self.control_change(&[width], "Stroke width", edit);
+        }
     }
     pub(super) fn desktop_panel_content(&mut self, ui: &mut egui::Ui, id: PanelId) {
         ui.push_id(
@@ -605,7 +762,7 @@ impl Lab {
                 PanelId::Layers => self.layer_panel(ui),
                 PanelId::Style => {
                     egui::ScrollArea::vertical()
-                        .id_salt("desktop-style-scroll")
+                        .id_salt(("desktop-style-scroll", self.current_desktop_tool()))
                         .show(ui, |ui| self.desktop_style(ui));
                 }
                 PanelId::Timeline => self.desktop_timeline_content(ui),
@@ -638,8 +795,17 @@ impl Lab {
                             PanelId::Skeleton => self.bones_panel(ui),
                             PanelId::LayerSettings => {
                                 self.properties(ui);
-                                ui.separator();
-                                self.composite_panel(ui);
+                                if self
+                                    .selected
+                                    .and_then(|id| self.document.root.find(id))
+                                    .is_some_and(|node| {
+                                        matches!(node.content, Content::Group { .. })
+                                    })
+                                {
+                                    ui.collapsing("Group compositing", |ui| {
+                                        self.composite_panel(ui)
+                                    });
+                                }
                             }
                             _ => unreachable!(),
                         });
@@ -876,7 +1042,11 @@ impl Lab {
             || self.show_shot
             || self.show_export
             || self.workspace.guide
+            || self.desktop.save_layout
+            || self.desktop.command_query.is_some()
+            || egui::Popup::is_any_open(ctx)
         {
+            self.desktop.space_armed = false;
             return;
         }
         let typing = ctx.text_edit_focused();
@@ -895,18 +1065,22 @@ impl Lab {
                 continue;
             }
             if let Some(shortcut) = c.shortcut()
-                && ctx.input_mut(|i| i.consume_shortcut(&shortcut))
+                && commands::consume_binding(ctx, shortcut, c.repeats())
             {
                 self.invoke_command(*c, ctx);
                 return;
             }
         }
-        if typing || egui::Popup::is_any_open(ctx) {
+        if typing {
+            self.desktop.space_armed = false;
             return;
         }
-        if ctx.input(|i| i.key_pressed(egui::Key::Space)) {
+        if commands::consume_binding(ctx, Command::Play.shortcut().unwrap(), false) {
             self.desktop.space_armed = true;
             self.desktop.space_panned = false;
+            if !ctx.input(|i| i.key_released(egui::Key::Space)) {
+                return;
+            }
         }
         if ctx.input(|i| i.key_released(egui::Key::Space)) && self.desktop.space_armed {
             self.desktop.space_armed = false;
@@ -914,6 +1088,11 @@ impl Lab {
                 self.invoke_command(Command::Play, ctx);
             }
             self.desktop.space_panned = false;
+            return;
+        }
+        // Held Space remains available for canvas navigation, but the exposure sheet must not
+        // also toggle playback from a repeated key-down event.
+        if ctx.input(|i| i.key_down(egui::Key::Space)) {
             return;
         }
         if self.raster_mesh_shortcuts(ctx)
@@ -948,13 +1127,19 @@ impl Lab {
             return;
         }
         self.frame_shortcuts(ctx);
-        if ctx.input(|i| i.modifiers.command || i.modifiers.alt) {
+        let unmodified = |key| {
+            commands::consume_binding(
+                ctx,
+                egui::KeyboardShortcut::new(egui::Modifiers::NONE, key),
+                false,
+            )
+        };
+        if unmodified(egui::Key::Q) {
+            self.activate_desktop_tool(ToolId::SelectShape);
             return;
         }
         for d in tools::TOOLS {
-            if let Some(key) = d.key
-                && ctx.input(|i| i.key_pressed(key))
-            {
+            if d.key.is_some_and(unmodified) {
                 self.activate_desktop_tool(d.id);
                 return;
             }

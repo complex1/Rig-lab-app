@@ -107,7 +107,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Draw,
         icon: Icon::Brush,
         name: "Pressure Ink",
-        key: None,
+        key: Some(egui::Key::I),
         hint: "Draw variable-width vector ink · release commits",
     },
     Definition {
@@ -123,7 +123,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Draw,
         icon: Icon::Ellipse,
         name: "Draw Shape / Ellipse",
-        key: None,
+        key: Some(egui::Key::O),
         hint: "Drag ellipse · Shift circle · Alt from center",
     },
     Definition {
@@ -132,14 +132,14 @@ pub(super) const TOOLS: &[Definition] = &[
         icon: Icon::Brush,
         name: "Raster Paint",
         key: None,
-        hint: "Paint on the selected raster layer",
+        hint: "Paint on the selected raster layer · B selects Brush",
     },
     Definition {
         id: RasterErase,
         group: Draw,
         icon: Icon::Eraser,
         name: "Raster Eraser",
-        key: None,
+        key: Some(egui::Key::E),
         hint: "Erase on the selected raster layer",
     },
     Definition {
@@ -147,7 +147,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Fill,
         icon: Icon::Pointer,
         name: "Select Shape",
-        key: Some(egui::Key::Q),
+        key: Some(egui::Key::V),
         hint: "Select artwork · selected paints appear in Style",
     },
     Definition {
@@ -211,7 +211,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Layer,
         icon: Icon::Move,
         name: "Move Layer",
-        key: None,
+        key: Some(egui::Key::M),
         hint: "Drag artwork or axis handles · Shift constrains",
     },
     Definition {
@@ -219,7 +219,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Layer,
         icon: Icon::Rotate,
         name: "Rotate Layer",
-        key: None,
+        key: Some(egui::Key::R),
         hint: "Drag around pivot · Shift snaps 15 degrees",
     },
     Definition {
@@ -227,7 +227,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Layer,
         icon: Icon::Scale,
         name: "Scale Layer",
-        key: None,
+        key: Some(egui::Key::X),
         hint: "Drag scale handles · Shift keeps proportions",
     },
     Definition {
@@ -235,7 +235,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Layer,
         icon: Icon::Text,
         name: "Insert Text",
-        key: None,
+        key: Some(egui::Key::Y),
         hint: "Click to place editable text",
     },
     Definition {
@@ -251,7 +251,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Workspace,
         icon: Icon::Hand,
         name: "Pan Workspace",
-        key: None,
+        key: Some(egui::Key::H),
         hint: "Drag to pan · right-drag is available with any tool",
     },
     Definition {
@@ -259,7 +259,7 @@ pub(super) const TOOLS: &[Definition] = &[
         group: Workspace,
         icon: Icon::Search,
         name: "Zoom Workspace",
-        key: None,
+        key: Some(egui::Key::Z),
         hint: "Drag horizontally to zoom · Shift + right-drag with any tool",
     },
 ];
@@ -268,7 +268,7 @@ pub(super) fn definition(id: ToolId) -> &'static Definition {
 }
 impl Lab {
     pub(super) fn desktop_tool_reason(&self, id: ToolId) -> Option<String> {
-        if !self.art.draft.is_empty() && id != self.current_desktop_tool() {
+        if self.pending_cell_edit() && id != self.current_desktop_tool() {
             return Some("Finish or cancel the current drawing before changing tools".into());
         }
         let selected = self.selected.and_then(|n| self.document.root.find(n));
@@ -298,12 +298,18 @@ impl Lab {
             MoveLayer | RotateLayer | ScaleLayer if locked => {
                 Some("Unlock this layer or its parent")
             }
-            RasterPaint | RasterErase | RasterFill
+            RasterPaint if !self.setup => Some("Switch to Setup to paint pixels"),
+            RasterErase | RasterFill
                 if !selected.is_some_and(|n| matches!(n.content, Content::Raster { .. })) =>
             {
                 Some("Select a raster paint layer")
             }
-            RasterPaint | RasterErase | RasterFill if locked => Some("Unlock this paint layer"),
+            RasterPaint | RasterErase | RasterFill
+                if locked
+                    && selected.is_some_and(|n| matches!(n.content, Content::Raster { .. })) =>
+            {
+                Some("Unlock this paint layer")
+            }
             CameraPan if self.setup => Some("Camera manipulation requires Animate / Camera view"),
             CameraPan if !self.document.scene.camera.enabled => {
                 Some("Enable the project camera in Camera / 3D")

@@ -475,6 +475,7 @@ impl Lab {
         match view {
             "library" => self.navigate(Workspace::Rig, workspace::Page::Characters, true),
             "actions" => {
+                self.controls_tab = 0;
                 self.navigate(Workspace::Animate, workspace::Page::Controls, true);
                 self.art.character.clips = true;
             }

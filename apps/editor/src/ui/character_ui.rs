@@ -9,6 +9,9 @@ pub(super) struct CharacterUi {
     pub new_name: String,
     pub set_name: String,
     pub draft: Option<ActionDraft>,
+    pub new_action_name: String,
+    pub capture_name: String,
+    pub action_rename: Option<(Id, String)>,
     pub clips: bool,
     pub clip_drag: Option<ClipDrag>,
     pub clip_rects: BTreeMap<Id, Rect>,
@@ -140,6 +143,7 @@ impl Lab {
         self.show_graph = false;
         self.art.sheet.open = false;
         self.art.character.clips = false;
+        self.controls_tab = 0;
         self.selected_keys.clear();
         self.active_track = self.document.animation.tracks.keys().next().copied();
         self.show_shot = false;
@@ -285,12 +289,10 @@ impl Lab {
         let Some(d) = &self.art.character.draft else {
             return false;
         };
-        let name = d.name.clone();
-        design::section(ui, "Action workspace");
-        ui.label(RichText::new(name).strong().color(ACCENT));
-        design::hint(
+        ui.strong(&d.name);
+        design::summary(
             ui,
-            "Local frames · pose on the canvas, add keys and edit curves below. This draft stays in this tab until Apply or Cancel. Apply before saving to keep it.",
+            format!("Action draft · local frame {}", self.frame as u32),
         );
         let mut duration = self.document.animation.shot.end;
         if design::number(ui, "Duration", &mut duration, " f", 1..=10000, 1.).changed() {
@@ -298,8 +300,10 @@ impl Lab {
             shot.end = duration;
             self.edit("Action duration", Edit::SetShot(shot));
         }
-        ui.horizontal(|ui| {
-            if design::button(ui, design::Icon::Check, "Apply action", true).clicked()
+        ui.horizontal_wrapped(|ui| {
+            if design::button(ui, design::Icon::Check, "Apply action", true)
+                .on_hover_text("Update every clip that uses this action")
+                .clicked()
                 && let Err(e) = self.end_action(true)
             {
                 self.message = format!("{e:#}");
@@ -561,60 +565,88 @@ impl Lab {
             .characters
             .rigs
             .values()
-            .flat_map(|r| {
-                r.sets
+            .flat_map(|rig| {
+                rig.sets
                     .iter()
-                    .map(move |(id, s)| (*id, format!("{} / {}", r.name, s.name)))
+                    .map(move |(id, set)| (*id, format!("{} / {}", rig.name, set.name)))
             })
             .collect();
-        if sets.is_empty() {
-            design::hint(
-                ui,
-                "Create a character in Rig → Characters to make a scoped action. Existing captured actions can also be edited.",
-            );
-            return;
-        }
-        if !sets
-            .iter()
-            .any(|(id, _)| Some(*id) == self.art.character.set)
-        {
-            self.art.character.set = Some(sets[0].0);
-        }
-        egui::ComboBox::from_id_salt("action-set")
-            .selected_text(
-                sets.iter()
-                    .find(|(id, _)| Some(*id) == self.art.character.set)
-                    .unwrap()
-                    .1
-                    .clone(),
-            )
-            .show_ui(ui, |ui| {
-                for (id, name) in &sets {
-                    ui.selectable_value(&mut self.art.character.set, Some(*id), name);
-                }
-            });
-        if design::button(ui, design::Icon::Plus, "New empty action", false).clicked() {
-            let set = self.art.character.set.unwrap();
-            if self.edit(
-                "New action",
-                ActionEdit::New {
-                    owner: set,
-                    name: if self.control_name.trim().is_empty() {
-                        "New action".into()
-                    } else {
-                        self.control_name.clone()
-                    },
-                    duration: 24,
-                }
-                .into(),
-            ) {
-                let id = *self.document.controls.actions.keys().next_back().unwrap();
-                self.selected_action = Some(id);
-                if let Err(e) = self.begin_action(id) {
-                    self.message = format!("{e:#}");
-                }
+        let blocked = !self.art.draft.is_empty() || self.pending_cell_edit();
+        let preferred = self
+            .focused_bone_set()
+            .filter(|id| sets.iter().any(|(set, _)| id == set))
+            .or_else(|| sets.first().filter(|_| sets.len() == 1).map(|(id, _)| *id));
+        if let Some(owner) = preferred {
+            let target = &sets.iter().find(|(id, _)| *id == owner).unwrap().1;
+            if ui
+                .add_enabled_ui(!blocked, |ui| {
+                    design::button(ui, design::Icon::Plus, "New action", false)
+                })
+                .inner
+                .on_hover_text(format!("Create and edit an empty action for {target}"))
+                .on_disabled_hover_text("Finish or cancel the current drawing")
+                .clicked()
+            {
+                self.create_scoped_action(owner, "New action".into());
+                return;
             }
         }
+        let menu = if preferred.is_some() {
+            "New options…"
+        } else {
+            "New action…"
+        };
+        ui.menu_button(menu, |ui| {
+            if sets.is_empty() {
+                design::summary(ui, "Create a character to make a rig action.");
+                if ui.button("Open Characters").clicked() {
+                    self.navigate(Workspace::Rig, workspace::Page::Characters, false);
+                    ui.close();
+                }
+                return;
+            }
+            ui.add(
+                egui::TextEdit::singleline(&mut self.art.character.new_action_name)
+                    .hint_text("New action"),
+            );
+            for (owner, label) in sets {
+                if ui
+                    .add_enabled(!blocked, egui::Button::new(label))
+                    .on_hover_text("Create an action for this bone set")
+                    .on_disabled_hover_text("Finish or cancel the current drawing")
+                    .clicked()
+                {
+                    let name = self.art.character.new_action_name.trim();
+                    let name = if name.is_empty() { "New action" } else { name }.to_string();
+                    if self.create_scoped_action(owner, name) {
+                        self.art.character.new_action_name.clear();
+                        ui.close();
+                    }
+                    break;
+                }
+            }
+        });
+    }
+
+    fn create_scoped_action(&mut self, owner: Id, name: String) -> bool {
+        self.history.commit();
+        if !self.edit(
+            "New action",
+            ActionEdit::New {
+                owner,
+                name,
+                duration: 24,
+            }
+            .into(),
+        ) {
+            return false;
+        }
+        let id = *self.document.controls.actions.keys().next_back().unwrap();
+        self.selected_action = Some(id);
+        if let Err(error) = self.begin_action(id) {
+            self.message = format!("{error:#}");
+        }
+        true
     }
     pub(super) fn prepare_retarget_preview(&mut self) -> Result<()> {
         ensure!(
@@ -667,7 +699,8 @@ impl Lab {
             self.message
         );
         self.selected_action = self.document.controls.actions.keys().next_back().copied();
-        self.message = "Retargeted action created. Place here or edit its local keys.".into();
+        self.message =
+            "Retargeted action created. Place it at the playhead or edit its keys.".into();
         Ok(())
     }
     pub(super) fn retarget_preview_ui(&mut self, ui: &mut egui::Ui) {
@@ -937,7 +970,7 @@ impl Lab {
         if actions.is_empty() {
             design::hint(
                 ui,
-                "Create or capture an action, then choose Place here in Actions. Drag a clip to move it; drag its edges to trim. Escape cancels.",
+                "Create or capture an action, then place it at the playhead from Actions.",
             );
             return;
         }
@@ -974,6 +1007,9 @@ impl Lab {
                 .on_hover_text(label);
             if response.clicked() {
                 self.selected_action = Some(a.id);
+                if self.controls_tab == super::controls_ui::PLACED_CLIPS_TAB {
+                    self.controls_tab = 0;
+                }
             }
             ui.painter().rect_filled(
                 Rect::from_min_max(
@@ -1042,15 +1078,13 @@ impl Lab {
                     );
                 }
                 if response.clicked() {
-                    self.selected_clip = Some(c.id);
-                    self.selected_action = Some(a.id);
+                    self.select_action_clip(a.id, c.id);
                 }
                 if response.drag_started()
                     && let Some(p) = response.interact_pointer_pos()
                 {
                     self.history.commit();
-                    self.selected_clip = Some(c.id);
-                    self.selected_action = Some(a.id);
+                    self.select_action_clip(a.id, c.id);
                     let p = ui.input(|i| i.pointer.press_origin()).unwrap_or(p);
                     self.art.character.clip_drag = Some(ClipDrag {
                         before: source.clone(),

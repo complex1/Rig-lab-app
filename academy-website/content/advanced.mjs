@@ -490,21 +490,21 @@ export default [
     "difficulty": "Intermediate",
     "minutes": 8,
     "intro": [
-      "Window → Actions retains capture-from-shot and reusable-action controls. Use captured actions for motion you want to place repeatedly; use a scoped empty action when authoring motion specifically for one character bone set."
+      "Open Window → Actions and choose Actions in the view selector. Select a reusable action to edit its keys or place a clip at the playhead. Use Capture… to turn shot motion into an action."
     ],
     "options": [
       {
         "name": "Action name",
         "default": "Selected action name or proposed label",
         "range": "Nonempty name",
-        "effect": "Labels the reusable motion; Rename selected action commits the new label.",
+        "effect": "Labels the reusable motion. Use More → Rename action for the selected action.",
         "source": "apps/editor/src/ui/controls_ui.rs"
       },
       {
         "name": "Capture all shot tracks",
-        "default": "Off",
-        "range": "On / Off",
-        "effect": "On captures eligible shot tracks; Off uses tracks containing selected keys, falling back to the active track.",
+        "default": "Choose explicitly in Capture…",
+        "range": "Capture selected tracks / Capture all shot tracks",
+        "effect": "Capture selected tracks uses tracks containing selected keys, falling back to the active track. Capture all includes all eligible shot tracks.",
         "source": "apps/editor/src/ui/controls_ui.rs"
       },
       {
@@ -529,10 +529,10 @@ export default [
         "source": "apps/editor/src/ui/controls_ui.rs"
       },
       {
-        "name": "Place here",
+        "name": "Place at the current frame",
         "default": "Current playhead",
         "range": "Valid shot frame",
-        "effect": "Creates a placed clip referencing the action; it does not paste disconnected key copies.",
+        "effect": "Places a clip referencing the selected action at the playhead and opens Action Clips with the new clip selected.",
         "source": "apps/editor/src/ui/controls_ui.rs"
       }
     ],
@@ -542,16 +542,16 @@ export default [
     ],
     "steps": [
       {
-        "title": "Choose what to capture",
-        "body": "Select the intended timeline tracks/keys and clear Capture all unless the whole shot is really the reusable unit."
+        "title": "Choose the motion",
+        "body": "For new character motion, choose New action. Use New options… for a custom name or a different bone set. For existing shot motion, select its keys and open Capture…."
       },
       {
-        "title": "Capture and name",
-        "body": "Enter a useful name, capture, then inspect the action’s duration and ownership."
+        "title": "Name and edit one action",
+        "body": "Select the reusable action. Double-click it or choose Edit keys to open a local draft. Rename it from More."
       },
       {
-        "title": "Place and refine",
-        "body": "Place it at the shot frame or open Edit keys. Preview overlaps before reusing it many times."
+        "title": "Place the action",
+        "body": "Set the playhead and choose Place at the displayed frame. Use Placed clips to adjust the new clip."
       }
     ],
     "sections": [
@@ -572,7 +572,7 @@ export default [
     "pitfalls": [
       {
         "problem": "Capture reports no useful tracks.",
-        "solution": "Select keys on the intended track, activate a channel, or deliberately enable Capture all."
+        "solution": "Select keys or activate a channel before using Capture selected tracks. Use Capture all shot tracks for a whole-shot action."
       },
       {
         "problem": "My placed action changes an unrelated property.",
@@ -606,7 +606,7 @@ export default [
     "difficulty": "Intermediate",
     "minutes": 8,
     "intro": [
-      "Window → Actions → New empty action or Edit keys opens a transient local workspace. Its timeline reads ACTION and runs from zero to duration−1, while the original shot and history are held separately."
+      "Choose New action with a focused character bone set or use New options… to pick one. Double-click an existing action or choose Edit keys to work in its local timeline. Apply changes to the reusable action when finished."
     ],
     "options": [
       {
@@ -659,7 +659,7 @@ export default [
     "steps": [
       {
         "title": "Open the draft",
-        "body": "Choose a set and New empty action or Edit keys on an existing action. Confirm ACTION/local frames before posing."
+        "body": "Choose a set and New action or Edit keys on an existing action. Confirm ACTION/local frames before posing."
       },
       {
         "title": "Animate locally",
@@ -722,7 +722,8 @@ export default [
     "difficulty": "Intermediate",
     "minutes": 8,
     "intro": [
-      "Timeline → Action Clips displays placed actions as bars in their action rows. These ranges reference reusable actions; they are not isolated key copies or a general layer-time Sequencer."
+      "Timeline → Action Clips displays placed actions as bars in their action rows. These ranges reference reusable actions; they are not isolated key copies or a general layer-time Sequencer.",
+      "In the Actions panel choose Placed clips. Select a clip to change Enabled, Repeats or Weight. Expand Timing and mixing for Start, End, Priority and Blend."
     ],
     "options": [
       {
@@ -789,7 +790,7 @@ export default [
     "steps": [
       {
         "title": "Place",
-        "body": "Choose Place here in Actions at the desired shot frame."
+        "body": "Choose Place at the current frame in Actions at the desired shot frame."
       },
       {
         "title": "Arrange",
@@ -1580,7 +1581,8 @@ export default [
     "difficulty": "Intermediate",
     "minutes": 8,
     "intro": [
-      "Draw → New Paint Layer creates a tiled raster layer in Setup and activates Raster Paint. Choose Raster Eraser to remove alpha from that layer. The source stays editable even when later animated through a mesh."
+      "Draw → New Paint Layer creates a tiled raster layer in Setup and activates Raster Paint. Choose Raster Eraser to remove alpha from that layer. The source stays editable even when later animated through a mesh.",
+      "Choose Raster Paint and use New paint layer above the canvas when no paint layer is selected. The app creates a layer and makes it the paint target. Use Paint layer options for layer management."
     ],
     "options": [
       {

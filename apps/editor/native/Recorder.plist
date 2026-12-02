@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.riglab.recorder</string>
+<key>CFBundleName</key><string>Rig Lab Recorder</string>
+<key>NSMicrophoneUsageDescription</key><string>Record a voice take for your animation. Audio stays on this Mac until you insert or export it.</string>
+</dict></plist>

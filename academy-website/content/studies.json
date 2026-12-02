@@ -1,0 +1,152 @@
+[
+  {
+    "id": "workflow-studio",
+    "title": "Workspace studio",
+    "purpose": "Layer transforms, channels and persistent panels.",
+    "src": "assets/studies/workflow-studio.riglab",
+    "sha256": "f2bc2b3e7f3daa28312639d7c92dcb26cba52d5606990b1347e2d748140ea625",
+    "storedSchema": 20,
+    "shot": {
+      "start": 0,
+      "end": 72,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "c1-character-studio",
+    "title": "Character studio",
+    "purpose": "Complete registered rigs, actions, independent alternate bone sets and retargeting.",
+    "src": "assets/studies/c1-character-studio.riglab",
+    "sha256": "21798804d742a467ef662b87368204845380f443b2ef873e49eb839353e3282c",
+    "storedSchema": 16,
+    "shot": {
+      "start": 0,
+      "end": 72,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "r1-woven-motion",
+    "title": "Raster deformation studio",
+    "purpose": "Editable painted pixels and freeform image/paint mesh topology, pose and pins.",
+    "src": "assets/studies/r1-woven-motion.riglab",
+    "sha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
+    "storedSchema": 15,
+    "shot": {
+      "start": 0,
+      "end": 48,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "f1-timing",
+    "title": "Frame-by-frame timing studio",
+    "purpose": "Vector/raster drawing cells, held exposures, blanks and onion-skin comparison.",
+    "src": "assets/studies/f1-timing.riglab",
+    "sha256": "eb20d7cc2cb998dc0863ec0407d2f5680fbd4689977ca97fb9f7eef5be3d5317",
+    "storedSchema": 14,
+    "shot": {
+      "start": 0,
+      "end": 48,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "d4-text",
+    "title": "Editable text studio",
+    "purpose": "Editable text source, cached outlines, typography and animation.",
+    "src": "assets/studies/d4-text.riglab",
+    "sha256": "77cba7b4e60143e0922730622f7dbf8a407ef420ff79c5fb6c3b813dc4491c82",
+    "storedSchema": 14,
+    "shot": {
+      "start": 0,
+      "end": 48,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "e1-light-and-shade",
+    "title": "Effects studio",
+    "purpose": "Layer effects, luminance masks, animation and quality settings.",
+    "src": "assets/studies/e1-light-and-shade.riglab",
+    "sha256": "d3aa6377373e285c8e9aff9d98915f43659d6ef6ab07f2cc2fa6e94ba59b7a57",
+    "storedSchema": 17,
+    "shot": {
+      "start": 0,
+      "end": 24,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "md1-dialogue-studio",
+    "title": "Media studio",
+    "purpose": "Audio source review, mouth timing and source diagnostics.",
+    "src": "assets/studies/md1-dialogue-studio.riglab",
+    "sha256": "d681ab080108ba2128a4bcce677ad34a74aa1141f8f016dc7d27518960eb6029",
+    "storedSchema": 18,
+    "shot": {
+      "start": 0,
+      "end": 96,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "tr1-surface-studio",
+    "title": "Tracking studio",
+    "purpose": "Similarity and planar tracking, review, correction and baking.",
+    "src": "assets/studies/tr1-surface-studio.riglab",
+    "sha256": "26cba09e3a1ab634e0363f6c579811659ce07a0e6bd73d7f109e05b61da84c50",
+    "storedSchema": 19,
+    "shot": {
+      "start": 0,
+      "end": 36,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "sc1-depth-studio",
+    "title": "3D scene studio",
+    "purpose": "Root-plane X/Y rotation, bounded solid geometry and focus.",
+    "src": "assets/studies/sc1-depth-studio.riglab",
+    "sha256": "c295bde9254641f39f762143ed464346eb2aa9837983378cb1914fcf47e10bdd",
+    "storedSchema": 20,
+    "shot": {
+      "start": 0,
+      "end": 24,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  },
+  {
+    "id": "m7-motion",
+    "title": "Procedural motion studio",
+    "purpose": "Path motion, curver/quad deformation, particles and procedural controls.",
+    "src": "assets/studies/m7-motion.riglab",
+    "sha256": "5e12551ef4c008988e215b32a2d1c36b6f356fe201534d016a33b68fae474ef8",
+    "storedSchema": 11,
+    "shot": {
+      "start": 0,
+      "end": 120,
+      "fps_num": 24,
+      "fps_den": 1
+    },
+    "compatibility": "Opens in current Rig Lab; older stored schemas migrate on load."
+  }
+]

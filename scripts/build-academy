@@ -1,0 +1,17 @@
+#!/bin/sh
+# Rebuild the new, standalone offline learning site. Does not touch website/.
+set -eu
+academy_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$academy_root"
+./scripts/editor build --release --locked -p rig-lab-editor
+./target/release/rig-lab-editor --documentation-manifest academy-website/content/registry.json
+python3 academy-website/scripts/inventory.py
+if [ "${1:-}" = "--capture" ]; then
+  ./scripts/editor run --release --locked --example academy-fixtures -- academy-website/dist/assets/projects
+  python3 academy-website/scripts/capture.py
+  python3 academy-website/scripts/render-previews.py
+fi
+./scripts/editor run --release --locked --example academy-check -- academy-website/dist academy-website/content/native-validation.json
+python3 academy-website/scripts/describe-projects.py
+node academy-website/scripts/build.mjs
+python3 academy-website/scripts/check.py

@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+project_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+toolchain_root="${MOHO_TOOLCHAIN_ROOT:-$HOME/.local/share/moho-toolchain}"
+toolchain_bin="$toolchain_root/rustup/toolchains/1.95.0-aarch64-apple-darwin/bin"
+if [ -x "$toolchain_bin/cargo" ]; then
+    PATH="$toolchain_bin:$PATH"
+    export PATH
+fi
+action="${1:-run}"
+if [ "$#" -gt 0 ]; then shift; fi
+exec cargo "$action" --manifest-path "$project_root/prototypes/rig-lab/Cargo.toml" "$@"

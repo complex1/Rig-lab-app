@@ -1,0 +1,13 @@
+# Dependency notices
+
+The five dependencies introduced by the M7 polygon implementation have their exact upstream license texts retained here, with versions, authors, source commits, URLs, and file hashes in `m7-notices.json`. `i_overlay` offers MIT OR Apache-2.0; `i_float`, `i_tree`, `i_key_sort`, and `i_shape` use MIT. The private Rig Lab source is not licensed under these dependency terms.
+
+The local development app bundles this directory under `Contents/Resources/third_party`. This inventory covers the M7 additions. A complete exact-version distribution audit of the prior dependency tree, platform resources, fonts, codecs, and assets remains a release-packaging task. FFmpeg is an external installed helper and is not included in the app.
+
+M8C promotes the already locked `moxcms` 0.8.1 to a direct dependency for PNG ICC input conversion and generated Display P3 profiles. Exact upstream license texts for it and its `pxfm`/`num-traits` dependencies are retained with hashes in `m8c-notices.json`. No additional package was resolved. The OpenEXR scanline encoder and color conversion code are original implementation against the public specifications.
+
+D1 vector ink promotes the already pinned `objc2` 0.6.5, `block2` 0.6.2, `objc2-app-kit` 0.3.2 and `raw-window-handle` 0.6.2 to direct macOS dependencies for an app-local, per-window tablet-pressure monitor. Upstream license policies, published license texts, the standard MIT text, exact source commits and hashes are retained in `d1-notices.json` and `d1-platform/`. The private application source remains separate from these dependency licenses.
+
+D4 text authoring adds pinned Parley 0.13.0 and Skrifa 0.49.0 and directly uses the existing epaint_default_fonts 0.37.0. Their resolved text dependency tree and exact upstream notices are inventoried in `d4-notices.json` and `d4-text/`. Ubuntu Light and Hack Regular have their font-specific license texts and binary hashes recorded there. Installed system/user fonts are read locally for shaping and are not embedded in `.riglab` packages. Private application source retains its existing distribution model.
+
+MD1 promotes the already locked `flate2` 1.1.11 to a direct dependency for bounded PSD ZIP/prediction decoding using the existing `zlib-rs` backend. Exact license files and hashes are in `md1-notices.json`. No new Cargo package is resolved. Rhubarb Lip Sync 1.14.0 is an optional external installation; its executable/models are not included in the app. The official release's full dependency-license document is retained as reference. The pinned installer retains that document beside the external tool and models. The microphone helper is original Swift source using system AVFoundation.

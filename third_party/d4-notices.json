@@ -1,0 +1,1296 @@
+{
+  "date": "2026-11-30",
+  "application_version": "0.23.0",
+  "scope": "Direct text dependencies and their resolved transitive dependency notices; fonts used by text authoring",
+  "direct_dependencies": [
+    "parley 0.13.0",
+    "skrifa 0.49.0",
+    "epaint_default_fonts 0.37.0"
+  ],
+  "packages": [
+    {
+      "name": "bitflags",
+      "version": "2.13.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/bitflags/bitflags",
+      "source_commit": "80ce9b545acb0bd42150695fc351889cac1d8eb4",
+      "notices": [
+        {
+          "path": "third_party/d4-text/bitflags-2.13.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/bitflags-2.13.2/LICENSE-MIT",
+          "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+        }
+      ]
+    },
+    {
+      "name": "block2",
+      "version": "0.6.2",
+      "license": "MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "b4167b582b2f75f9a1be75495c41b765344fd03c",
+      "notices": [
+        {
+          "path": "third_party/d4-text/block2-0.6.2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "bytemuck",
+      "version": "1.25.2",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/Lokathor/bytemuck",
+      "source_commit": "f363643e951a7ac9e4b9921de982f2b0918902e3",
+      "notices": [
+        {
+          "path": "third_party/d4-text/bytemuck-1.25.2/LICENSE-APACHE",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "path": "third_party/d4-text/bytemuck-1.25.2/LICENSE-MIT",
+          "sha256": "9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2"
+        },
+        {
+          "path": "third_party/d4-text/bytemuck-1.25.2/LICENSE-ZLIB",
+          "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151"
+        }
+      ]
+    },
+    {
+      "name": "bytemuck_derive",
+      "version": "1.12.1",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/Lokathor/bytemuck",
+      "source_commit": "839ee557dd9b1ac5a0b0155cabba71f96b4ccd06",
+      "notices": [
+        {
+          "path": "third_party/d4-text/bytemuck_derive-1.12.1/LICENSE-APACHE",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "path": "third_party/d4-text/bytemuck_derive-1.12.1/LICENSE-MIT",
+          "sha256": "9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2"
+        },
+        {
+          "path": "third_party/d4-text/bytemuck_derive-1.12.1/LICENSE-ZLIB",
+          "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151"
+        }
+      ]
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/cfg-if",
+      "source_commit": "8b0a2b0fc1fa3b3741b9e72895f390cf499fe36f",
+      "notices": [
+        {
+          "path": "third_party/d4-text/cfg-if-1.0.5/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/cfg-if-1.0.5/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "dispatch2",
+      "version": "0.3.1",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+      "notices": [
+        {
+          "path": "third_party/d4-text/dispatch2-0.3.1/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/yaahc/displaydoc",
+      "source_commit": "20016487354a96b22a7b97974483ae4f51a1bddc",
+      "notices": [
+        {
+          "path": "third_party/d4-text/displaydoc-0.2.7/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/displaydoc-0.2.7/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "dlib",
+      "version": "0.5.3",
+      "license": "MIT",
+      "repository": "https://github.com/elinorbgr/dlib",
+      "source_commit": "ab1a79fd8b92a331a5f123be9e1dcbbcbd48dbf8",
+      "notices": [
+        {
+          "path": "third_party/d4-text/dlib-0.5.3/LICENSE.txt",
+          "sha256": "10e5daea68c3ab7da6468ea51860e9d4ac87ea6a9a2d34127beff17b7193b618"
+        }
+      ]
+    },
+    {
+      "name": "epaint_default_fonts",
+      "version": "0.37.0",
+      "license": "(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0",
+      "repository": "https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts",
+      "source_commit": "7c0b40402271e8d40cda69f87cf3c2617c2e4382",
+      "notices": [
+        {
+          "path": "third_party/d4-text/epaint_default_fonts-0.37.0/LICENSE-MIT",
+          "sha256": "95ca92f5f8ea5231f1580b3a2a799e8260af3114b900e1def5355a7f44bcf60c",
+          "source": "https://raw.githubusercontent.com/emilk/egui/main/LICENSE-MIT",
+          "revision_note": "Published upstream license text; registry source commit is unavailable at the upstream repository"
+        },
+        {
+          "path": "third_party/d4-text/epaint_default_fonts-0.37.0/LICENSE-APACHE",
+          "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+          "source": "https://raw.githubusercontent.com/emilk/egui/main/LICENSE-APACHE",
+          "revision_note": "Published upstream license text; registry source commit is unavailable at the upstream repository"
+        },
+        {
+          "path": "third_party/d4-text/epaint_default_fonts-0.37.0/README.md",
+          "sha256": "cbbde4b50d03559de053d65651e127fa28aa61906c2af24fdf5971d60166edcf",
+          "source": "published crate epaint_default_fonts 0.37.0"
+        },
+        {
+          "path": "third_party/d4-text/epaint_default_fonts-0.37.0/Cargo.toml.orig",
+          "sha256": "95cf4ffbacd1ae74618cd064989be16a889b2b621b5e547284f59980e32981ad",
+          "source": "published crate epaint_default_fonts 0.37.0"
+        }
+      ]
+    },
+    {
+      "name": "foldhash",
+      "version": "0.2.0",
+      "license": "Zlib",
+      "repository": "https://github.com/orlp/foldhash",
+      "source_commit": "8f878c636fda9c9e93384824ea45e06d03f009f5",
+      "notices": [
+        {
+          "path": "third_party/d4-text/foldhash-0.2.0/LICENSE",
+          "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744"
+        }
+      ]
+    },
+    {
+      "name": "font-types",
+      "version": "0.12.7",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "source_commit": "ef666662f5985965bbbb726c4f77d15481831a1b",
+      "notices": [
+        {
+          "path": "third_party/d4-text/font-types-0.12.7/LICENSE-APACHE",
+          "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0"
+        },
+        {
+          "path": "third_party/d4-text/font-types-0.12.7/LICENSE-MIT",
+          "sha256": "7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427"
+        }
+      ]
+    },
+    {
+      "name": "fontique",
+      "version": "0.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "32a137efbb228ad0b1c6a46b979dfb55d4584eae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/fontique-0.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/fontique-0.13.0/LICENSE-MIT",
+          "sha256": "2a6a0b5c3b55df37595092d3b3036cfe91e9b432f5c04da5f50db02e857780c8"
+        }
+      ]
+    },
+    {
+      "name": "harfrust",
+      "version": "0.15.0",
+      "license": "MIT",
+      "repository": "https://github.com/harfbuzz/harfrust",
+      "source_commit": "71d965130ea93905f81b8f03a03d7ecc794fbc47",
+      "notices": [
+        {
+          "path": "third_party/d4-text/harfrust-0.15.0/LICENSE",
+          "sha256": "3a7c3f0b887abb7c638faf022d29257418458614c6724b120ceeffb279f9c7d2"
+        }
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "source_commit": "838464314d0fac9e797c9dc1da99e5a4c07c54ae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/hashbrown-0.17.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/hashbrown-0.17.2/LICENSE-MIT",
+          "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+        }
+      ]
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_collections-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_locale_core-2.4.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_locale_fallback",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_locale_fallback-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_locale_fallback_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_locale_fallback_data-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_normalizer-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_normalizer_data-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_properties-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_properties_data-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_provider-2.4.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_segmenter",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_segmenter-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "icu_segmenter_data",
+      "version": "2.3.0",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/icu_segmenter_data-2.3.0/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "libc",
+      "version": "0.2.191",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/libc",
+      "source_commit": "ccc2ff4aaab962f7fde7b8edda7379c045b1ca12",
+      "notices": [
+        {
+          "path": "third_party/d4-text/libc-0.2.191/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/libc-0.2.191/LICENSE-MIT",
+          "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+        }
+      ]
+    },
+    {
+      "name": "libloading",
+      "version": "0.8.9",
+      "license": "ISC",
+      "repository": "https://github.com/nagisa/rust_libloading/",
+      "source_commit": "f4ec9e702de2d0778bccff8525dc44e4cacac2d1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/libloading-0.8.9/LICENSE",
+          "sha256": "b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f"
+        }
+      ]
+    },
+    {
+      "name": "linebender_resource_handle",
+      "version": "0.1.1",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/raw_resource_handle",
+      "source_commit": "bd8694ffca7550e8d569346c50de5fdcb5c51a7f",
+      "notices": [
+        {
+          "path": "third_party/d4-text/linebender_resource_handle-0.1.1/LICENSE-APACHE",
+          "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+        },
+        {
+          "path": "third_party/d4-text/linebender_resource_handle-0.1.1/LICENSE-MIT",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        }
+      ]
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/litemap-0.8.3/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.3",
+      "license": "Unlicense OR MIT",
+      "repository": "https://github.com/BurntSushi/memchr",
+      "source_commit": "5fdb40c054e1fff359a2f7bdf7f87a13b34b465d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/memchr-2.8.3/COPYING",
+          "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+        },
+        {
+          "path": "third_party/d4-text/memchr-2.8.3/LICENSE-MIT",
+          "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+        }
+      ]
+    },
+    {
+      "name": "memmap2",
+      "version": "0.9.12",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RazrFalcon/memmap2-rs",
+      "source_commit": "4692b056b327aa08dace3a7e345a99e4cff77534",
+      "notices": [
+        {
+          "path": "third_party/d4-text/memmap2-0.9.12/LICENSE-APACHE",
+          "sha256": "04ea4849dba9dcae07113850c6f1b1a69052c625210639914eee352023f750ad"
+        },
+        {
+          "path": "third_party/d4-text/memmap2-0.9.12/LICENSE-MIT",
+          "sha256": "0d25d03b5ab49576178ad0cae7a2648d12c17ad0452fe49c07e55e4b59aa5257"
+        }
+      ]
+    },
+    {
+      "name": "objc2",
+      "version": "0.6.5",
+      "license": "MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "d7d2fa23ceaa5e6096c923b081040e5d81b3b9df",
+      "notices": [
+        {
+          "path": "third_party/d4-text/objc2-0.6.5/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/d7d2fa23ceaa5e6096c923b081040e5d81b3b9df/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "objc2-core-foundation",
+      "version": "0.3.2",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+      "notices": [
+        {
+          "path": "third_party/d4-text/objc2-core-foundation-0.3.2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "objc2-core-text",
+      "version": "0.3.2",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+      "notices": [
+        {
+          "path": "third_party/d4-text/objc2-core-text-0.3.2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "objc2-encode",
+      "version": "4.1.0",
+      "license": "MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+      "notices": [
+        {
+          "path": "third_party/d4-text/objc2-encode-4.1.0/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "objc2-foundation",
+      "version": "0.3.2",
+      "license": "MIT",
+      "repository": "https://github.com/madsmtm/objc2",
+      "source_commit": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+      "notices": [
+        {
+          "path": "third_party/d4-text/objc2-foundation-0.3.2/LICENSE.md",
+          "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+          "source": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md"
+        }
+      ]
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/matklad/once_cell",
+      "source_commit": "80fe900b21f6d76c1a2ed74d3343e8a3a88c46d0",
+      "notices": [
+        {
+          "path": "third_party/d4-text/once_cell-1.21.4/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/once_cell-1.21.4/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "parlance",
+      "version": "0.1.1",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "6e1143dda817360dd3a2a64f9133c6e5dfabd881",
+      "notices": [
+        {
+          "path": "third_party/d4-text/parlance-0.1.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/parlance-0.1.1/LICENSE-MIT",
+          "sha256": "285111f788d3856f28c164b3760aa151cad55310fa16e19103f36f3052b033f0"
+        }
+      ]
+    },
+    {
+      "name": "parley",
+      "version": "0.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "32a137efbb228ad0b1c6a46b979dfb55d4584eae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/parley-0.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/parley-0.13.0/LICENSE-MIT",
+          "sha256": "285111f788d3856f28c164b3760aa151cad55310fa16e19103f36f3052b033f0"
+        }
+      ]
+    },
+    {
+      "name": "parley_data",
+      "version": "0.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "32a137efbb228ad0b1c6a46b979dfb55d4584eae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/parley_data-0.13.0/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/parley_data-0.13.0/LICENSE-MIT",
+          "sha256": "285111f788d3856f28c164b3760aa151cad55310fa16e19103f36f3052b033f0"
+        }
+      ]
+    },
+    {
+      "name": "parley_emoji",
+      "version": "0.13.0",
+      "license": "MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "32a137efbb228ad0b1c6a46b979dfb55d4584eae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/parley_emoji-0.13.0/LICENSE-MIT",
+          "sha256": "6caf53e64c3351cb8130877247fdd39aa5a9062cf960f8c22f60cad835b1387d"
+        }
+      ]
+    },
+    {
+      "name": "parley_engine",
+      "version": "0.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/linebender/parley",
+      "source_commit": "32a137efbb228ad0b1c6a46b979dfb55d4584eae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/parley_engine-0.13.0/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/parley_engine-0.13.0/LICENSE-MIT",
+          "sha256": "90add54c7f70850e6b573b0e74bf6f03bc0f19b3e8d6e1ddc4b5483d26d6133a"
+        }
+      ]
+    },
+    {
+      "name": "pkg-config",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/rust-lang/pkg-config-rs",
+      "source_commit": "a8852cc148f8f7d504bf3a62444c298dcd3637f0",
+      "notices": [
+        {
+          "path": "third_party/d4-text/pkg-config-0.3.34/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/pkg-config-0.3.34/LICENSE-MIT",
+          "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+        }
+      ]
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.6",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/potential_utf-0.1.6/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/proc-macro2",
+      "source_commit": "ed8a5497669cd63db33bf24646f261b012bbbc4a",
+      "notices": [
+        {
+          "path": "third_party/d4-text/proc-macro2-1.0.107/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/proc-macro2-1.0.107/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "quote",
+      "version": "1.0.47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/quote",
+      "source_commit": "723dcb47d3f0ddc896e17287c8a8d3f2ea2317d5",
+      "notices": [
+        {
+          "path": "third_party/d4-text/quote-1.0.47/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/quote-1.0.47/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "read-fonts",
+      "version": "0.46.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "source_commit": "47a301615fd95acf0da9fb7dbcd0ea7c7df36943",
+      "notices": [
+        {
+          "path": "third_party/d4-text/read-fonts-0.46.0/LICENSE-APACHE",
+          "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0"
+        },
+        {
+          "path": "third_party/d4-text/read-fonts-0.46.0/LICENSE-MIT",
+          "sha256": "7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427"
+        }
+      ]
+    },
+    {
+      "name": "roxmltree",
+      "version": "0.21.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/RazrFalcon/roxmltree",
+      "source_commit": "b04f75f6a0d17c6248de3eb1b1013bf1bbac44ae",
+      "notices": [
+        {
+          "path": "third_party/d4-text/roxmltree-0.21.2/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/roxmltree-0.21.2/LICENSE-MIT",
+          "sha256": "fffe218c1e349e1d482a05677f2ce850502f88298174d77f6ac7c04821db7899"
+        }
+      ]
+    },
+    {
+      "name": "serde",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "source_commit": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/d4-text/serde-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/serde-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "source_commit": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/d4-text/serde_core-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/serde_core-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/serde-rs/serde",
+      "source_commit": "7fc3b4c30c94f73a96ebd1553f2b090d928fc3a8",
+      "notices": [
+        {
+          "path": "third_party/d4-text/serde_derive-1.0.229/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/serde_derive-1.0.229/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "skrifa",
+      "version": "0.49.0",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/googlefonts/fontations",
+      "source_commit": "47a301615fd95acf0da9fb7dbcd0ea7c7df36943",
+      "notices": [
+        {
+          "path": "third_party/d4-text/skrifa-0.49.0/LICENSE-APACHE",
+          "sha256": "eba684204073ed715c4abb48129acdfd2bff8ae48339e6a7da3b341d3027b7f0"
+        },
+        {
+          "path": "third_party/d4-text/skrifa-0.49.0/LICENSE-MIT",
+          "sha256": "7b4c9a3946dfcea7967582760e963e27799e225dcf20565c8ef55324bb017427"
+        }
+      ]
+    },
+    {
+      "name": "smallvec",
+      "version": "1.16.6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/smallvec/smallvec",
+      "source_commit": "347b5c346168f9648bf4298d6ed49deda7e18aeb",
+      "notices": [
+        {
+          "path": "third_party/d4-text/smallvec-1.16.6/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/smallvec-1.16.6/LICENSE-MIT",
+          "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+        }
+      ]
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/storyyeller/stable_deref_trait",
+      "source_commit": "30002b4228f7cdee309217b6bf6eee099dda0b00",
+      "notices": [
+        {
+          "path": "third_party/d4-text/stable_deref_trait-1.2.1/LICENSE-APACHE",
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "path": "third_party/d4-text/stable_deref_trait-1.2.1/LICENSE-MIT",
+          "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "2.0.119",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "source_commit": "3295f9e9841785ac88a5e558c884854d5fb7d67f",
+      "notices": [
+        {
+          "path": "third_party/d4-text/syn-2.0.119/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/syn-2.0.119/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "syn",
+      "version": "3.0.10",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/syn",
+      "source_commit": "97ec37dda8a893a460066da694fd1eb7cb30538a",
+      "notices": [
+        {
+          "path": "third_party/d4-text/syn-3.0.10/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/syn-3.0.10/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "name": "synstructure",
+      "version": "0.14.0",
+      "license": "MIT",
+      "repository": "https://github.com/mystor/synstructure",
+      "source_commit": "30cfafe36e42405e717a8e55da042a2835a698d7",
+      "notices": [
+        {
+          "path": "third_party/d4-text/synstructure-0.14.0/LICENSE",
+          "sha256": "219920e865eee70b7dcfc948a86b099e7f4fe2de01bcca2ca9a20c0a033f2b59"
+        }
+      ]
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.5",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/tinystr-0.8.5/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "repository": "https://github.com/dtolnay/unicode-ident",
+      "source_commit": "c1ac3afb721f3cea6527bc2255340a04d0de3ca0",
+      "notices": [
+        {
+          "path": "third_party/d4-text/unicode-ident-1.0.27/LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        },
+        {
+          "path": "third_party/d4-text/unicode-ident-1.0.27/LICENSE-MIT",
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        },
+        {
+          "path": "third_party/d4-text/unicode-ident-1.0.27/LICENSE-UNICODE",
+          "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+        }
+      ]
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.1.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/hsivonen/utf8_iter",
+      "source_commit": "17ac91ec5c6e18cf31a38dc1c0a704aebd35bb1f",
+      "notices": [
+        {
+          "path": "third_party/d4-text/utf8_iter-1.1.0/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "third_party/d4-text/utf8_iter-1.1.0/LICENSE-MIT",
+          "sha256": "3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c"
+        }
+      ]
+    },
+    {
+      "name": "utf_types",
+      "version": "1.0.0",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "https://github.com/hsivonen/utf_types",
+      "source_commit": "3e8dc643be477f9f0be8cfa21e519b742649fa80",
+      "notices": [
+        {
+          "path": "third_party/d4-text/utf_types-1.0.0/LICENSE-APACHE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "third_party/d4-text/utf_types-1.0.0/LICENSE-MIT",
+          "sha256": "3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c"
+        }
+      ]
+    },
+    {
+      "name": "windows",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-0.62.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-0.62.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-collections",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-collections-0.3.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-collections-0.3.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-core",
+      "version": "0.62.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-core-0.62.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-core-0.62.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-future",
+      "version": "0.3.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-future-0.3.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-future-0.3.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-implement",
+      "version": "0.60.2",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-implement-0.60.2/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-implement-0.60.2/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-interface",
+      "version": "0.59.3",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-interface-0.59.3/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-interface-0.59.3/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "d468916ac27a36fb8a12bafc1bf5c0ec2fe92238",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-link-0.2.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-link-0.2.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-numerics",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-numerics-0.3.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-numerics-0.3.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-result-0.4.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-result-0.4.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "32c3144490c016fe496a0aed769bce60987a2e9d",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-strings-0.5.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-strings-0.5.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "windows-threading",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/microsoft/windows-rs",
+      "source_commit": "d468916ac27a36fb8a12bafc1bf5c0ec2fe92238",
+      "notices": [
+        {
+          "path": "third_party/d4-text/windows-threading-0.2.1/license-apache-2.0",
+          "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b"
+        },
+        {
+          "path": "third_party/d4-text/windows-threading-0.2.1/license-mit",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        }
+      ]
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/writeable-0.6.4/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "yeslogic-fontconfig-sys",
+      "version": "6.0.2",
+      "license": "MIT",
+      "repository": "https://github.com/yeslogic/fontconfig-rs",
+      "source_commit": "24da8334b54fda0ddf665d4a2896775dfa36ea74",
+      "notices": [
+        {
+          "path": "third_party/d4-text/yeslogic-fontconfig-sys-6.0.2/LICENSE",
+          "sha256": "2ae0635fa25509f3a5ac454f76ad21286a65714b460e55a581e457e07441bf14"
+        }
+      ]
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/yoke-0.8.4/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "yoke-derive",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a59ab860d4bda548e94dfbf992d87fe1f761bc55",
+      "notices": [
+        {
+          "path": "third_party/d4-text/yoke-derive-0.8.4/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "e9575f7e4b5aeddfeeb87ada5d3e715950e8233e",
+      "notices": [
+        {
+          "path": "third_party/d4-text/zerofrom-0.1.8/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerofrom-derive",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "ce235d80cf7cbd028e8bd59920420e1203b205b3",
+      "notices": [
+        {
+          "path": "third_party/d4-text/zerofrom-derive-0.1.8/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.5",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "a14f2dad852be26bad277ae704abf27a15cbfed1",
+      "notices": [
+        {
+          "path": "third_party/d4-text/zerotrie-0.2.5/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.9",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/zerovec-0.11.9/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    },
+    {
+      "name": "zerovec-derive",
+      "version": "0.11.7",
+      "license": "Unicode-3.0",
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source_commit": "031d9e89f6a3fd26a14491e090729d46094328fd",
+      "notices": [
+        {
+          "path": "third_party/d4-text/zerovec-derive-0.11.7/LICENSE",
+          "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
+        }
+      ]
+    }
+  ],
+  "bundled_fonts": [
+    {
+      "file": "Ubuntu-Light.ttf",
+      "sha256": "80307b8da7649aa4ee4d484b232140e3ce1ec0ca093073d3c53c8f5a5ced7a70",
+      "notice": "third_party/d4-text/UFL.txt",
+      "notice_sha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+      "source_package": "epaint_default_fonts 0.37.0"
+    },
+    {
+      "file": "Hack-Regular.ttf",
+      "sha256": "15f55cc0c85a2988d2b4b3a8cdb5d77fdfbaf319e1bb5309d725db9818fb7125",
+      "notice": "third_party/d4-text/Hack-Regular.txt",
+      "notice_sha256": "47c0cccbeec7e8614548cc485588b28149e7874188df5f41b36efebcee285c87",
+      "source_package": "epaint_default_fonts 0.37.0"
+    }
+  ],
+  "local_system_fonts_packaged": false,
+  "missing_upstream_notice_files": []
+}

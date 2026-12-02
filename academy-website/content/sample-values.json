@@ -1,0 +1,4414 @@
+{
+  "simple-face": {
+    "projectSha256": "50c3a60ec3e5420ab3afb60f7575b722c90d34386749b724a44a103e53762fc0",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": []
+  },
+  "cartoon-character": {
+    "projectSha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": []
+  },
+  "bouncing-ball": {
+    "projectSha256": "47d39b59ebc7f049af7f69731ad9d2513fd49375dab94d4b14b150632d9939d4",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "LayerPosition",
+        "target": "Ball",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, 0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "0.0, 170.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0, 316.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 18,
+            "value": "0.0, 170.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, 0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Position offset \u00b7 px"
+      },
+      {
+        "channel": "LayerScale",
+        "target": "Ball",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "1.0, 1.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "0.9, 1.1",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "1.2, 0.85",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "0.9, 1.1",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "1.0, 1.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Scale multipliers \u00b7 X, Y"
+      }
+    ]
+  },
+  "blinking-eyes": {
+    "projectSha256": "ce6de4b3fdcd4305e6ea9c34b294adc53369fdcb1b1b191e9fa3db821483ada4",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "SwitchChild",
+        "target": "Eyes",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "Open",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 9,
+            "value": "Half",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 10,
+            "value": "Closed",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 12,
+            "value": "Half",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 13,
+            "value": "Open",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 23,
+            "value": "Open",
+            "interpolation": "Step"
+          }
+        ],
+        "label": "Selected drawing"
+      }
+    ]
+  },
+  "mouth-switches": {
+    "projectSha256": "4cc99064ea00b48b3ef6c9e4cf7f7f246a9f0d4c1bdf560982bf0f515d7e9234",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "SwitchChild",
+        "target": "Mouth",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "Rest",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 6,
+            "value": "Open",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 12,
+            "value": "Wide",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 18,
+            "value": "Rest",
+            "interpolation": "Step"
+          }
+        ],
+        "label": "Selected drawing"
+      }
+    ]
+  },
+  "pendulum": {
+    "projectSha256": "894162d816bf8ce3bc950d2235881660d0197a0ddd568e116194a77c1aadd231",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "LayerRotation",
+        "target": "Pendulum",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-25.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "25.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "-25.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Rotation offset"
+      }
+    ]
+  },
+  "arm-rig": {
+    "projectSha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Front upper arm",
+        "parent": "Root",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": []
+  },
+  "leg-rig": {
+    "projectSha256": "598b2c5aa6354f7f628ea8e693cd6b21d545c9f7e0c3f0618a426dad45898149",
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Front thigh",
+        "parent": "Root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork",
+          "Front shoe"
+        ]
+      }
+    ],
+    "tracks": []
+  },
+  "full-body-skeleton": {
+    "projectSha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": []
+  },
+  "waving-hand": {
+    "projectSha256": "89f2e877a9c04eb8fcb0f3dc860e7906913d0e99d1f040af3a8adb3b22a00eed",
+    "shot": {
+      "end": 48,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Front upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-80.214\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 47,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 18,
+            "value": "-68.755\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "-34.377\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 30,
+            "value": "-68.755\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 36,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 47,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      }
+    ]
+  },
+  "walk-cycle": {
+    "projectSha256": "d57f9cfef72ad7e91f8529e2bdddb778363863cfb96637b5fecb24b975b55605",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Back thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back foot",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-10.129\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-34.437\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front foot",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "34.437\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "10.129\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      }
+    ]
+  },
+  "head-turn": {
+    "projectSha256": "cf526cb701611abe11848eb479a9b2da93cc0718489cb212a35ab04111ad0185",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "SwitchChild",
+        "target": "Head views",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "Front",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 8,
+            "value": "Quarter",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 16,
+            "value": "Side",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 24,
+            "value": "Front",
+            "interpolation": "Step"
+          }
+        ],
+        "label": "Selected drawing"
+      }
+    ]
+  },
+  "facial-expressions": {
+    "projectSha256": "b268b844c7feea7c05110284da3792fd98cf103c01718404fa9d5ff0f6ad1b40",
+    "shot": {
+      "end": 48,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "SwitchChild",
+        "target": "Face expressions",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "Neutral",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 12,
+            "value": "Happy",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 24,
+            "value": "Surprised",
+            "interpolation": "Step"
+          },
+          {
+            "frame": 36,
+            "value": "Neutral",
+            "interpolation": "Step"
+          }
+        ],
+        "label": "Selected drawing"
+      }
+    ]
+  },
+  "talking-character": {
+    "projectSha256": "2e7d73020e61917ce471a4d38d149472cba505d5b20a2d191293b4cb0c7cc9b6",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": []
+  },
+  "reusable-rig": {
+    "projectSha256": "afb6cab6cd601d6b57c62f2ca06ee081dd912e4d74f0b3f194e0293e9ab0ec76",
+    "shot": {
+      "end": 48,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": []
+  },
+  "facial-correctives": {
+    "projectSha256": "4c9c73da3d99380e47a1b17553759af4f25598bfd934fe10a2803cade0c27f53",
+    "shot": {
+      "end": 24,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Smile driver",
+        "parent": "Root",
+        "head": [
+          710.0,
+          230.0
+        ],
+        "tip": [
+          790.0,
+          230.0
+        ],
+        "length": 80.0,
+        "rigidArtwork": []
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Smile driver",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "30.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      }
+    ]
+  },
+  "limb-mesh": {
+    "projectSha256": "c21cc0e280247507004a568a3b198594e985cc80464c042b14ff74a0b95156fd",
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [],
+    "tracks": [
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 435",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 436",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 437",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 438",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "6.8133, -1.46",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 439",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "6.8133, -1.46",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 440",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "6.8133, -1.46",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 441",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "14.0, -3.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 442",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "14.0, -3.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      },
+      {
+        "channel": "MeshVertex",
+        "target": "Vector cage \u00b7 vertex 443",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "14.0, -3.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "0.0, -0.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Vertex offset \u00b7 px"
+      }
+    ]
+  },
+  "run-cycle": {
+    "projectSha256": "1ccb53e9d36ddf4f843e41516fd4b8a11f30ae95169b7d7ec78751eb37a51ac7",
+    "shot": {
+      "end": 16,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Front thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-28.648\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "-20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "28.648\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "-20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "-28.648\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "28.648\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "-20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "-28.648\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "-20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "20.257\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "28.648\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "-32.411\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "-32.411\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "-32.411\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "-32.411\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "-16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "-16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "-16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "-16.206\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "-22.918\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 2,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 4,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 6,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 8,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 10,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 14,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 16,
+            "value": "22.918\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      }
+    ]
+  },
+  "acting": {
+    "projectSha256": "629286cf652f8eef8e202d85e031b979f57fd886ace8659e4781053ad87c595d",
+    "shot": {
+      "end": 96,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Head",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "3.094\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "-10.313\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 48,
+            "value": "-10.313\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 60,
+            "value": "-3.094\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 95,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Torso",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "-1.375\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "4.584\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 48,
+            "value": "4.584\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 60,
+            "value": "1.375\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 95,
+            "value": "0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "13.751\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 48,
+            "value": "-45.837\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 60,
+            "value": "-13.751\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 95,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 12,
+            "value": "12.032\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "-40.107\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 48,
+            "value": "-40.107\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 60,
+            "value": "-12.032\u00b0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 95,
+            "value": "-0.0\u00b0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Bone pose angle"
+      }
+    ]
+  },
+  "conversation": {
+    "projectSha256": "aebacda6ce5bcfaff4e532a6a8bb28bac699e9fa33540d53534bc920676baaa2",
+    "shot": {
+      "end": 48,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile",
+          "Rest",
+          "Open",
+          "Wide"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      },
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile",
+          "Rest",
+          "Open",
+          "Wide"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": []
+  },
+  "camera-scene": {
+    "projectSha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
+    "shot": {
+      "end": 48,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "bones": [
+      {
+        "name": "Hip root",
+        "parent": "Root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          350.0
+        ],
+        "length": 50.0,
+        "rigidArtwork": []
+      },
+      {
+        "name": "Torso",
+        "parent": "Hip root",
+        "head": [
+          480.0,
+          400.0
+        ],
+        "tip": [
+          480.0,
+          280.0
+        ],
+        "length": 120.0,
+        "rigidArtwork": [
+          "Torso"
+        ]
+      },
+      {
+        "name": "Head",
+        "parent": "Torso",
+        "head": [
+          480.0,
+          280.0
+        ],
+        "tip": [
+          480.0,
+          157.0
+        ],
+        "length": 123.0,
+        "rigidArtwork": [
+          "neck",
+          "Head silhouette",
+          "Hair",
+          "eye-back",
+          "eye-front",
+          "smile"
+        ]
+      },
+      {
+        "name": "Back thigh",
+        "parent": "Hip root",
+        "head": [
+          460.0,
+          400.0
+        ],
+        "tip": [
+          445.0,
+          500.0
+        ],
+        "length": 101.119,
+        "rigidArtwork": [
+          "Back thigh artwork",
+          "Back knee overlap"
+        ]
+      },
+      {
+        "name": "Back shin",
+        "parent": "Back thigh",
+        "head": [
+          445.0,
+          500.0
+        ],
+        "tip": [
+          450.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Back shin artwork"
+        ]
+      },
+      {
+        "name": "Back foot",
+        "parent": "Back shin",
+        "head": [
+          450.0,
+          598.0
+        ],
+        "tip": [
+          410.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Back shoe"
+        ]
+      },
+      {
+        "name": "Back upper arm",
+        "parent": "Torso",
+        "head": [
+          425.0,
+          295.0
+        ],
+        "tip": [
+          385.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Back upper sleeve"
+        ]
+      },
+      {
+        "name": "Back forearm",
+        "parent": "Back upper arm",
+        "head": [
+          385.0,
+          365.0
+        ],
+        "tip": [
+          407.0,
+          435.0
+        ],
+        "length": 73.376,
+        "rigidArtwork": [
+          "Back forearm",
+          "Back hand"
+        ]
+      },
+      {
+        "name": "Front thigh",
+        "parent": "Hip root",
+        "head": [
+          500.0,
+          400.0
+        ],
+        "tip": [
+          520.0,
+          500.0
+        ],
+        "length": 101.98,
+        "rigidArtwork": [
+          "Front thigh artwork",
+          "Front knee overlap"
+        ]
+      },
+      {
+        "name": "Front shin",
+        "parent": "Front thigh",
+        "head": [
+          520.0,
+          500.0
+        ],
+        "tip": [
+          515.0,
+          598.0
+        ],
+        "length": 98.127,
+        "rigidArtwork": [
+          "Front shin artwork"
+        ]
+      },
+      {
+        "name": "Front foot",
+        "parent": "Front shin",
+        "head": [
+          515.0,
+          598.0
+        ],
+        "tip": [
+          555.0,
+          610.0
+        ],
+        "length": 41.761,
+        "rigidArtwork": [
+          "Front shoe"
+        ]
+      },
+      {
+        "name": "Front upper arm",
+        "parent": "Torso",
+        "head": [
+          535.0,
+          295.0
+        ],
+        "tip": [
+          575.0,
+          365.0
+        ],
+        "length": 80.623,
+        "rigidArtwork": [
+          "Front upper sleeve"
+        ]
+      },
+      {
+        "name": "Front forearm",
+        "parent": "Front upper arm",
+        "head": [
+          575.0,
+          365.0
+        ],
+        "tip": [
+          561.0,
+          436.0
+        ],
+        "length": 72.367,
+        "rigidArtwork": [
+          "Front forearm",
+          "Front hand"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "channel": "BoneAngle",
+        "target": "Back thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back foot",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-10.129\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-34.437\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Back forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "6.875\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front thigh",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front shin",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-22.283\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front foot",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "34.437\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "31.513\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "10.129\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-17.189\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "12.154\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "17.189\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front upper arm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-12.605\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-0.0\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "8.913\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "12.605\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "BoneAngle",
+        "target": "Front forearm",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 3,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 6,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 9,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 12,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 15,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 18,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 21,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          },
+          {
+            "frame": 24,
+            "value": "-6.875\u00b0",
+            "interpolation": "Linear"
+          }
+        ],
+        "label": "Bone pose angle"
+      },
+      {
+        "channel": "CameraPosition",
+        "target": "Project camera",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "-50.0, 0.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "60.0, -12.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 47,
+            "value": "100.0, -20.0",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Camera position \u00b7 px"
+      },
+      {
+        "channel": "CameraZoom",
+        "target": "Project camera",
+        "keys": [
+          {
+            "frame": 0,
+            "value": "1.0",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 24,
+            "value": "1.12",
+            "interpolation": "Smooth"
+          },
+          {
+            "frame": 47,
+            "value": "1.2",
+            "interpolation": "Smooth"
+          }
+        ],
+        "label": "Camera zoom multiplier"
+      }
+    ]
+  }
+}

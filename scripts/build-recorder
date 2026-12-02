@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+project_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+mkdir -p "$project_root/target/native"
+xcrun swiftc -swift-version 5 -O "$project_root/apps/editor/native/Recorder.swift" -o "$project_root/target/native/rig-lab-recorder" -framework AVFoundation -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __info_plist -Xlinker "$project_root/apps/editor/native/Recorder.plist"
+codesign --force --sign - --timestamp=none "$project_root/target/native/rig-lab-recorder"

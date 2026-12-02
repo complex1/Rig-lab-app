@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Install the pinned, optional offline recognizer into the development toolchain."""
+import hashlib,io,os,pathlib,shutil,tempfile,urllib.request,zipfile
+version='1.14.0'
+checksum='f991deacac6c973a14a4431a16a58b842f436531e120cfaea142c87c0d3ab4c5'
+root=pathlib.Path(os.environ.get('MOHO_TOOLCHAIN_ROOT',str(pathlib.Path.home()/'.local/share/moho-toolchain')))
+destination=root/'rhubarb'/version
+if destination.exists():
+ print('Already installed:',destination);raise SystemExit(0)
+data=urllib.request.urlopen(f'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v{version}/Rhubarb-Lip-Sync-{version}-macOS.zip',timeout=60).read()
+assert hashlib.sha256(data).hexdigest()==checksum,'Release checksum differs; installation stopped'
+destination.parent.mkdir(parents=True,exist_ok=True)
+with tempfile.TemporaryDirectory(dir=destination.parent) as tmp:
+ with zipfile.ZipFile(io.BytesIO(data)) as archive:
+  for name in archive.namelist():
+   assert not pathlib.PurePosixPath(name).is_absolute() and '..' not in pathlib.PurePosixPath(name).parts
+  archive.extractall(tmp)
+ source=pathlib.Path(tmp)/f'Rhubarb-Lip-Sync-{version}-macOS'
+ (source/'rhubarb').chmod(0o755)
+ source.rename(destination)
+print('Installed:',destination)
+print('The official Intel macOS build needs Rosetta on Apple Silicon. License and models are retained beside the executable.')

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <defs>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26746e"/><stop offset="1" stop-color="#154845"/></linearGradient>
+    <linearGradient id="sleeve" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7af64"/><stop offset="1" stop-color="#df793d"/></linearGradient>
+    <radialGradient id="cheek"><stop stop-color="#f3b292"/><stop offset="1" stop-color="#f6c4a4"/></radialGradient>
+  </defs>
+  <g id="character" data-name="Milo · the courier">
+    <ellipse id="ground" data-name="Ground shadow" cx="380" cy="645" rx="155" ry="17" fill="#152321" opacity="0.12"/>
+    <g id="legs" data-name="Boots and trousers">
+      <path id="left-trouser" d="M300 445 L365 451 L352 610 Q330 624 302 610 Z" fill="#263a47"/>
+      <path id="right-trouser" d="M370 451 L427 445 L449 606 Q428 625 401 611 Z" fill="#354d5a"/>
+      <path id="left-boot" d="M301 595 L352 595 L353 634 Q315 645 278 633 Q273 616 301 610 Z" fill="#20302f"/>
+      <path id="right-boot" d="M400 594 L449 594 L449 608 Q479 614 474 633 Q440 645 400 632 Z" fill="#20302f"/>
+      <path id="boot-soles" d="M281 634 L351 634 M402 634 L470 634" stroke="#69817b" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <path id="back-arm" data-name="Resting arm" d="M295 296 Q267 296 260 330 L243 425 Q239 453 265 457 Q288 458 292 436 L316 344 Z" fill="#e89650" stroke="#ba653a" stroke-width="3"/>
+    <path id="resting-hand" d="M243 424 Q229 445 242 466 Q258 480 270 467 L279 446 Z" fill="#f5bd98"/>
+    <path id="body" data-name="Teal jacket" d="M326 279 Q290 282 286 330 L286 450 Q352 481 439 449 L446 328 Q444 288 404 278 Z" fill="url(#jacket)" stroke="#174b48" stroke-width="3"/>
+    <path id="jacket-seam" d="M366 310 L366 457" fill="none" stroke="#75a199" stroke-opacity="0.55" stroke-width="3"/>
+    <path id="jacket-pocket" d="M390 358 L422 358 L422 392 Q404 407 390 392 Z" fill="#123e3c" stroke="#75a199" stroke-width="2"/>
+    <g id="arm" data-name="Arm · weighted curves" data-bind="skin">
+      <path id="arm-sleeve" data-name="Sleeve" d="M443 295 C489 285 546 294 605 295 C650 294 697 295 728 299 Q747 328 728 361 C681 364 642 365 605 365 C548 366 495 374 449 364 Q427 335 443 295 Z" fill="url(#sleeve)" stroke="#b9673a" stroke-width="3" stroke-linejoin="round"/>
+      <path id="sleeve-seam" data-name="Sleeve seam" d="M462 351 C514 350 562 350 605 350 C646 350 684 350 719 348" fill="none" stroke="#bc703d" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round"/>
+      <path id="cuff" data-name="Cuff" d="M708 299 L733 301 Q750 330 733 359 L708 361 Q722 330 708 299 Z" fill="#f6c38b" stroke="#b9673a" stroke-width="2"/>
+      <path id="hand" data-name="Hand" d="M735 310 Q758 299 779 307 Q790 316 776 322 L758 324 Q797 325 791 341 Q785 361 754 350 L737 345 Q744 329 735 310 Z" fill="#f6c4a4" stroke="#ce9479" stroke-width="2"/>
+    </g>
+    <path id="neck" d="M338 250 L388 250 L389 295 Q364 312 338 291 Z" fill="#e8a580"/>
+    <path id="scarf-tail" d="M383 284 Q412 303 428 342 L403 347 Q383 322 365 300 Z" fill="#d65740"/>
+    <path id="scarf" d="M326 274 Q358 290 398 272 L408 293 Q366 316 326 296 Z" fill="#ec7450"/>
+    <ellipse id="ear-left" cx="304" cy="215" rx="14" ry="21" fill="#efb391"/>
+    <ellipse id="ear-right" cx="418" cy="215" rx="14" ry="21" fill="#efb391"/>
+    <path id="face" data-name="Face" d="M307 183 Q311 131 361 131 Q413 133 416 184 L413 233 Q406 277 361 280 Q319 276 309 236 Z" fill="url(#cheek)"/>
+    <path id="hair" d="M306 210 Q291 162 317 139 Q331 119 365 124 Q409 119 422 158 Q431 183 416 210 L404 180 Q367 187 333 163 Q321 178 318 205 Z" fill="#303b39"/>
+    <path id="hair-light" d="M322 145 Q350 126 385 139" fill="none" stroke="#52605a" stroke-width="7" stroke-linecap="round"/>
+    <ellipse id="eye-left" cx="340" cy="215" rx="5" ry="7" fill="#303b39"/>
+    <ellipse id="eye-right" cx="389" cy="215" rx="5" ry="7" fill="#303b39"/>
+    <path id="brows" d="M329 199 Q339 194 349 199 M379 199 Q390 194 400 200" fill="none" stroke="#596052" stroke-width="3.5" stroke-linecap="round"/>
+    <path id="nose" d="M364 216 L360 234 Q366 238 371 233" fill="none" stroke="#d59677" stroke-width="3" stroke-linecap="round"/>
+    <path id="smile" d="M346 249 Q363 260 380 247" fill="none" stroke="#9c654f" stroke-width="3.5" stroke-linecap="round"/>
+    <circle id="badge" cx="316" cy="340" r="12" fill="#e7bb6c"/>
+    <path id="badge-mark" d="M311 340 L315 344 L322 335" fill="none" stroke="#695337" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

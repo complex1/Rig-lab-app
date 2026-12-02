@@ -1,0 +1,24 @@
+[workspace]
+members = ["crates/scene-core", "crates/project-io", "apps/editor"]
+default-members = ["apps/editor"]
+exclude = ["prototypes/rig-lab"]
+resolver = "3"
+
+[workspace.package]
+version = "0.33.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+kurbo = "=0.13.1"
+sha2 = "=0.10.9"
+uuid = { version = "1", features = ["v4"] }
+scene-core = { path = "crates/scene-core" }
+project-io = { path = "crates/project-io" }
+
+[profile.release]
+debug = 1

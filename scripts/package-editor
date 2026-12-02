@@ -1,0 +1,37 @@
+#!/bin/sh
+set -eu
+project_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+"$project_root/scripts/editor" build --release --locked -p rig-lab-editor
+"$project_root/scripts/build-recorder"
+bundle="$project_root/output/Rig Lab Editor.app"
+mkdir -p "$bundle/Contents/MacOS" "$bundle/Contents/Resources"
+cp "$project_root/target/release/rig-lab-editor" "$bundle/Contents/MacOS/.rig-lab-editor.next"
+mv -f "$bundle/Contents/MacOS/.rig-lab-editor.next" "$bundle/Contents/MacOS/rig-lab-editor"
+cp "$project_root/target/native/rig-lab-recorder" "$bundle/Contents/MacOS/rig-lab-recorder"
+cat > "$bundle/Contents/Info.plist" <<'PLIST'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>rig-lab-editor</string>
+<key>CFBundleIdentifier</key><string>local.riglab.editor</string>
+<key>CFBundleName</key><string>Rig Lab Editor</string>
+<key>CFBundleDisplayName</key><string>Rig Lab Editor</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>RigLab.icns</string>
+<key>CFBundleShortVersionString</key><string>0.33.0</string>
+<key>CFBundleVersion</key><string>34</string>
+<key>NSMicrophoneUsageDescription</key><string>Record a voice take for your animation. Audio stays on this Mac until you insert or export it.</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+<key>NSHumanReadableCopyright</key><string>Private development application</string>
+</dict></plist>
+PLIST
+cp "$project_root/apps/editor/assets/RigLab.icns" "$bundle/Contents/Resources/RigLab.icns"
+cp -R "$project_root/third_party" "$bundle/Contents/Resources/"
+python3 "$project_root/academy-website/scripts/check.py" > "$project_root/output/academy-package-check.json"
+mkdir -p "$bundle/Contents/Resources/.Academy.next"
+cp -R "$project_root/academy-website/dist/." "$bundle/Contents/Resources/.Academy.next/"
+rm -rf "$bundle/Contents/Resources/Academy"
+mv "$bundle/Contents/Resources/.Academy.next" "$bundle/Contents/Resources/Academy"
+codesign --force --sign - --timestamp=none "$bundle"
+printf 'Created %s\n' "$bundle"

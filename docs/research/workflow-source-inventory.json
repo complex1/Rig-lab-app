@@ -1,0 +1,5800 @@
+{
+  "date": "2026-12-01",
+  "scope": "All production Rust modules and tests. Excludes third-party, generated output, website and excluded prototype. Symbol/widget inventory is automated; behavior review is tracked separately.",
+  "files": [
+    {
+      "file": "apps/editor/src/audio_import.rs",
+      "lines": 210,
+      "sha256": "d972387f237da930e6289521133ac29018f487778a064278c89983ebe0b74dd9",
+      "types": [
+        "DecodedAudio",
+        "Temp",
+        "Process"
+      ],
+      "functions": [
+        "supported",
+        "new",
+        "drop",
+        "drop",
+        "wait",
+        "decode",
+        "native_pcm_import_keeps_source_samples_and_bytes_and_pre_cancel_does_no_work",
+        "tool_output_budget_and_cancel_stop_before_accepting_a_partial_file"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/audio_playback.rs",
+      "lines": 73,
+      "sha256": "554088f7f23cc16dfc3eabe848d829603e58dd6c533d36e7f9d3777fb0b5344a",
+      "types": [
+        "AudioPlayer"
+      ],
+      "functions": [
+        "stop",
+        "sync",
+        "drop"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/color_io.rs",
+      "lines": 696,
+      "sha256": "943901f6f3baf5db049aed75e48a4db9d9276668c21e9af8f76932a695807128",
+      "types": [
+        "Cleanup"
+      ],
+      "functions": [
+        "linear",
+        "encoded",
+        "output_rgb",
+        "straight",
+        "encode",
+        "save",
+        "drop",
+        "attribute",
+        "floats",
+        "exr",
+        "normalize_png",
+        "failed_image_replace_preserves_destination_and_cleans_its_temporary_file",
+        "cicp_takes_precedence_and_unreadable_icc_is_not_silently_discarded",
+        "patch",
+        "png_samples",
+        "primary_conversion_and_transfer_breakpoints_match_reference_values",
+        "legacy_output_remains_byte_identical_and_tagged_output_retains_alpha",
+        "png16_has_real_sixteen_bit_conversion_and_embedded_profile_roundtrips",
+        "rgb_icc_conversion_clips_out_of_working_gamut_and_preserves_alpha",
+        "unsupported_gamma_truncation_and_wrong_icc_fail_without_assigning_srgb",
+        "grayscale_palette_and_transparency_expand_to_canonical_rgba"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/delivery.rs",
+      "lines": 681,
+      "sha256": "914480f1c66794bedc721156b9333bcda5571ec5e9cfadfcda5729044242fbd1",
+      "types": [
+        "Kind",
+        "State",
+        "Record",
+        "Queued",
+        "Store",
+        "Review",
+        "Temp"
+      ],
+      "functions": [
+        "now",
+        "timestamp",
+        "active",
+        "label",
+        "capture",
+        "total",
+        "duration",
+        "format",
+        "profile",
+        "start",
+        "finish",
+        "primary",
+        "manifest",
+        "folder",
+        "history_directory",
+        "open",
+        "save",
+        "load",
+        "session_active",
+        "drop",
+        "render_batch",
+        "review",
+        "new",
+        "drop",
+        "record",
+        "independent_sessions_persist_and_detect_interruption_without_overwriting_records",
+        "corrupt_or_future_history_is_reported_and_save_failures_keep_existing_records",
+        "history_write_failure_does_not_destroy_previous_metadata",
+        "summaries_keep_effective_video_settings_and_utc_timestamps",
+        "batch_cancellation_records_active_and_skipped_jobs_and_keeps_completed_output"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/drawing.rs",
+      "lines": 243,
+      "sha256": "6bf52013e6c5426d33f85e8fd32b262b44e81553b00dbddd4992fa95ed9aff55",
+      "types": [],
+      "functions": [
+        "handle_links",
+        "point_problem",
+        "invertible",
+        "visible",
+        "exposed",
+        "moved",
+        "shape_end",
+        "learning_document",
+        "constraints_preserve_off_grid_pickup_and_return",
+        "cubic_guides_reference_their_own_anchor"
+      ],
+      "widgets": [],
+      "keys": [
+        "Draw",
+        "NewCell",
+        "NewDrawing",
+        "SetExposure"
+      ]
+    },
+    {
+      "file": "apps/editor/src/effect_render.rs",
+      "lines": 791,
+      "sha256": "28a60e951629a5880d78ccc74b0bebd1c5d1bcdbb68ddbaad023712b545150d3",
+      "types": [
+        "Quality",
+        "Budget"
+      ],
+      "functions": [
+        "label",
+        "scale",
+        "scale",
+        "is_empty",
+        "empty",
+        "union",
+        "expand",
+        "bounds",
+        "prepare",
+        "linear",
+        "encoded",
+        "boxes",
+        "box_pass",
+        "blur",
+        "sample",
+        "process",
+        "luminance_alpha",
+        "scene",
+        "add",
+        "image",
+        "pixel",
+        "zero_and_disabled_effects_preserve_exact_source_bytes",
+        "blur_spreads_alpha_preserves_premultiplication_and_picking_halos",
+        "shadow_expands_in_local_space_and_retains_source",
+        "effect_order_changes_final_pixels",
+        "linear_luminance_uses_alpha_and_rec709_weights",
+        "luminance_masks_and_inverse_match_picking",
+        "group_opacity_is_applied_after_shadow_once",
+        "color_adjustment_saturates_without_creating_alpha",
+        "preview_quality_and_bypass_are_view_only_and_full_is_repeatable",
+        "bounds_and_budget_limits_fail_before_large_surface_allocation",
+        "blur_mixes_light_in_linear_space",
+        "rotated_shadow_offset_follows_the_layer"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "Draw",
+        "Effect",
+        "Move",
+        "NewGroup",
+        "ReparentLayer",
+        "SetOpacity",
+        "Update"
+      ]
+    },
+    {
+      "file": "apps/editor/src/import.rs",
+      "lines": 537,
+      "sha256": "f6ac7fa707254d9cf90f98facdb6f602108bdea4bc893fa4d1a7c1ef3ab37465",
+      "types": [
+        "Importer"
+      ],
+      "functions": [
+        "affine",
+        "curve",
+        "transformed",
+        "rgba",
+        "stops",
+        "spread",
+        "paint",
+        "node",
+        "group",
+        "collect_clip",
+        "parse",
+        "demo_import_keeps_source_hierarchy_and_editable_curves",
+        "unsupported_content_is_rejected_explicitly",
+        "document_round_trip_preserves_geometry_rig_and_animation"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/layer_ops.rs",
+      "lines": 224,
+      "sha256": "7ab1b330ec485b6d9dae5432e729ca754fb1a717331330c54d7c34fbc9a260de",
+      "types": [],
+      "functions": [
+        "roots",
+        "step",
+        "move_layers",
+        "delete_layers",
+        "fixture",
+        "block_moves_preserve_order_noop_and_atomic_undo",
+        "moving_into_and_out_of_transformed_groups_preserves_setup_world_placement",
+        "cycles_locks_and_multi_delete_fail_atomically"
+      ],
+      "widgets": [],
+      "keys": [
+        "Batch",
+        "DeleteLayer",
+        "NewGroup",
+        "ReparentLayer"
+      ]
+    },
+    {
+      "file": "apps/editor/src/main.rs",
+      "lines": 881,
+      "sha256": "c6d134a96693b7291a8c148ecf41bacc52d9723be10ae6886aceab1fbcb95f96",
+      "types": [],
+      "functions": [
+        "main"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/media_catalog.rs",
+      "lines": 212,
+      "sha256": "4a0736777a022b2576c4514553c0083019d2ff6be34840472b4aee0702aa2b80",
+      "types": [
+        "Peaks",
+        "AudioView"
+      ],
+      "functions": [
+        "size",
+        "new",
+        "range_peak",
+        "at_timeline",
+        "shot",
+        "clip",
+        "seek",
+        "overlaps",
+        "artwork_summary",
+        "thumbnail",
+        "peaks_preserve_short_transients_stereo_and_trim_mapping",
+        "artwork_preview_is_cropped_and_never_edits_source"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/media_jobs.rs",
+      "lines": 544,
+      "sha256": "f1e48781f1476e8fb01c6f74dcf6ce16886bd9c41906c3300a75c98242a1f7c3",
+      "types": [
+        "OutputKind",
+        "Cleanup",
+        "RunningEncoder",
+        "SnapshotJob",
+        "BatchFile",
+        "BatchInput",
+        "Temp"
+      ],
+      "functions": [
+        "ffmpeg_path",
+        "drop",
+        "write_new",
+        "deref",
+        "deref_mut",
+        "drop",
+        "video",
+        "batch",
+        "load_batch",
+        "library_directory",
+        "save_library",
+        "library_entries",
+        "open_media",
+        "batch_json_applies_image_overrides_and_keeps_independent_project_snapshots",
+        "new",
+        "drop",
+        "job",
+        "cancellation_retains_completed_jobs_and_reports_skipped_work",
+        "queue_preflight_rejects_invalid_ranges_without_creating_outputs",
+        "video_rejects_odd_sizes_before_starting_encoder_or_writing_output"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/model.rs",
+      "lines": 2,
+      "sha256": "c840d2975efa128622527aeb2b0c469a00913d19446d2d5c0c4513d30923debe",
+      "types": [],
+      "functions": [],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/obj_import.rs",
+      "lines": 244,
+      "sha256": "6156508815ee67cb673389b2aee5ea061f0158eae16498113dae2c6aeaed03a8",
+      "types": [
+        "ObjReview"
+      ],
+      "functions": [
+        "parse",
+        "read",
+        "negative_indices_quads_axis_conversion_and_original_bytes_are_reviewed",
+        "material_references_bad_topology_nonfinite_indices_and_limits_are_rejected"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/onion.rs",
+      "lines": 85,
+      "sha256": "966774eca9528e7f5ada83bcbe3b73b8e3b9aac6183ffd43abeb9d56b04185ae",
+      "types": [
+        "TracePlacement",
+        "OnionDisplay"
+      ],
+      "functions": [
+        "default",
+        "valid",
+        "affine",
+        "default",
+        "fingerprint"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/picking.rs",
+      "lines": 587,
+      "sha256": "2d28d43c35231976a5b895dcb75fc74dc4102abedb76868ea02f0dd468212c6b",
+      "types": [],
+      "functions": [
+        "shape_path_scene",
+        "hit",
+        "hit_pose",
+        "hit_frame",
+        "hit_scene",
+        "visit",
+        "compound_holes_and_clip_regions_are_not_selected",
+        "hidden_parents_and_zero_opacity_groups_are_not_selected",
+        "evaluated_weighted_picking_follows_mirrored_artwork_and_preserves_holes",
+        "rigid_stroke_picking_respects_nonuniform_scale_after_rotation",
+        "post_skin_pin_deformation_is_used_by_picking",
+        "hidden_switch_children_are_not_selected"
+      ],
+      "widgets": [],
+      "keys": [
+        "CreateBone",
+        "NewControl",
+        "PinPosition",
+        "SetAnimationKey",
+        "SetOpacity",
+        "SetSkinBinding",
+        "SetVisible",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "apps/editor/src/psd.rs",
+      "lines": 678,
+      "sha256": "b2c3b5a67ca1d0f2e7d860057cffeca7cd81fbc2eaf1956b6bf5a73018b80632",
+      "types": [
+        "Reader",
+        "Mask",
+        "Layer"
+      ],
+      "functions": [
+        "take",
+        "u16",
+        "u32",
+        "i32",
+        "section",
+        "channel",
+        "blend",
+        "rectangle",
+        "resources",
+        "parse",
+        "build",
+        "raw_and_packbits_psd_layers_have_identical_pixels_order_names_and_offsets",
+        "truncated_headers_channels_and_unsupported_depth_fail_cleanly",
+        "fixture",
+        "image_alpha",
+        "grouped_psd_keeps_nested_order_opacity_and_exact_original_source",
+        "offset_pixel_masks_bake_alpha_and_respect_inverse_and_disabled_flags",
+        "zip_prediction_decodes_rows_and_rejects_bombs_truncation_and_trailing_data",
+        "unsupported_pass_opacity_and_unbalanced_folder_records_fail_explicitly"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/recording.rs",
+      "lines": 176,
+      "sha256": "3ce20784068a2172a4fa22081aa276264ebf499c041a932e4789745111b1d06b",
+      "types": [
+        "Status",
+        "Recorder",
+        "Take"
+      ],
+      "functions": [
+        "helper_path",
+        "start",
+        "start_with",
+        "status",
+        "stop",
+        "finish",
+        "audition",
+        "simulated",
+        "stop_signals_the_owned_session_and_drop_retires_process_and_files",
+        "oversized_or_error_status_is_rejected_without_touching_a_device"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/region_tracker.rs",
+      "lines": 730,
+      "sha256": "fd21527a0ffe7cdb27432cee43a69cc14a91c95f14b7e8d7d3d23a90cb263cf8",
+      "types": [
+        "RegionOptions"
+      ],
+      "functions": [
+        "pixel",
+        "pyramid",
+        "ncc",
+        "align",
+        "features",
+        "solve",
+        "project",
+        "fit",
+        "robust",
+        "region_score",
+        "analyze",
+        "options",
+        "similarity_measures_rotation_and_scale_against_known_footage",
+        "planar_measures_projective_corners_and_flags_occlusion_then_recovers",
+        "robust_solve_rejects_outliers_and_degenerate_points",
+        "cancellation_and_invalid_region_leave_source_unchanged",
+        "a_middle_seed_tracks_both_directions_in_its_own_source_rectangle"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/render.rs",
+      "lines": 2167,
+      "sha256": "8fa93d1be492be661ed160b57ba19272daaedb8d97b7cde2d293eef187cf7e8f",
+      "types": [
+        "Op",
+        "Scene",
+        "Gpu"
+      ],
+      "functions": [
+        "native_paint",
+        "stroke",
+        "evaluate",
+        "evaluate_pose",
+        "at_frame",
+        "evaluate_scene",
+        "evaluate_evaluated",
+        "evaluate_preview",
+        "evaluate_part",
+        "spatial_part",
+        "project_ops",
+        "evaluate_part_impl",
+        "finish_filters",
+        "walk",
+        "cpu",
+        "cpu_quality",
+        "cpu_flat",
+        "texture",
+        "new",
+        "render",
+        "render_quality",
+        "readback",
+        "save_png",
+        "headless_device",
+        "onion",
+        "onion_view",
+        "onion_display",
+        "mask_alpha",
+        "unprojected_part",
+        "mask_value",
+        "filtered_alpha",
+        "draw",
+        "mask_fixture",
+        "alpha_masks_clear_outside_source_and_inverse_keeps_the_complement",
+        "masks_are_isolated_and_picking_ignores_mask_source_and_hidden_artwork",
+        "blend_modes_composite_against_prior_siblings",
+        "onion_images_are_separate_from_export_and_sample_held_cells",
+        "project_raster",
+        "raster_identity_quad_is_pixel_exact_and_skewed_quad_uses_same_picking_bounds",
+        "boolean_difference_keeps_holes_in_render_and_picking",
+        "uniform_camera_matches_render_view_for_gradients_images_clips_and_strokes",
+        "depth_sort_and_projected_picking_agree_and_camera_clips_letterboxing",
+        "legacy_m7_frame_is_byte_exact_with_camera_disabled",
+        "camera_alpha_mask_picking_uses_unprojected_mask_coordinates",
+        "preview_only_footage_is_visible_in_preview_and_omitted_from_frame_export",
+        "migrated_camera_frame_remains_pixel_exact_without_video_references",
+        "scene",
+        "bounds",
+        "vector_and_raster_ghost_placements_change_only_the_display",
+        "setup_ghosts_use_rest_placement_and_magnetic_frames_skip_the_active_hold",
+        "texture_alpha"
+      ],
+      "widgets": [],
+      "keys": [
+        "Draw",
+        "Effect",
+        "Import",
+        "LayerPosition",
+        "New",
+        "NewCell",
+        "NewDrawing",
+        "NewGroup",
+        "Paint",
+        "Set",
+        "SetAnimationKey",
+        "SetExposure",
+        "SetOpacity",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "apps/editor/src/rigging.rs",
+      "lines": 242,
+      "sha256": "196a09d86f2ace6b3b7f19ac92967b7a8f7e32f14f3be40957b29d766bf449dd",
+      "types": [],
+      "functions": [
+        "binding_problem",
+        "binding_bones",
+        "branch",
+        "zero_pose",
+        "test_frame",
+        "weight_range",
+        "fixture",
+        "test_bend_changes_evaluated_points_without_changing_keys_ids_or_saved_document",
+        "binding_guidance_handles_groups_locked_ancestors_and_unrelated_bones"
+      ],
+      "widgets": [],
+      "keys": [
+        "Art",
+        "CreateBone",
+        "Draw",
+        "SetSkinBinding"
+      ]
+    },
+    {
+      "file": "apps/editor/src/sequence.rs",
+      "lines": 453,
+      "sha256": "e21d681a08b3944826a091642f7b4de0ebc20f3f2cff827638bd34e15ad672d4",
+      "types": [
+        "ExportOptions",
+        "ExportSummary",
+        "Cleanup",
+        "Temp"
+      ],
+      "functions": [
+        "for_document",
+        "validate",
+        "view",
+        "operations",
+        "export",
+        "drop",
+        "exr_sequence_metadata_and_cancellation_follow_the_selected_format",
+        "new",
+        "drop",
+        "exported_frames_match_preview_bytes_at_each_sample_and_range_boundary",
+        "cancellation_cleans_only_its_new_output_and_existing_folders_are_preserved",
+        "opaque_and_transparent_letterboxing_preserve_dimensions_and_alpha",
+        "invalid_and_pre_cancelled_exports_create_no_output",
+        "an_intermediate_mesh_fold_cleans_a_failed_export",
+        "camera_near_limit_from_easing_cleans_partial_export"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraDistance",
+        "MeshVertex",
+        "NewControl",
+        "Set",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/spatial_render.rs",
+      "lines": 929,
+      "sha256": "997978b75334a650236347f3efdbe29e00b5749bcb686515537809ba0aa8863c",
+      "types": [
+        "Fragment",
+        "Vertex",
+        "Raster",
+        "Surface"
+      ],
+      "functions": [
+        "clip",
+        "fragment",
+        "triangle",
+        "sample",
+        "blur",
+        "resolve_impl",
+        "resolve",
+        "geometry_buffer",
+        "operations",
+        "selection_bounds",
+        "scene",
+        "shared_depth_resolves_intersecting_plane_and_mesh_instead_of_layer_order",
+        "clipped_triangle_never_writes_depth_outside_near_far",
+        "focal_plane_is_byte_exact_and_defocus_changes_rendered_detail",
+        "camera_pick_and_export_use_the_same_visible_geometry",
+        "root_visibility_and_opacity_apply_to_the_resolved_scene",
+        "constant_opaque_focus_blur_keeps_canvas_edges_opaque",
+        "reflected_geometry_keeps_outward_faces_and_material_shading",
+        "transparency_budget_reports_excess_instead_of_losing_fragments"
+      ],
+      "widgets": [],
+      "keys": [
+        "Draw",
+        "Geometry"
+      ]
+    },
+    {
+      "file": "apps/editor/src/speech.rs",
+      "lines": 162,
+      "sha256": "c36e8550ec190e2f74ebfbfbbac72000b0dc43098dc00f0fd3143f191f5264c2",
+      "types": [
+        "Recognizer",
+        "Output"
+      ],
+      "functions": [
+        "label",
+        "tool_path",
+        "parse",
+        "analyze",
+        "analyze_with",
+        "recognizer_json_keeps_visemes_and_rejects_bad_order_shape_and_time",
+        "pre_cancelled_recognition_never_launches_a_tool_or_changes_audio"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/tablet.rs",
+      "lines": 146,
+      "sha256": "703182ac39549b9f553076ab2d504f504095be69c870d461fbfaecb401e6095f",
+      "types": [
+        "PressureState",
+        "TabletInput",
+        "Monitor"
+      ],
+      "functions": [
+        "observe",
+        "read",
+        "new",
+        "sample",
+        "installed",
+        "new",
+        "drop",
+        "pressure_samples_expire_and_invalid_values_do_not_poison_input"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/text_engine.rs",
+      "lines": 444,
+      "sha256": "8fc242a49c31218db00fbdc42ff3a5c9d2395d709ff5b85b0ea7a87aa451eb2b",
+      "types": [
+        "TextEngine",
+        "TextPen"
+      ],
+      "functions": [
+        "new",
+        "family_available",
+        "input_fonts",
+        "unavailable_fonts",
+        "shape",
+        "point",
+        "move_to",
+        "line_to",
+        "quad_to",
+        "curve_to",
+        "close",
+        "inspector_input_fonts_cover_the_shaped_multilingual_source_without_copying_font_files",
+        "bundled_unicode_outlines_are_deterministic_and_survive_geometry_roundtrip",
+        "wrapping_alignment_spacing_and_style_change_real_geometry",
+        "missing_fonts_unsupported_characters_and_limits_have_explicit_feedback",
+        "macos_complex_scripts_and_combining_marks_use_shaped_fallbacks"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/texture_warp.rs",
+      "lines": 234,
+      "sha256": "7d6d7a0179d2d574d667a162aa653ee77550b0dcebd8ab524d72e5b069a3b69e",
+      "types": [],
+      "functions": [
+        "raster",
+        "mesh",
+        "pixels",
+        "identity_keeps_exact_premultiplied_pixels_and_source_retriangulation_is_invisible",
+        "translated_triangles_have_no_internal_alpha_seams_and_inverse_agrees",
+        "interior_warp_changes_pixels_and_invalid_folds_or_surface_budgets_fail"
+      ],
+      "widgets": [],
+      "keys": [
+        "Create",
+        "New"
+      ]
+    },
+    {
+      "file": "apps/editor/src/timeline.rs",
+      "lines": 682,
+      "sha256": "7e3007a1d1258cb548cbcd5ec7495ad1a342bff5e378c85fa14693430a77bdb1",
+      "types": [
+        "GroupKey",
+        "Group",
+        "View"
+      ],
+      "functions": [
+        "owner",
+        "group_key",
+        "short_label",
+        "channel_order",
+        "groups",
+        "bones",
+        "track_problem",
+        "retime_problem",
+        "shot",
+        "span",
+        "fit",
+        "bounded",
+        "zoom",
+        "pan",
+        "tick_step",
+        "snapped_delta",
+        "component",
+        "with_component",
+        "key_edit",
+        "learning_document",
+        "fixture",
+        "grouping_and_scope_follow_artwork_order_without_mutating_ids_or_keys",
+        "graph_key_edit_is_atomic_preserves_ids_and_other_components_and_is_reversible",
+        "view_and_snapping_keep_off_grid_keys_still_and_preserve_supported_bounds"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "Art",
+        "Batch",
+        "BoilAmount",
+        "Bone",
+        "BoneAngle",
+        "Camera",
+        "CameraAperture",
+        "CameraDistance",
+        "CameraFocus",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "Control",
+        "CurverPoint",
+        "Draw",
+        "EditAnimationKeys",
+        "Effect",
+        "FillColor",
+        "GroupOpacity",
+        "IkPosition",
+        "Layer",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerScaleZ",
+        "LayerVisible",
+        "LayerYaw",
+        "MeshVertex",
+        "PathProgress",
+        "PinPosition",
+        "PointOffset",
+        "QuadCorner",
+        "RigVariant",
+        "SetAnimationKey",
+        "SetTransform",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "apps/editor/src/tracking_fixture.rs",
+      "lines": 88,
+      "sha256": "e64dd2aebf8043924030e7cfa945e7c2d2b7f12534130b9a4a8cff2d86208509",
+      "types": [],
+      "functions": [
+        "corners",
+        "frame",
+        "document"
+      ],
+      "widgets": [],
+      "keys": [
+        "Import"
+      ]
+    },
+    {
+      "file": "apps/editor/src/transform.rs",
+      "lines": 658,
+      "sha256": "feb0e6dcfb6a51ef1a8b20cdee6cba0f899f66a6c34f3d5aef145c32fe9f89b1",
+      "types": [
+        "Space",
+        "Pivot",
+        "Snapshot"
+      ],
+      "functions": [
+        "fixture",
+        "snapshot",
+        "close",
+        "world_movement_and_camera_unprojection_survive_mirrored_parent",
+        "setup_rotation_scale_and_custom_pivot_preserve_geometry_and_shear",
+        "animated_rotation_scale_pivot_are_one_undo_and_keep_rest_data",
+        "auto_key_off_and_parent_locks_reject_before_partial_changes",
+        "unchanged_and_cancelled_gestures_leave_no_keys_or_undo_entry",
+        "full_turn_is_preserved_and_world_shear_is_rejected",
+        "group_bounds_follow_visibility_and_bound_artwork_requires_setup",
+        "linear",
+        "vector",
+        "near",
+        "snap",
+        "local_bounds",
+        "visit",
+        "unchanged",
+        "new",
+        "pivot",
+        "world",
+        "edit_reason",
+        "moved",
+        "around",
+        "rotated",
+        "scaled",
+        "key_values",
+        "plan"
+      ],
+      "widgets": [],
+      "keys": [
+        "Batch",
+        "CreateBone",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "SetAnimationKey",
+        "SetSkinBinding",
+        "SetTransform"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/animation_ui.rs",
+      "lines": 728,
+      "sha256": "1aa25a2ff9c92d427be52cfeb407adbd3bb06dd815f21c8244bcff3d365d40d1",
+      "types": [
+        "ExportJob",
+        "ExportEvent",
+        "KeyDrag"
+      ],
+      "functions": [
+        "refresh_pose",
+        "frame_shortcuts",
+        "seek",
+        "animation_timeline",
+        "change_keys",
+        "animation_inspector",
+        "animation_dialogs",
+        "start_export",
+        "poll_export",
+        "uuid_string"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "available_height",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "horizontal",
+        "input",
+        "label",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "ArrowLeft",
+        "ArrowRight",
+        "Batch",
+        "BoneAngle",
+        "EditAnimationKeys",
+        "End",
+        "FillColor",
+        "GroupOpacity",
+        "Home",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerVisible",
+        "PointOffset",
+        "ResizeCanvas",
+        "SetAnimationKey",
+        "SetRotationPath",
+        "SetShot",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/art_ui.rs",
+      "lines": 1307,
+      "sha256": "1d026d9377b4f0a3de443b7a30baa36c6a8fd8c43427b20c55b60f508127b50d",
+      "types": [
+        "DrawMode",
+        "DraftContext",
+        "DrawingUi"
+      ],
+      "functions": [
+        "label",
+        "raster",
+        "default",
+        "load_style",
+        "art_edit",
+        "brush_outline",
+        "new_drawing_cell",
+        "onion_operations",
+        "drawing_panel",
+        "drawing_options",
+        "draw_panel",
+        "create_drawing",
+        "exposure_panel",
+        "style_panel",
+        "composite_panel",
+        "cancel_drawing",
+        "remove_draft_point",
+        "drawing_shortcuts",
+        "drawing_destination",
+        "start_drawing",
+        "drawing_input",
+        "draft_shape",
+        "finish_drawing",
+        "draw_draft"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "available_width",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "heading",
+        "horizontal",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "scope",
+        "selectable_value",
+        "separator",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "Backspace",
+        "Delete",
+        "DeleteStyle",
+        "Draw",
+        "Effect",
+        "Enter",
+        "Escape",
+        "LinkStyle",
+        "NewCell",
+        "NewDrawing",
+        "NewStyle",
+        "SetOutline",
+        "Space",
+        "UpdateStyle"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/assets_audit.rs",
+      "lines": 451,
+      "sha256": "e9f0e97ea5645d86e691571af97707a352aa82257023d7176dc10525b421ca9d",
+      "types": [],
+      "functions": [
+        "run",
+        "fixture",
+        "equal_artwork",
+        "wave_tick",
+        "button",
+        "audit_assets"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "Cue",
+        "Draw",
+        "ImportAudio",
+        "NewControl",
+        "NewGroup"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/audio_browser_ui.rs",
+      "lines": 439,
+      "sha256": "ec735a7a30a4d19945670c245d40919eda57c3a1e51a6057516f997d1706b28a",
+      "types": [],
+      "functions": [
+        "audio_peaks",
+        "audio_waveform_input",
+        "navigate_audio_cue",
+        "audio_browser_panel"
+      ],
+      "widgets": [
+        "add",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "checkbox",
+        "ctx",
+        "horizontal",
+        "horizontal_wrapped",
+        "input",
+        "interact",
+        "label",
+        "make_persistent_id",
+        "painter",
+        "selectable_value",
+        "separator",
+        "text_edit_singleline",
+        "vertical"
+      ],
+      "keys": [
+        "DeleteClip",
+        "UpdateClip",
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/brush_audit.rs",
+      "lines": 737,
+      "sha256": "cfaced44c23a9b09683e78b287e6261361499160c3df584e3712b2de86742143",
+      "types": [],
+      "functions": [
+        "add",
+        "fixture",
+        "tick",
+        "input",
+        "stroke",
+        "reset",
+        "authored_equal",
+        "audit_brush",
+        "translucent_ink_joins_do_not_accumulate_alpha_inside_one_stroke"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "CreateBone",
+        "Draw",
+        "Escape",
+        "SetBonePose",
+        "SetSkinBinding"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/brush_ui.rs",
+      "lines": 180,
+      "sha256": "5556a2c34a6b39afaf79c9ae7e657e36d00e2a368efc79ea5f6f377de5e042b3",
+      "types": [],
+      "functions": [
+        "configure_brush_preview",
+        "read_brush_force",
+        "brush_controls",
+        "draw_ink_preview"
+      ],
+      "widgets": [
+        "add_enabled_ui",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "horizontal_wrapped",
+        "input"
+      ],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/ui/character_audit.rs",
+      "lines": 831,
+      "sha256": "e55e8a7b298c4c68a81e4cae01052b1595b826442e6c81f7e783b0f418bb2b12",
+      "types": [],
+      "functions": [
+        "path",
+        "rect",
+        "caption",
+        "fixture",
+        "recolor",
+        "ui_frame",
+        "pointer",
+        "configure_character",
+        "audit_characters"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "Create",
+        "CreateBone",
+        "Duplicate",
+        "DuplicateSet",
+        "Escape",
+        "Import",
+        "New",
+        "NewControl",
+        "NewGroup",
+        "Register",
+        "Rename",
+        "RenameLayer",
+        "RenameProject",
+        "SetAnimationKey",
+        "SetBonePose",
+        "SetSkinBinding",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/character_ui.rs",
+      "lines": 1110,
+      "sha256": "cab69049f20f82d793c7e3538af34e72a1d9ead4f726cd4fdb4e044e4aaf5f9f",
+      "types": [
+        "CharacterUi",
+        "ActionDraft",
+        "RetargetPreview",
+        "ClipDrag"
+      ],
+      "functions": [
+        "focused_bone_set",
+        "show_character_bone",
+        "action_open",
+        "begin_action",
+        "pause_action",
+        "resume_action",
+        "end_action",
+        "action_edit_guard",
+        "action_draft_controls",
+        "character_export_document",
+        "character_panel",
+        "new_scoped_action",
+        "prepare_retarget_preview",
+        "apply_retarget_preview",
+        "retarget_preview_ui",
+        "retarget_panel",
+        "action_clips_timeline"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_space",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "clip_rect",
+        "collapsing",
+        "ctx",
+        "cursor",
+        "horizontal",
+        "horizontal_wrapped",
+        "image",
+        "input",
+        "interact",
+        "label",
+        "painter",
+        "selectable_value",
+        "separator",
+        "small_button",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "Batch",
+        "BoneAngle",
+        "DeleteSet",
+        "Duplicate",
+        "DuplicateSet",
+        "EditAnimationKeys",
+        "Escape",
+        "Import",
+        "KeyPose",
+        "LayerPosition",
+        "MeshVertex",
+        "New",
+        "Pose",
+        "Register",
+        "Rename",
+        "RenameSet",
+        "Retarget",
+        "SetAnimationKey",
+        "SetControls",
+        "SetRotationPath",
+        "SetShot",
+        "SwitchChild",
+        "TextureMesh"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/color_ui.rs",
+      "lines": 107,
+      "sha256": "6b90ae8da558d60d09a0f3b77d24344de209da4624af182f7437690b8b0b51d7",
+      "types": [],
+      "functions": [
+        "settings",
+        "color_panel"
+      ],
+      "widgets": [
+        "add_space",
+        "available_width",
+        "label",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "SetColorOutput"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/controls_ui.rs",
+      "lines": 1248,
+      "sha256": "1958cccedbac9b59c00ee9b4f98b1095c654af0b13667d302cdd870b458f9f64",
+      "types": [],
+      "functions": [
+        "apply_controls",
+        "new_control",
+        "delete_control",
+        "control_key",
+        "character_controls",
+        "action_controls",
+        "corrective_controls",
+        "mesh_controls",
+        "pin_controls",
+        "ik_controls",
+        "switch_controls",
+        "sculpt_corrective",
+        "control_hit",
+        "drag_control",
+        "draw_controls"
+      ],
+      "widgets": [
+        "available_width",
+        "button",
+        "checkbox",
+        "group",
+        "horizontal_wrapped",
+        "label",
+        "push_id",
+        "selectable_value",
+        "separator",
+        "small_button",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "ActionWeight",
+        "DeleteControl",
+        "IkPosition",
+        "MeshVertex",
+        "NewControl",
+        "PinPosition",
+        "SetAnimationKey",
+        "SetControls",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/delivery_audit.rs",
+      "lines": 370,
+      "sha256": "45bfd79be0b5d30178f841470e265d3a1f3532a1a056b1dbf29abd0f0e228c76",
+      "types": [],
+      "functions": [
+        "drain",
+        "audit_delivery"
+      ],
+      "widgets": [],
+      "keys": [
+        "ImportAudio"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/delivery_ui.rs",
+      "lines": 860,
+      "sha256": "d40f70a039a15f348ae7177362ad14f9547fc84f68f76b56ce11ab9b1e29c6cb",
+      "types": [
+        "DeliveryUi"
+      ],
+      "functions": [
+        "new",
+        "refresh",
+        "update",
+        "select",
+        "start_review",
+        "poll_review",
+        "state_color",
+        "settings_summary",
+        "source_summary",
+        "configure_delivery",
+        "capture_delivery",
+        "add_delivery_snapshot",
+        "delivery_panel",
+        "delivery_queue",
+        "delivery_history",
+        "delivery_details",
+        "start_media_batch",
+        "poll_media",
+        "absolute",
+        "open_output"
+      ],
+      "widgets": [
+        "add",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "checkbox",
+        "ctx",
+        "group",
+        "horizontal_wrapped",
+        "label",
+        "painter",
+        "push_id",
+        "refresh",
+        "selectable_value",
+        "separator",
+        "small_button",
+        "spinner"
+      ],
+      "keys": [
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/design.rs",
+      "lines": 762,
+      "sha256": "9eb7d81c4b74e978eefccbfdbf6cedc30806d976b2f6d1ff980f5fab20037b31",
+      "types": [
+        "Icon"
+      ],
+      "functions": [
+        "apply",
+        "paint_icon",
+        "icon_button",
+        "button",
+        "section",
+        "property",
+        "number",
+        "xy",
+        "frame_range",
+        "slider",
+        "key_button",
+        "summary",
+        "advanced",
+        "hint",
+        "luminance",
+        "text_and_selection_tokens_keep_readable_contrast",
+        "property_rows_fit_compact_width_and_preserve_existing_values",
+        "collapsed_advanced_sections_do_not_run_hidden_fields"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "add_sized",
+        "add_space",
+        "available_width",
+        "ctx",
+        "horizontal",
+        "is_enabled",
+        "label",
+        "max_rect",
+        "painter",
+        "push_id",
+        "spacing_mut",
+        "style"
+      ],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/ui/drawing_audit.rs",
+      "lines": 818,
+      "sha256": "a360957a9f28386f1f30f85960f4a93650e70ba659c8b08a1f709e7ad797aa65",
+      "types": [],
+      "functions": [
+        "tick",
+        "button",
+        "click",
+        "key",
+        "drag_start",
+        "release",
+        "node_named",
+        "geometry",
+        "audit_drawing"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "Backspace",
+        "Delete",
+        "DuplicateLayer",
+        "Enter",
+        "Escape",
+        "LayerPosition",
+        "SetAnimationKey",
+        "SetLocked",
+        "SetTransform"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/effects_audit.rs",
+      "lines": 759,
+      "sha256": "65c3de8bee05ea72527f09d06f2271a53b8b0f93e49f2896afe368f10b631a32",
+      "types": [],
+      "functions": [
+        "draw",
+        "rect",
+        "caption",
+        "filter",
+        "key",
+        "named",
+        "fixture",
+        "ui_frame",
+        "pointer",
+        "click",
+        "configure_effects",
+        "audit_effects"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "Create",
+        "Draw",
+        "DuplicateLayer",
+        "EditAnimationKeys",
+        "Effect",
+        "New",
+        "NewGroup",
+        "Paint",
+        "Remove",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/effects_ui.rs",
+      "lines": 497,
+      "sha256": "973b837d0ccc1d77ac071ffd524e27a249a71a30bacf3e36721847a7ef69ac17",
+      "types": [
+        "EffectsUi"
+      ],
+      "functions": [
+        "effect_command",
+        "effect_parameter_change",
+        "effects_panel",
+        "effect_mask_panel"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "available_width",
+        "checkbox",
+        "collapsing",
+        "ctx",
+        "horizontal",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "push_id",
+        "selectable_label",
+        "selectable_value",
+        "separator",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "Add",
+        "Effect",
+        "Move",
+        "Remove",
+        "Update"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/fbf_audit.rs",
+      "lines": 1063,
+      "sha256": "7228e1b0d3074b49dab09db8beb4e8a27584321bbee969f2a9d0fdacc31e876f",
+      "types": [],
+      "functions": [
+        "draw",
+        "fixture",
+        "sample",
+        "reset",
+        "range",
+        "tick",
+        "pointer",
+        "click",
+        "key",
+        "full_canvas_tick",
+        "configure_fbf",
+        "audit_fbf"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "C",
+        "Create",
+        "DeleteFrames",
+        "Draw",
+        "Escape",
+        "InsertFrames",
+        "N",
+        "New",
+        "NewCell",
+        "NewCells",
+        "NewDrawing",
+        "Paint",
+        "Retime",
+        "Reverse",
+        "SetExposure",
+        "V"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/fill_ui.rs",
+      "lines": 471,
+      "sha256": "fe74957ad665d45c15a6dab9604e5084f313dedeb90dc9da21e831df31d0ce1f",
+      "types": [
+        "VectorFillDraft",
+        "FloodDraft",
+        "FillUi"
+      ],
+      "functions": [
+        "default",
+        "vector_fill_controls",
+        "vector_fill_input",
+        "start_vector_fill",
+        "check_vector_fill",
+        "vector_fill_preview_document",
+        "finish_vector_fill",
+        "bucket_controls",
+        "bucket_input",
+        "start_bucket",
+        "finish_bucket"
+      ],
+      "widgets": [
+        "add_enabled",
+        "add_enabled_ui",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "spinner"
+      ],
+      "keys": [
+        "FillRegion",
+        "Paint",
+        "SetFill",
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/forms_audit.rs",
+      "lines": 617,
+      "sha256": "839ec6d9b04221c9cc2175b5510571afdb0323251489b426a4d7dda3e0b113c3",
+      "types": [
+        "Panel"
+      ],
+      "functions": [
+        "named",
+        "execute",
+        "fixture",
+        "paint",
+        "text_position",
+        "camera_tick",
+        "pointer",
+        "camera_drag",
+        "audit_forms"
+      ],
+      "widgets": [
+        "clone"
+      ],
+      "keys": [
+        "AddDraft",
+        "CameraZoom",
+        "CreateBone",
+        "Import",
+        "ImportAudio",
+        "LayerPosition",
+        "New",
+        "NewControl",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/graph_ui.rs",
+      "lines": 874,
+      "sha256": "a1ceb01ac9f3353348541d0c86d2eb545f79bba78319e4dbb6f91bcbddc775d8",
+      "types": [],
+      "functions": [
+        "graph_editor",
+        "graph_channel",
+        "graph_key_properties",
+        "commit_graph_value",
+        "value_plot",
+        "graph_value_input",
+        "easing_editor",
+        "graph_ease_input"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "allocate_exact_size",
+        "allocate_ui_with_layout",
+        "available_height",
+        "available_width",
+        "button",
+        "horizontal_top",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "painter_at",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "CameraAperture",
+        "CameraDistance",
+        "CameraFocus",
+        "CameraZoom",
+        "EditAnimationKeys",
+        "Effect",
+        "LayerDepth",
+        "LayerScale",
+        "LayerScaleZ"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/layers_audit.rs",
+      "lines": 654,
+      "sha256": "abf01b56a2caf3f2f4e4d329e04e18044feba265e33412a50011649a087c0681",
+      "types": [],
+      "functions": [
+        "fixture",
+        "tick",
+        "click",
+        "drag",
+        "key",
+        "reset",
+        "audit_layers"
+      ],
+      "widgets": [
+        "ctx"
+      ],
+      "keys": [
+        "A",
+        "Backspace",
+        "NewControl",
+        "NewGroup",
+        "ReparentLayer"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/layers_ui.rs",
+      "lines": 596,
+      "sha256": "30db5297f5b2d952943c7e37dd1c6e82820cfdf6eb0067d1dda90450c333c8ab",
+      "types": [
+        "Hit",
+        "LayersUi",
+        "Payload",
+        "DropAt"
+      ],
+      "functions": [
+        "icon_at",
+        "drop_problem",
+        "own_visibility",
+        "sync_layer_selection",
+        "layer_focus",
+        "select_layer_row",
+        "structural_selection",
+        "prepare_layer_action",
+        "move_layer_selection",
+        "delete_layer_selection",
+        "reorder_layer_selection",
+        "duplicate_layer_selection",
+        "layer_visibility_value",
+        "layer_visibility",
+        "layer_shortcuts",
+        "layers",
+        "layer_panel"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "allocate_exact_size",
+        "available_height",
+        "available_width",
+        "button",
+        "clip_rect",
+        "close",
+        "ctx",
+        "horizontal",
+        "input",
+        "interact",
+        "is_enabled",
+        "make_persistent_id",
+        "max_rect",
+        "new_child",
+        "painter",
+        "push_id",
+        "scroll_with_delta",
+        "selectable_value",
+        "separator",
+        "spacing_mut"
+      ],
+      "keys": [
+        "A",
+        "Backspace",
+        "Batch",
+        "Delete",
+        "DuplicateLayer",
+        "Escape",
+        "LayerVisible",
+        "NewGroup",
+        "SetLocked",
+        "SetVisible",
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/media_browser_ui.rs",
+      "lines": 846,
+      "sha256": "9aea32d58198718ebb6f2ddd7a637de16e128a8660f414783c3cfd7cf511e9e2",
+      "types": [
+        "Payload",
+        "Prepared",
+        "BrowserUi"
+      ],
+      "functions": [
+        "prepare",
+        "prepare_cancel",
+        "prepared_artwork",
+        "checker",
+        "waveform",
+        "with_library_error",
+        "is_busy",
+        "poll",
+        "request_thumbnail",
+        "card",
+        "poll_asset_browser",
+        "configure_media_preview",
+        "start_media_preview",
+        "cancel_media_preview",
+        "choose_media_file",
+        "apply_media_preview",
+        "import_review",
+        "asset_browser_panel",
+        "asset_page_controls"
+      ],
+      "widgets": [
+        "add",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "ctx",
+        "horizontal",
+        "horizontal_wrapped",
+        "label",
+        "make_persistent_id",
+        "painter",
+        "selectable_value",
+        "separator",
+        "spinner",
+        "vertical"
+      ],
+      "keys": [
+        "ImportDecodedAudio",
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/media_expansion_audit.rs",
+      "lines": 931,
+      "sha256": "ec8d95d0144ffffd08d0a34c22d5f8d51596c3bc80e642dfa747f0d11a7e26e4",
+      "types": [],
+      "functions": [
+        "named",
+        "rect",
+        "text",
+        "imported",
+        "fixture",
+        "ui_frame",
+        "click",
+        "configure_media_expansion",
+        "audit_media_expansion"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "ApplyLipSync",
+        "Create",
+        "Draw",
+        "Import",
+        "ImportDecodedAudio",
+        "InsertArtwork",
+        "NewControl",
+        "NewGroup",
+        "RenameProject"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/media_expansion_ui.rs",
+      "lines": 896,
+      "sha256": "9e062e96bbc59df419918cf807b0e43269a029dd46f83682d058c7690c713c9f",
+      "types": [
+        "Cancel",
+        "SpeechWorker",
+        "LipReview",
+        "SpeechUi",
+        "RecordingUi",
+        "ExpansionUi"
+      ],
+      "functions": [
+        "drop",
+        "start_recording",
+        "recording_panel",
+        "insert_recording",
+        "begin_phonetic",
+        "rebuild_lip_review",
+        "match_mouth_names",
+        "lip_candidate",
+        "lip_preview_document",
+        "apply_lip_review",
+        "phonetic_panel",
+        "lip_analysis",
+        "lip_mapping",
+        "lip_review_controls",
+        "original_media_panel",
+        "editable_cues"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "checkbox",
+        "collapsing",
+        "ctx",
+        "horizontal",
+        "horizontal_wrapped",
+        "hyperlink_to",
+        "input",
+        "label",
+        "painter",
+        "push_id",
+        "selectable_value",
+        "small_button",
+        "text_edit_singleline",
+        "vertical"
+      ],
+      "keys": [
+        "ApplyLipSync",
+        "Cue",
+        "DeleteCue",
+        "ImportDecodedAudio",
+        "multiline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/media_ui.rs",
+      "lines": 397,
+      "sha256": "204db43194f97563b2fc8c39795846c68f2af55749d4745e77b89be3f17729c3",
+      "types": [
+        "MediaEvent",
+        "MediaWorker",
+        "MediaUi"
+      ],
+      "functions": [
+        "new",
+        "media_edit",
+        "sync_audio",
+        "production_media",
+        "audio_panel",
+        "cues_panel",
+        "artwork_panel",
+        "insert_library",
+        "queue_panel",
+        "import_cues"
+      ],
+      "widgets": [
+        "button",
+        "horizontal_wrapped",
+        "label",
+        "push_id",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "Batch",
+        "Cue",
+        "DeleteCue",
+        "DraftLip",
+        "InsertArtwork"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/motion_ui.rs",
+      "lines": 1021,
+      "sha256": "9ca5e61ee506ee5af3701f4d14852823c091e8012ead7408f5d3b39a1bbc6d24",
+      "types": [
+        "MotionUi"
+      ],
+      "functions": [
+        "new",
+        "entries",
+        "pick",
+        "number",
+        "pair",
+        "angle",
+        "motion_key",
+        "new_motion",
+        "motion_setting",
+        "procedural_motion",
+        "motion_creation",
+        "motion_properties",
+        "motion_hit",
+        "drag_motion",
+        "draw_motion"
+      ],
+      "widgets": [
+        "available_width",
+        "button",
+        "checkbox",
+        "ctx",
+        "horizontal_wrapped",
+        "label",
+        "push_id",
+        "scope",
+        "selectable_value",
+        "separator",
+        "small_button",
+        "strong"
+      ],
+      "keys": [
+        "Bake",
+        "BoilAmount",
+        "CurverPoint",
+        "Delete",
+        "New",
+        "PathProgress",
+        "QuadCorner",
+        "RigVariant",
+        "Set"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/onion_ui.rs",
+      "lines": 326,
+      "sha256": "7fef8a6138d461b1ab13bdce5a236bbdcb4b1e190ceb18accd785b6716d427d5",
+      "types": [
+        "TraceMode",
+        "TraceGesture",
+        "TraceUi"
+      ],
+      "functions": [
+        "onion_controls",
+        "cancel_trace_gesture",
+        "trace_input",
+        "draw_trace_feedback"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "add_space",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "scroll_to_rect",
+        "selectable_value"
+      ],
+      "keys": [
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/points_ui.rs",
+      "lines": 520,
+      "sha256": "02c050ac7ed4221f9598486199b7b03e9bd3cec38c66792a6ce75be64f28fd00",
+      "types": [
+        "Gesture",
+        "PointsUi"
+      ],
+      "functions": [
+        "default",
+        "configure_drawing",
+        "point_reason",
+        "cancel_point_gesture",
+        "point_options",
+        "point_inspector",
+        "point_hit",
+        "point_input",
+        "point_preview_document",
+        "draw_point_feedback"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "allocate_ui_with_layout",
+        "checkbox",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "selectable_value",
+        "spacing"
+      ],
+      "keys": [
+        "MovePoint",
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/raster_audit.rs",
+      "lines": 938,
+      "sha256": "a8f015b6a80a9782827f3f22b4657ee0d2eb01d2866725a1caa88d7ba7404613",
+      "types": [],
+      "functions": [
+        "surface",
+        "paint",
+        "fixture",
+        "reset",
+        "tick",
+        "input",
+        "stroke",
+        "configure_raster_preview",
+        "audit_raster"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "Clear",
+        "Draw",
+        "DuplicateLayer",
+        "Effect",
+        "Escape",
+        "LayerPosition",
+        "New",
+        "NewCell",
+        "NewDrawing",
+        "NewGroup",
+        "Paint",
+        "ReparentLayer",
+        "Set",
+        "SetAnimationKey",
+        "SetExposure"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/raster_ui.rs",
+      "lines": 593,
+      "sha256": "21fda932bf4dae0f21a82e7a584e3d7b7ce4d9e01b26033d84205b6ada09410d",
+      "types": [
+        "RasterDraft",
+        "RasterUi"
+      ],
+      "functions": [
+        "default",
+        "raster_controls",
+        "create_raster_layer",
+        "raster_new_parent",
+        "raster_destination",
+        "start_raster",
+        "raster_input",
+        "finish_raster",
+        "apply_raster_preview",
+        "draw_raster_cursor"
+      ],
+      "widgets": [
+        "add_enabled_ui",
+        "available_width",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "selectable_value"
+      ],
+      "keys": [
+        "Clear",
+        "New",
+        "Paint",
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/rig_audit.rs",
+      "lines": 476,
+      "sha256": "2e47b0bc8b84d34b7db15ce46738a1d1230420a9276585a1b81e13b2426a61c3",
+      "types": [],
+      "functions": [
+        "audit_rigging"
+      ],
+      "widgets": [
+        "allocate_rect",
+        "ctx",
+        "set_max_width"
+      ],
+      "keys": [
+        "Art",
+        "CreateBone",
+        "Draw",
+        "Escape",
+        "RenameProject",
+        "SetBonePose",
+        "SetSkinBinding"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/rig_ui.rs",
+      "lines": 474,
+      "sha256": "16fef2858205afce6427e3a37512c02dbb52a68aced983da37fd74fe55b8a495",
+      "types": [],
+      "functions": [
+        "bones_panel",
+        "rows",
+        "delete_bone",
+        "rig_inspector",
+        "binding_inspector"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "add_space",
+        "allocate_exact_size",
+        "button",
+        "checkbox",
+        "heading",
+        "horizontal",
+        "horizontal_wrapped",
+        "label",
+        "painter",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "DeleteBone",
+        "ReparentBone",
+        "SetBonePose",
+        "SetPointWeights",
+        "SetSkinBinding",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/rig_workflow_ui.rs",
+      "lines": 530,
+      "sha256": "75c13f8b1977a9d3153159cf22a839b1c92e3f879eb1b00c35198a716d825559",
+      "types": [
+        "RiggingUi"
+      ],
+      "functions": [
+        "reset_rigging_for_document",
+        "rig_test_active",
+        "rig_setup_summary",
+        "rig_binding_panel",
+        "sync_binding_choices",
+        "binding_bone_picker",
+        "allowed_bones_editor",
+        "apply_auto_binding",
+        "rig_test_panel",
+        "rig_test_input",
+        "reset_keyed_pose",
+        "assign_point_to_selected_bone",
+        "configure_rig_step"
+      ],
+      "widgets": [
+        "add",
+        "add_space",
+        "available_width",
+        "button",
+        "checkbox",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "SetBonePose",
+        "SetPointWeights",
+        "SetSkinBinding",
+        "Space",
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/scene_ui.rs",
+      "lines": 499,
+      "sha256": "6599b49de106747c7aa3fdda9a74244c067078a1f85336e20b442608471ef9f7",
+      "types": [
+        "SceneUi"
+      ],
+      "functions": [
+        "default",
+        "scene_settings",
+        "scene_key",
+        "scene_panel",
+        "scene_content",
+        "depth_diagram",
+        "camera_input",
+        "draw_camera_selection"
+      ],
+      "widgets": [
+        "add_enabled_ui",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "checkbox",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "painter_at",
+        "scope",
+        "selectable_value",
+        "separator",
+        "strong"
+      ],
+      "keys": [
+        "CameraDistance",
+        "CameraFocus",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "Depth",
+        "LayerDepth",
+        "Set",
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/sheet_ui.rs",
+      "lines": 1054,
+      "sha256": "cd12f1c0ffb653ebd376f153c158e3bbf1100bdd520719629ba56a051da06eb4",
+      "types": [
+        "SheetRange",
+        "SheetGesture",
+        "SheetUi"
+      ],
+      "functions": [
+        "default",
+        "pending_cell_edit",
+        "sync_exposure_destination",
+        "sheet_entry",
+        "sheet_columns",
+        "sheet_range",
+        "open_sheet",
+        "sheet_select",
+        "sheet_edit",
+        "sheet_copy",
+        "sheet_paste",
+        "sheet_repeat",
+        "sheet_clear",
+        "sheet_hold",
+        "sheet_move",
+        "sheet_retime",
+        "sheet_shortcuts",
+        "sheet_actions",
+        "exposure_sheet",
+        "sheet_grid_input",
+        "draw_sheet_cell",
+        "fbf_panel"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "allocate_exact_size",
+        "button",
+        "checkbox",
+        "close",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "menu_button",
+        "painter",
+        "scroll_to_rect",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "A",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight",
+        "ArrowUp",
+        "Backspace",
+        "Batch",
+        "C",
+        "D",
+        "Delete",
+        "DeleteFrames",
+        "Escape",
+        "Fill",
+        "InsertFrames",
+        "MakeDrawing",
+        "Move",
+        "N",
+        "NewCells",
+        "Paste",
+        "Retime",
+        "Reverse",
+        "SetExposure",
+        "Space",
+        "V"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/shell.rs",
+      "lines": 754,
+      "sha256": "02f414762415a0f255a1dadc913c4d934981402c833622176aeb6565f2491aec",
+      "types": [],
+      "functions": [
+        "status_bar",
+        "timeline_header",
+        "toolbar",
+        "workspace_bar",
+        "tool_rail",
+        "choose_tool",
+        "workspace_shortcuts",
+        "canvas_header",
+        "sync_tree_selection",
+        "initialize_tree",
+        "interface_guide",
+        "hierarchy_rows",
+        "matches",
+        "visit",
+        "filtering_reveals_matching_descendants_without_changing_disclosure_state"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "add_sized",
+        "add_space",
+        "allocate_space",
+        "allocate_ui_with_layout",
+        "available_width",
+        "button",
+        "checkbox",
+        "close",
+        "ctx",
+        "end_row",
+        "heading",
+        "horizontal",
+        "horizontal_wrapped",
+        "label",
+        "menu_button",
+        "painter",
+        "picking_seed",
+        "selectable_label",
+        "selectable_value",
+        "separator",
+        "small_button",
+        "vertical_centered",
+        "with_layout"
+      ],
+      "keys": [
+        "A",
+        "B",
+        "G",
+        "NewGroup",
+        "Num1",
+        "Num2",
+        "Num3",
+        "Num4",
+        "Num5",
+        "P",
+        "R",
+        "RenameProject",
+        "S",
+        "V",
+        "W"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/spatial_audit.rs",
+      "lines": 891,
+      "sha256": "13e73baa6ab6771ce343022be3f757827fc2c32dde52fef7a5a771672adc286a",
+      "types": [],
+      "functions": [
+        "edit",
+        "shape",
+        "caption",
+        "named",
+        "key",
+        "fixture",
+        "ui_frame",
+        "pointer",
+        "click",
+        "configure_spatial",
+        "audit_spatial"
+      ],
+      "widgets": [
+        "allocate_response",
+        "available_size"
+      ],
+      "keys": [
+        "Bake",
+        "CameraAperture",
+        "CameraFocus",
+        "Create",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "Enable3D",
+        "Escape",
+        "Geometry",
+        "LayerPitch",
+        "LayerYaw",
+        "NewGroup",
+        "Pose3D",
+        "Set",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/spatial_ui.rs",
+      "lines": 727,
+      "sha256": "d4828267f6485556f33d19524bd118df5a051b8ed3af764ae1af0220d906f66f",
+      "types": [],
+      "functions": [
+        "spatial_panel",
+        "geometry_panel",
+        "geometry_material",
+        "geometry_thumbnail",
+        "focus_panel",
+        "tilt_widget"
+      ],
+      "widgets": [
+        "add_enabled",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "checkbox",
+        "color_edit_button_rgb",
+        "ctx",
+        "horizontal_wrapped",
+        "image",
+        "input",
+        "label",
+        "painter_at",
+        "selectable_label",
+        "selectable_value",
+        "separator",
+        "strong",
+        "vertical"
+      ],
+      "keys": [
+        "CameraAperture",
+        "CameraFocus",
+        "Enable3D",
+        "Escape",
+        "Geometry",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerPosition",
+        "LayerScaleZ",
+        "LayerYaw",
+        "Pose3D",
+        "SetTransform"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/tabs_ui.rs",
+      "lines": 420,
+      "sha256": "e66d2b0fb8f1a9d1fe6f0c11db803d57ee46bdde0c6914163d362b5d5ce8caf0",
+      "types": [
+        "ProjectTab"
+      ],
+      "functions": [
+        "stash_tab",
+        "restore_tab",
+        "reset_tab_tools",
+        "activate_tab",
+        "open_import_snapshot",
+        "open_tab_path",
+        "install_tab",
+        "open_intent_tab",
+        "close_current_tab",
+        "audit_tabs",
+        "project_tabs"
+      ],
+      "widgets": [
+        "cancel_seed",
+        "ctx",
+        "horizontal"
+      ],
+      "keys": [
+        "RenameProject"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/text_audit.rs",
+      "lines": 795,
+      "sha256": "8d83aa60386966cd86bff68c94a51e50aac1b2455d1c5abf878c09143461f923",
+      "types": [],
+      "functions": [
+        "add_text",
+        "fixture",
+        "reset",
+        "tick",
+        "click",
+        "key",
+        "image",
+        "configure_text_preview",
+        "audit_text"
+      ],
+      "widgets": [
+        "allocate_rect",
+        "set_max_width"
+      ],
+      "keys": [
+        "Backspace",
+        "ConvertToOutlines",
+        "Create",
+        "DuplicateLayer",
+        "Enter",
+        "Escape",
+        "LayerPosition",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/text_ui.rs",
+      "lines": 720,
+      "sha256": "f847179950cddb2fc1280c4fd67d3a1347ea6b50c8ccec64de68693d71a631a3",
+      "types": [
+        "TextDraft",
+        "TextUi"
+      ],
+      "functions": [
+        "cancel_text_composition",
+        "text_summary",
+        "begin_text_edit",
+        "start_text",
+        "reshape_text",
+        "text_draft_edit",
+        "text_preview_document",
+        "finish_text",
+        "text_input",
+        "draw_text_feedback",
+        "text_panel"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "available_width",
+        "button",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "memory_mut",
+        "selectable_value",
+        "separator",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "ConvertToOutlines",
+        "Create",
+        "Escape",
+        "Update",
+        "multiline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/texture_mesh_audit.rs",
+      "lines": 1417,
+      "sha256": "592d7183365a39e2d99cac04b4b232081478a1c516815f940262e875f40d1ca8",
+      "types": [],
+      "functions": [
+        "caption",
+        "fixture",
+        "unkeyed",
+        "reset",
+        "frame",
+        "tick",
+        "pointer",
+        "click",
+        "key",
+        "pixel_image",
+        "vertex_screen",
+        "full_tick",
+        "full_pointer",
+        "configure_raster_mesh",
+        "audit_raster_mesh"
+      ],
+      "widgets": [
+        "allocate_rect",
+        "painter",
+        "set_max_width"
+      ],
+      "keys": [
+        "AutoWeights",
+        "BoneAngle",
+        "CameraPosition",
+        "CameraRoll",
+        "Create",
+        "CreateBone",
+        "Escape",
+        "LayerPosition",
+        "MeshVertex",
+        "New",
+        "NewControl",
+        "Paint",
+        "PinPosition",
+        "Pose",
+        "SetAnimationKey",
+        "Space",
+        "Weights"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/texture_mesh_ui.rs",
+      "lines": 1272,
+      "sha256": "8ff3ead1e31c09413a8939665fca4a1a206f7c5ed5de9d951cf4990576081d2f",
+      "types": [
+        "MeshMode",
+        "MeshGesture",
+        "TextureMeshUi"
+      ],
+      "functions": [
+        "default",
+        "raw_offset",
+        "solve_offset",
+        "raster_mesh_owner",
+        "raster_mesh_active",
+        "open_raster_mesh",
+        "cancel_mesh_gesture",
+        "mesh_command",
+        "raster_mesh_panel",
+        "raster_mesh_shortcuts",
+        "raster_mesh_input",
+        "draw_raster_mesh"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "button",
+        "checkbox",
+        "ctx",
+        "cursor",
+        "horizontal_wrapped",
+        "input",
+        "min_rect",
+        "scroll_to_rect"
+      ],
+      "keys": [
+        "A",
+        "AutoWeights",
+        "Backspace",
+        "Create",
+        "Delete",
+        "DeleteControl",
+        "Escape",
+        "Flip",
+        "Insert",
+        "MeshVertex",
+        "NewControl",
+        "PinPosition",
+        "Pose",
+        "RemoveVertex",
+        "SetAnimationKey",
+        "SetControls",
+        "Source",
+        "Space",
+        "Weights",
+        "Z"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/timeline_audit.rs",
+      "lines": 731,
+      "sha256": "ec1fc1c83adbc28aa99dcaab1eae2b4b71b77cce604eeb889580b19e1429b3a1",
+      "types": [
+        "Surface",
+        "Finish",
+        "Gesture"
+      ],
+      "functions": [
+        "tick",
+        "click",
+        "drag",
+        "reset",
+        "audit_timeline"
+      ],
+      "widgets": [
+        "allocate_rect",
+        "ctx"
+      ],
+      "keys": [
+        "A",
+        "BoneAngle",
+        "CameraZoom",
+        "Delete",
+        "Escape",
+        "LayerPosition",
+        "LayerRotation"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/timeline_ui.rs",
+      "lines": 943,
+      "sha256": "efc993e62c73f8e7c08198d8ca3b13a9775decc7807cdf5fd3f934032ef81993",
+      "types": [
+        "GraphMode",
+        "GraphPlot",
+        "ValueDrag",
+        "EaseDrag",
+        "Marquee",
+        "TimelineUi",
+        "KeyHit"
+      ],
+      "functions": [
+        "configure_timeline",
+        "timeline_groups",
+        "timeline_view",
+        "clear_timeline_gestures",
+        "cancel_timeline_gesture",
+        "activate_timeline_track",
+        "insert_timeline_key",
+        "visible_key_ids",
+        "timeline_shortcuts",
+        "timeline_actions",
+        "timeline_ruler",
+        "timeline_channel_button",
+        "grouped_keyframes",
+        "timeline_key_input"
+      ],
+      "widgets": [
+        "add",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "clip_rect",
+        "close",
+        "horizontal_wrapped",
+        "input",
+        "interact",
+        "label",
+        "menu_button",
+        "painter",
+        "painter_at",
+        "put",
+        "scope_id",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "A",
+        "ArrowLeft",
+        "ArrowRight",
+        "Backspace",
+        "BoneAngle",
+        "Delete",
+        "Escape",
+        "SetAnimationKey",
+        "singleline"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/topology_audit.rs",
+      "lines": 1088,
+      "sha256": "fc3d4b611bb994a93f8017aea54459b5eae6b615be917129eecab03013c70a40",
+      "types": [],
+      "functions": [
+        "shape",
+        "fixture",
+        "reset",
+        "tick",
+        "pointer",
+        "click",
+        "key",
+        "drain",
+        "raster",
+        "configure_fill_preview",
+        "audit_topology"
+      ],
+      "widgets": [
+        "allocate_rect"
+      ],
+      "keys": [
+        "Backspace",
+        "Delete",
+        "DuplicateLayer",
+        "Escape",
+        "New",
+        "NewControl",
+        "Paint",
+        "PointOffset",
+        "SetAnimationKey",
+        "SetLocked"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/topology_ui.rs",
+      "lines": 432,
+      "sha256": "96e151fbc964061ac610c1ec72539930401516b774eb09c2516e725de73de088",
+      "types": [
+        "TopologyUi"
+      ],
+      "functions": [
+        "default",
+        "topology_edge_hit",
+        "select_topology_contour",
+        "delete_topology_point",
+        "apply_topology",
+        "topology_inspector",
+        "draw_topology_feedback"
+      ],
+      "widgets": [
+        "button",
+        "checkbox",
+        "horizontal_wrapped",
+        "selectable_value"
+      ],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/ui/tracking_audit.rs",
+      "lines": 939,
+      "sha256": "0a84db1c07d263d5ef1f5bf993bc4ce54da024e762701eb23a59c48270151dfe",
+      "types": [],
+      "functions": [
+        "edit",
+        "shape",
+        "caption",
+        "encode",
+        "options",
+        "ui_frame",
+        "click",
+        "named",
+        "max_error",
+        "configure_tracking_expansion",
+        "audit_tracking_expansion"
+      ],
+      "widgets": [
+        "allocate_response",
+        "available_size"
+      ],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "CameraRoll",
+        "CameraZoom",
+        "Create",
+        "Draw",
+        "Import",
+        "LayerDepth",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "NewGroup",
+        "QuadCorner",
+        "RenameProject",
+        "Set",
+        "SetAnimationKey",
+        "SetTransform",
+        "UpdateDraft",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/tracking_ui.rs",
+      "lines": 1389,
+      "sha256": "13b6bdbfe2b935232a7793aaa3fc3da4e9d6b643a108f1277ae0605a0f7bb4a6",
+      "types": [
+        "TrackingUi",
+        "VideoResult",
+        "VideoEvent",
+        "VideoWorker"
+      ],
+      "functions": [
+        "picking_seed",
+        "cancel_seed",
+        "new",
+        "drop",
+        "tracking_candidate",
+        "tracking_preview_document",
+        "tracking_edit",
+        "tracking_drag",
+        "set_video_selection",
+        "set_draft_selection",
+        "tracking_panel",
+        "reference_panel",
+        "track_review_panel",
+        "tracking_review_actions",
+        "confidence_plot",
+        "start_video_import",
+        "start_tracking_analysis",
+        "poll_tracking",
+        "tracking_input",
+        "draw_tracking",
+        "review_color"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled",
+        "add_enabled_ui",
+        "allocate_exact_size",
+        "available_width",
+        "button",
+        "cancel_seed",
+        "checkbox",
+        "colored_label",
+        "ctx",
+        "horizontal_wrapped",
+        "label",
+        "painter_at",
+        "picking_seed",
+        "push_id",
+        "scope",
+        "selectable_label",
+        "selectable_value",
+        "separator"
+      ],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "DeleteDraft",
+        "DeleteLayer",
+        "Import",
+        "UpdateDraft",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/transform_ui.rs",
+      "lines": 1143,
+      "sha256": "6c526eef673158892de0d1f11bc55b577093aa9087362861bb728918f914730b",
+      "types": [
+        "Handle",
+        "Gesture",
+        "TransformUi"
+      ],
+      "functions": [
+        "default",
+        "is_transform",
+        "corners",
+        "frame_basis",
+        "frame_bounds",
+        "audit_transforms",
+        "finish_transform",
+        "reset_transform_selection",
+        "transform_preview",
+        "apply_transform",
+        "numeric_transform",
+        "transform_properties",
+        "choose_transform_tool",
+        "transform_handles",
+        "transform_input",
+        "draw_layer_selection"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "allocate_rect",
+        "checkbox",
+        "ctx",
+        "horizontal",
+        "horizontal_wrapped",
+        "input",
+        "label",
+        "push_id",
+        "selectable_value",
+        "separator",
+        "set_max_width"
+      ],
+      "keys": [
+        "Batch",
+        "Escape",
+        "SetAnimationKey",
+        "Space"
+      ]
+    },
+    {
+      "file": "apps/editor/src/ui/workspace.rs",
+      "lines": 546,
+      "sha256": "a41fa974bd22738685600c2feab605224a03624c4a37a0878dc92f442708abb6",
+      "types": [
+        "Workspace",
+        "Page",
+        "Preferences",
+        "WorkspaceUi"
+      ],
+      "functions": [
+        "label",
+        "icon",
+        "pages",
+        "hint",
+        "default",
+        "valid",
+        "path",
+        "load",
+        "load_at",
+        "save",
+        "save_at",
+        "new",
+        "drop",
+        "audit_workspaces",
+        "workspace_flags",
+        "navigate",
+        "inspector_dock",
+        "preferences_roundtrip_and_failed_replace_leave_existing_data_intact",
+        "every_workspace_has_a_valid_default_and_rejects_cross_workflow_pages",
+        "malformed_and_future_preferences_cannot_break_layout"
+      ],
+      "widgets": [
+        "allocate_space",
+        "available_width",
+        "cancel_seed",
+        "horizontal",
+        "horizontal_wrapped",
+        "label",
+        "painter",
+        "push_id",
+        "separator"
+      ],
+      "keys": []
+    },
+    {
+      "file": "apps/editor/src/ui.rs",
+      "lines": 2462,
+      "sha256": "326e9a291412ab66a6491c7292c9804433369ec0be7311ac0e96b314213ff80e",
+      "types": [
+        "Backend",
+        "Drag",
+        "Tool",
+        "Intent",
+        "SaveJob",
+        "LaunchOptions",
+        "Lab"
+      ],
+      "functions": [
+        "configure_canvas",
+        "new",
+        "reset_launch_capture_clock",
+        "edit",
+        "begin",
+        "finish_job",
+        "save",
+        "request",
+        "perform",
+        "open_dialog",
+        "undo",
+        "key",
+        "export",
+        "export_frame_to",
+        "autosave",
+        "shortcuts",
+        "timeline",
+        "text_edit",
+        "properties",
+        "control_change",
+        "duplicate_selected",
+        "canvas",
+        "dialogs",
+        "ui",
+        "safe_filename",
+        "read_document"
+      ],
+      "widgets": [
+        "add",
+        "add_enabled_ui",
+        "allocate_rect",
+        "available_rect_before_wrap",
+        "button",
+        "cancel_seed",
+        "checkbox",
+        "color_edit_button_rgba_unmultiplied",
+        "ctx",
+        "group",
+        "horizontal",
+        "input",
+        "label",
+        "painter_at",
+        "selectable_value",
+        "separator",
+        "set_style",
+        "text_edit_singleline"
+      ],
+      "keys": [
+        "AddRoot",
+        "Backspace",
+        "BoneAngle",
+        "CreateBone",
+        "Delete",
+        "DeleteLayer",
+        "Escape",
+        "F",
+        "FillColor",
+        "GroupOpacity",
+        "IkPosition",
+        "K",
+        "KeyPose",
+        "LayerVisible",
+        "MeshVertex",
+        "N",
+        "O",
+        "RenameLayer",
+        "ReparentLayer",
+        "S",
+        "SetAnimationKey",
+        "SetBonePose",
+        "SetFill",
+        "SetLocked",
+        "SetOpacity",
+        "SetVisible",
+        "Space",
+        "UpdateBone",
+        "Z"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify.rs",
+      "lines": 361,
+      "sha256": "c649e9c21361f10d2de59c4e56375649ea68c9d18df24b5250199939183aee95",
+      "types": [],
+      "functions": [
+        "comparison",
+        "timing",
+        "run",
+        "screenshot",
+        "foundation_workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "DeleteLayer",
+        "DuplicateLayer",
+        "MovePoint",
+        "NewGroup",
+        "ReparentLayer",
+        "SetTransform",
+        "SetVisible"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_animation.rs",
+      "lines": 261,
+      "sha256": "a1909b1b92ae8c942400fd0521fef290812db168096a847c4b30cedd06d33d04",
+      "types": [],
+      "functions": [
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "EditAnimationKeys",
+        "FillColor",
+        "GroupOpacity",
+        "KeyPose",
+        "LayerPosition",
+        "LayerVisible",
+        "SetAnimationKey",
+        "SetShot"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_color.rs",
+      "lines": 334,
+      "sha256": "c6fd36091fb842bdb5ebe046e6b9383746544fe54b7559cc49f6eab91035a560",
+      "types": [],
+      "functions": [
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "SetColorOutput"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_controls.rs",
+      "lines": 437,
+      "sha256": "97267d286de35a00b6e723baf8cd7990731860e9b7cc0578c373480044d715df",
+      "types": [],
+      "functions": [
+        "key",
+        "source_id",
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "BoneAngle",
+        "CreateBone",
+        "DeleteControl",
+        "DuplicateLayer",
+        "EditAnimationKeys",
+        "IkPosition",
+        "MeshVertex",
+        "MovePoint",
+        "NewControl",
+        "NewGroup",
+        "PinPosition",
+        "RenameLayer",
+        "ReparentLayer",
+        "SetAnimationKey",
+        "SetControls",
+        "SetSkinBinding",
+        "SwitchChild",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_drawing.rs",
+      "lines": 425,
+      "sha256": "e88c8ba40ca296c5eaea7bed05fd8e119c27ca6b8b5ed4a632bc9b00c3cc20c7",
+      "types": [],
+      "functions": [
+        "edit",
+        "group",
+        "draw",
+        "ink",
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "Draw",
+        "Effect",
+        "LayerPosition",
+        "NewCell",
+        "NewDrawing",
+        "NewGroup",
+        "NewStyle",
+        "SetAnimationKey",
+        "SetExposure",
+        "UpdateStyle"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_media.rs",
+      "lines": 276,
+      "sha256": "6092769e45f055f79ae3b276e6ef97bcd87a213c325a98f9464dfb99d1593086",
+      "types": [],
+      "functions": [
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "DeleteClip",
+        "DraftLip",
+        "ImportAudio",
+        "InsertArtwork",
+        "UpdateClip"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_motion.rs",
+      "lines": 584,
+      "sha256": "6c7c63d8ae72f463f0e6b34a7f42cf0e861f9c8850650ce358c0a28c72bd3ed5",
+      "types": [],
+      "functions": [
+        "run",
+        "draw",
+        "group",
+        "new",
+        "key",
+        "bone",
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "Bake",
+        "BoneAngle",
+        "CreateBone",
+        "CurverPoint",
+        "Draw",
+        "New",
+        "NewGroup",
+        "PathProgress",
+        "QuadCorner",
+        "RigVariant",
+        "Set",
+        "SetAnimationKey",
+        "SetSkinBinding",
+        "SetTransform",
+        "SetVisible"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_rig.rs",
+      "lines": 329,
+      "sha256": "41f8ba565dc9f3cb3ab3a79fdfaf8ba519a3b4798ca0bc9a31e5d5fc8fa2406b",
+      "types": [],
+      "functions": [
+        "workflow",
+        "workload"
+      ],
+      "widgets": [],
+      "keys": [
+        "CreateBone",
+        "DeleteBone",
+        "SetBoneKey",
+        "SetBonePose",
+        "SetPointWeights",
+        "SetSkinBinding",
+        "SetVisible",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_scene.rs",
+      "lines": 385,
+      "sha256": "16408ff72e5dd7fee91a657057db02782d2bb28e47bb07c3baec39c022c2fb0a",
+      "types": [],
+      "functions": [
+        "edit",
+        "group",
+        "draw",
+        "key",
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraDistance",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "Draw",
+        "LayerDepth",
+        "NewGroup",
+        "ReparentLayer",
+        "Set",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_tracking.rs",
+      "lines": 551,
+      "sha256": "0e8e559f61093c344a6eb962123bbe486186ff345e3f5844e4ce0cc317911dce",
+      "types": [],
+      "functions": [
+        "edit",
+        "truth",
+        "original_frame",
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "Draw",
+        "Import",
+        "LayerVisible",
+        "New",
+        "NewGroup",
+        "Set",
+        "SetAnimationKey",
+        "SetTransform",
+        "SetVisible",
+        "UpdateDraft",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "apps/editor/src/verify_transforms.rs",
+      "lines": 132,
+      "sha256": "21fc939b35c7a2080e30ad3ac3f372f57dbbe0e1669774c2f79541028d53d445",
+      "types": [],
+      "functions": [
+        "workflow"
+      ],
+      "widgets": [],
+      "keys": [
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "apps/editor/src/video_io.rs",
+      "lines": 605,
+      "sha256": "f3525d8debad72e6169996b649d3917916e7e2597f50179fb2e4e7f66713b938",
+      "types": [
+        "ImportVideoOptions",
+        "Temp",
+        "Child",
+        "AnalyzeOptions",
+        "Gray"
+      ],
+      "functions": [
+        "for_document",
+        "validate",
+        "drop",
+        "drop",
+        "decode",
+        "gray",
+        "template",
+        "locate",
+        "analyze",
+        "write_csv",
+        "image",
+        "doc",
+        "fixed_template_tracks_both_directions_with_pending_review_and_no_source_mutation",
+        "occluded_frame_has_low_score_and_does_not_prevent_recovery",
+        "flat_seed_excessive_search_and_cancellation_fail_before_authored_changes",
+        "import_limits_cover_rates_ranges_and_decoded_size"
+      ],
+      "widgets": [],
+      "keys": [
+        "Import"
+      ]
+    },
+    {
+      "file": "crates/project-io/src/legacy.rs",
+      "lines": 276,
+      "sha256": "3919fed7da7c076f4eebfa6dffcaf603057b9f660de95fa6fb543d34a63a0921",
+      "types": [
+        "V1Document",
+        "V1Node",
+        "V1Content"
+      ],
+      "functions": [
+        "migrate_json",
+        "highest",
+        "convert",
+        "upgrade_document"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraAperture",
+        "CameraFocus",
+        "LayerPitch",
+        "LayerScaleZ",
+        "LayerYaw"
+      ]
+    },
+    {
+      "file": "crates/project-io/src/lib.rs",
+      "lines": 7,
+      "sha256": "89be8b96baf1bfab046c548367781815915d1334c9d91f2464669031bd13d397",
+      "types": [],
+      "functions": [],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/project-io/src/package.rs",
+      "lines": 521,
+      "sha256": "03e948acb8b3cb486ed11d880442b36cca7f408c2d79e24fd3164155db7aaa0c",
+      "types": [
+        "RecoveryMetadata",
+        "Blob",
+        "Manifest",
+        "LoadedProject",
+        "Cleanup"
+      ],
+      "functions": [
+        "save",
+        "fingerprint",
+        "save_with_recovery",
+        "atomic_write",
+        "drop",
+        "write_archive",
+        "read_entry",
+        "verify_blob",
+        "load"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/project-io/src/recovery.rs",
+      "lines": 227,
+      "sha256": "f91655f273ce3db2b20f5d635e5c47b7f3781d68422cc04587fdc528dd990d65",
+      "types": [
+        "RecoveryStore",
+        "RecoveryWriter",
+        "RecoveryCandidate",
+        "RecoveryScan"
+      ],
+      "functions": [
+        "new",
+        "writer",
+        "checkpoint",
+        "clear",
+        "scan",
+        "session_active",
+        "discard",
+        "drop",
+        "paths_for",
+        "checkpoint",
+        "clear",
+        "remove_if_present",
+        "default_recovery_directory"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/project-io/src/tests.rs",
+      "lines": 2360,
+      "sha256": "5d5dcc99586fffb33351ec197959991635fd046bde64f18973b8813bb2949c5f",
+      "types": [
+        "Temp"
+      ],
+      "functions": [
+        "frame_by_frame_timing_and_independent_text_raster_cells_roundtrip_and_recover",
+        "frozen_schema13_preserves_topology_and_raster_while_adding_empty_text_inventory",
+        "editable_text_cache_roundtrips_and_recovers_without_local_fonts_or_font_blobs",
+        "painted_document",
+        "raster_tiles_roundtrip_deduplicate_recover_and_reject_tampering",
+        "raster_inventory_inline_payload_and_oversized_canvases_are_rejected",
+        "frozen_schema12_migrates_without_touching_source_or_vector_identities",
+        "new",
+        "drop",
+        "document",
+        "package_round_trip_keeps_exact_ids_geometry_source_and_deduplicated_assets",
+        "migration_loads_m0_json_without_modifying_original",
+        "schema11_migrates_without_source_changes_and_scale_keys_round_trip",
+        "rewrite",
+        "modified_asset_is_rejected_even_with_valid_zip_crc",
+        "future_versions_and_unsafe_extra_entries_are_rejected",
+        "interrupted_save_keeps_previous_project_and_cleans_its_temporary_file",
+        "deleting_images_and_undo_restore_the_required_asset",
+        "active_sessions_are_not_offered_as_crash_recovery",
+        "corrupt_latest_checkpoint_falls_back_to_previous_valid_generation",
+        "two_windows_do_not_clear_each_others_recovery_and_original_is_untouched",
+        "authored_bones_weights_keys_and_recovery_round_trip",
+        "m1_package_migrates_geometry_and_spatial_weights_without_touching_original",
+        "dangling_bone_and_point_bindings_in_packages_are_rejected",
+        "m2_pose_tracks_migrate_to_typed_channels_with_identical_samples",
+        "typed_animation_channels_and_shot_survive_package_and_recovery",
+        "m3_project_migrates_without_changing_tracks_samples_or_source",
+        "action_library_cage_pin_and_curve_keys_round_trip_and_recover",
+        "malformed_mesh_and_missing_action_references_are_rejected_on_load",
+        "schema_five_fixture_migrates_without_changing_controls_or_source",
+        "drawings_styles_masks_and_exposure_ids_survive_package_and_recovery",
+        "schema_six_fixture_upgrades_artwork_without_touching_original",
+        "audio_is_deduplicated_checksummed_and_recovered_with_clip_ids",
+        "schema_seven_media_fixture_migrates_without_changing_source_or_audio",
+        "motion_controls_keys_and_seeds_roundtrip_and_recover",
+        "schema_eight_motion_fixture_migrates_to_disabled_camera_without_touching_source",
+        "scene_camera_depth_keys_roundtrip_recover_and_reject_missing_plane",
+        "schema_nine_camera_migrates_with_empty_video_tracking_without_touching_original",
+        "all_reference_frames_review_corrections_and_baked_keys_survive_package_and_recovery",
+        "frozen_schema10_migrates_to_legacy_output_without_changing_tracking_or_source",
+        "color_output_defaults_persist_with_media_and_recovery",
+        "frozen_schema11_keeps_colors_tracking_and_original_bytes",
+        "frozen_schema14_migrates_text_raster_exposures_without_touching_source",
+        "raster_mesh_uv_weights_pose_and_pixels_roundtrip_and_recover",
+        "schema15_character_migration_preserves_raster_and_source_bytes",
+        "complete_character_sets_actions_and_recovery_roundtrip_without_identity_loss",
+        "schema16_migrates_characters_without_changing_the_original",
+        "animated_filter_stacks_and_luminance_masks_roundtrip_and_recover",
+        "md1_document",
+        "schema17_effect_fixture_migrates_without_mutating_source_bytes",
+        "original_media_and_phonetic_labels_roundtrip_recover_and_reject_mislabeled_schema",
+        "original_inventory_paths_and_hashes_are_checked_independently_of_zip_crc",
+        "tr1_document",
+        "schema18_frozen_dialogue_migrates_with_exact_media_and_without_changing_input",
+        "tracking_transform_review_roundtrips_and_recovers_without_external_footage",
+        "old_schema_cannot_smuggle_transform_payload_and_unknown_transform_versions_reject",
+        "sc1_document",
+        "frozen_schema19_surface_studio_migrates_without_changing_tracking_or_source",
+        "geometry_pose_focus_originals_and_key_identities_roundtrip_and_recover",
+        "mislabeled_old_spatial_payload_and_unknown_scene_version_are_rejected"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "AddDraft",
+        "AutoWeights",
+        "Bake",
+        "Batch",
+        "CameraAperture",
+        "CameraFocus",
+        "Create",
+        "CreateBone",
+        "Cue",
+        "CurverPoint",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "DuplicateSet",
+        "Effect",
+        "Geometry",
+        "Import",
+        "ImportAudio",
+        "ImportDecodedAudio",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerPosition",
+        "LayerScale",
+        "LayerYaw",
+        "New",
+        "NewCell",
+        "NewCells",
+        "NewControl",
+        "NewDrawing",
+        "NewGroup",
+        "NewStyle",
+        "Paint",
+        "Pose",
+        "Register",
+        "Set",
+        "SetAnimationKey",
+        "SetBoneKey",
+        "SetBonePose",
+        "SetControls",
+        "SetShot",
+        "SetSkinBinding"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/advanced/deform.rs",
+      "lines": 259,
+      "sha256": "13e4f65cac412e197140f49957dafdcc22112422b97083b9d428fffaade0d710",
+      "types": [],
+      "functions": [
+        "area",
+        "validate_triangles",
+        "has_motion",
+        "warp",
+        "base",
+        "geometry",
+        "matrices",
+        "post_point",
+        "has_post_deformation",
+        "post_path",
+        "vector_path",
+        "outline_path",
+        "control_point",
+        "stroke_path"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/advanced/evaluate.rs",
+      "lines": 311,
+      "sha256": "aaef3ff20997ae76a0376d8d46635d4c89068eccef90b0d33e920145fa496417",
+      "types": [],
+      "functions": [
+        "add_value",
+        "sample_channel_values",
+        "evaluate_character"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "BoneAngle",
+        "FillColor",
+        "GroupOpacity",
+        "IkPosition",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerVisible",
+        "MeshVertex",
+        "PinPosition",
+        "PointOffset",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/advanced/ik.rs",
+      "lines": 236,
+      "sha256": "107fcd07cd9a58765d235ba31202931bb9fe88de7530dabfa7c31ca30e329b96",
+      "types": [
+        "ChainSolution",
+        "ChainSettings"
+      ],
+      "functions": [
+        "chain",
+        "frames_with_lengths",
+        "get",
+        "solve_chain",
+        "solve_chain_with"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/advanced/mod.rs",
+      "lines": 454,
+      "sha256": "ea5d568cf1763a65c39e340943141d45382da1c84dabc0129fa1cf20cd41a44b",
+      "types": [
+        "CurveEase",
+        "Action",
+        "ActionBlend",
+        "ActionClip",
+        "Corrective",
+        "MeshVertex",
+        "Mesh",
+        "Pin",
+        "IkTarget",
+        "SwitchGroup",
+        "CharacterControls"
+      ],
+      "functions": [
+        "default",
+        "validate",
+        "sample",
+        "weight",
+        "is_empty",
+        "validate",
+        "prune",
+        "node_geometry",
+        "valid_xy"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/animation.rs",
+      "lines": 856,
+      "sha256": "6935cc2a4121e41a5e199b9b330a3becb4b2ffe50717ea4e6675b5faf11a5351",
+      "types": [
+        "FrameTime",
+        "Shot",
+        "Channel",
+        "AnimValue",
+        "Interpolation",
+        "RotationPath",
+        "Keyframe",
+        "Track",
+        "Animation",
+        "EvaluatedFrame",
+        "KeyOperation"
+      ],
+      "functions": [
+        "frame",
+        "new",
+        "as_f64",
+        "offset",
+        "default",
+        "validate",
+        "count",
+        "fps",
+        "playback_frame",
+        "node",
+        "remap_node",
+        "vector_limits",
+        "is_discrete",
+        "label",
+        "label",
+        "sample",
+        "sample_local",
+        "segment",
+        "interpolate_channel",
+        "scalar_limits",
+        "interpolate_value",
+        "validate_track",
+        "track",
+        "validate",
+        "valid_value",
+        "scene_motion",
+        "scene_skin_matrices",
+        "base_value",
+        "evaluate_frame",
+        "validate_animation_value",
+        "channel_is_valid",
+        "promote_pose_keys"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "BoilAmount",
+        "BoneAngle",
+        "CameraAperture",
+        "CameraDistance",
+        "CameraFocus",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "CurverPoint",
+        "Effect",
+        "FillColor",
+        "GroupOpacity",
+        "IkPosition",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerScaleZ",
+        "LayerVisible",
+        "LayerYaw",
+        "MeshVertex",
+        "PathProgress",
+        "PinPosition",
+        "PointOffset",
+        "QuadCorner",
+        "RigVariant",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/brush.rs",
+      "lines": 218,
+      "sha256": "64fc628f5c2e9bfbc8f73e0845aade7d5d24b3bef6bac17f4dc40462530c5bce",
+      "types": [
+        "InkSample",
+        "InkStyle"
+      ],
+      "functions": [
+        "default",
+        "validate",
+        "radius",
+        "circle",
+        "ink_curve",
+        "pressure_taper_and_round_caps_have_measurable_geometry",
+        "dots_stationary_pressure_and_invalid_samples_are_bounded"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/characters.rs",
+      "lines": 412,
+      "sha256": "8a4eb1ebe13c59d97045db46107138282381b0116cc10c8012d6362725b75284",
+      "types": [
+        "BoneSet",
+        "CharacterRig",
+        "Characters"
+      ],
+      "functions": [
+        "bone_owner",
+        "node_owner",
+        "set",
+        "validate",
+        "setup",
+        "binding_bones",
+        "channel_nodes",
+        "channel_in_set",
+        "character_matrix",
+        "bone_visible",
+        "node_view",
+        "node_set_visible",
+        "bone_view",
+        "pin_delta",
+        "action_document",
+        "action_update"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoilAmount",
+        "BoneAngle",
+        "CurverPoint",
+        "Effect",
+        "IkPosition",
+        "MeshVertex",
+        "PathProgress",
+        "PinPosition",
+        "QuadCorner",
+        "RigVariant",
+        "SwitchChild",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/color.rs",
+      "lines": 42,
+      "sha256": "ce8d8b237fa2df22d4e3e17ae0417e6f892c5b1820bff366ab9dab8d4cc81c56",
+      "types": [
+        "OutputProfile",
+        "ImageFormat",
+        "ColorOutput"
+      ],
+      "functions": [
+        "label",
+        "extension",
+        "label"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/document.rs",
+      "lines": 638,
+      "sha256": "2caa71d5197db72cea2a82de18eeda1cdf84796f33b3e2fe222d3f6b655f9635",
+      "types": [
+        "Stop",
+        "Paint",
+        "Outline",
+        "SourceNode",
+        "Asset",
+        "Content",
+        "Node",
+        "Document"
+      ],
+      "functions": [
+        "asset_hash",
+        "png_size",
+        "world_transform",
+        "find",
+        "visit",
+        "find",
+        "find_mut",
+        "children",
+        "children_mut",
+        "references",
+        "new",
+        "add_geometry",
+        "add_png",
+        "geometry",
+        "parent_of",
+        "world_transform",
+        "effective_locked",
+        "effective_visible",
+        "inherited_flag",
+        "find",
+        "sample",
+        "stats",
+        "validate",
+        "validate_structure",
+        "validate_node",
+        "validate_matrix",
+        "validate_paint"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/drawing.rs",
+      "lines": 346,
+      "sha256": "8c13b5614d43c6df19eaf7bb5b3730e40e408b59ab97258e46d774f77b8945bc",
+      "types": [
+        "ArtStyle",
+        "Exposure",
+        "DrawingLayer",
+        "LayerBlend",
+        "AlphaMask",
+        "GroupEffect",
+        "Artwork",
+        "DrawingShape"
+      ],
+      "functions": [
+        "sample",
+        "validate_outline",
+        "validate",
+        "apply_styles",
+        "expose",
+        "prune",
+        "curve"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/editing/action_edit.rs",
+      "lines": 256,
+      "sha256": "dea6b24588c47f123de550e380645c8eb5ee6a08470dd36f22e5203561ddc6ed",
+      "types": [
+        "ActionEdit",
+        "RetargetReview"
+      ],
+      "functions": [
+        "from",
+        "retarget_review",
+        "match_retarget_bones",
+        "create"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "New",
+        "Retarget",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/advanced_edit.rs",
+      "lines": 540,
+      "sha256": "969d6ac4b9941313e58d1a29d2bdb7f9624738cd11450d9aa993888130e59e7d",
+      "types": [
+        "NewControl",
+        "ControlKind"
+      ],
+      "functions": [
+        "create",
+        "remove",
+        "prune",
+        "duplicate"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "Effect",
+        "MeshVertex",
+        "PinPosition",
+        "PointOffset"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/animation_edit.rs",
+      "lines": 208,
+      "sha256": "4fd72fb3fa75eadefdce965d3dcff9fad1dffab5256f008d39d3f84f25c0b0c8",
+      "types": [],
+      "functions": [
+        "key",
+        "pose",
+        "edit_keys"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "Effect",
+        "MeshVertex",
+        "PinPosition"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/art_edit.rs",
+      "lines": 404,
+      "sha256": "68860cbe986966372562971ae186ec8de399606e0e642b49868b5934b9c1ea8d",
+      "types": [
+        "ArtEdit"
+      ],
+      "functions": [
+        "from",
+        "exposure",
+        "create",
+        "inserted",
+        "merged",
+        "duplicate"
+      ],
+      "widgets": [],
+      "keys": [
+        "Art",
+        "DeleteExposure",
+        "DeleteStyle",
+        "Draw",
+        "DuplicateLayer",
+        "Effect",
+        "FillRegion",
+        "LinkStyle",
+        "MakeDrawing",
+        "MoveExposure",
+        "NewCell",
+        "NewDrawing",
+        "NewGroup",
+        "NewStyle",
+        "SetExposure",
+        "SetOutline",
+        "UpdateStyle"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/character_edit.rs",
+      "lines": 411,
+      "sha256": "2638a4547f42068aad3e73f2505ae8f5656fbfa39ae672430954fd3e15a3360e",
+      "types": [
+        "CharacterEdit"
+      ],
+      "functions": [
+        "from",
+        "create",
+        "remove_set",
+        "prune",
+        "editable_tree"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddRoot",
+        "Delete",
+        "DeleteSet",
+        "DeleteTree",
+        "Duplicate",
+        "DuplicateSet",
+        "Import",
+        "Register",
+        "Rename",
+        "RenameSet"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/effect_edit.rs",
+      "lines": 99,
+      "sha256": "542512afeb7339c608ab1711b51cbcbd7fa070b513feee71144bd39a4fcb85f2",
+      "types": [
+        "EffectEdit"
+      ],
+      "functions": [
+        "from",
+        "create"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "Move",
+        "Remove",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/exposure_edit.rs",
+      "lines": 561,
+      "sha256": "dece61816e6ae281058ae463e174689ea4ffd15512d7d32d8faa43a560f6b843",
+      "types": [
+        "ExposureEdit"
+      ],
+      "functions": [
+        "from",
+        "sample",
+        "put",
+        "marks",
+        "replace",
+        "occupied",
+        "shift",
+        "append",
+        "without_art",
+        "copied_cell",
+        "create"
+      ],
+      "widgets": [],
+      "keys": [
+        "DeleteFrames",
+        "DuplicateLayer",
+        "Fill",
+        "InsertFrames",
+        "Move",
+        "NewCell",
+        "NewCells",
+        "Paste",
+        "ReparentLayer",
+        "Retime",
+        "Reverse"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/media_edit.rs",
+      "lines": 413,
+      "sha256": "90a0edd65ed5afa90df3c32591a04415c6231115e8cb5c84dc1a086b4ed3b7e8",
+      "types": [
+        "MediaEdit"
+      ],
+      "functions": [
+        "from",
+        "prepare_media",
+        "validated_media",
+        "prune",
+        "insert_art",
+        "remap"
+      ],
+      "widgets": [],
+      "keys": [
+        "ApplyLipSync",
+        "Cue",
+        "DeleteClip",
+        "DeleteCue",
+        "DraftLip",
+        "ImportAudio",
+        "ImportDecodedAudio",
+        "InsertArtwork",
+        "Media",
+        "UpdateClip"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/motion_edit.rs",
+      "lines": 844,
+      "sha256": "7317bfa51cb0b60c652ab5de6bbf7f844db2decb6f2fb111f52adb8476d9bc28",
+      "types": [
+        "NewMotion",
+        "MotionEdit",
+        "BakeState"
+      ],
+      "functions": [
+        "from",
+        "take",
+        "variant",
+        "prepare_motion",
+        "check_locks",
+        "prune",
+        "duplicate",
+        "remap_channel",
+        "bake"
+      ],
+      "widgets": [],
+      "keys": [
+        "Bake",
+        "BoilAmount",
+        "BoneAngle",
+        "CurverPoint",
+        "Delete",
+        "DeleteLayer",
+        "Draw",
+        "GroupOpacity",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerVisible",
+        "Motion",
+        "New",
+        "NewGroup",
+        "PathProgress",
+        "PointOffset",
+        "QuadCorner",
+        "RigVariant",
+        "Set",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/raster_edit.rs",
+      "lines": 228,
+      "sha256": "e1ea0a5d0c76da60a15cb3f8a998abc0e737f88921d51c0ead6f718280613429",
+      "types": [
+        "RasterEdit"
+      ],
+      "functions": [
+        "from",
+        "create",
+        "tile_edits_are_atomic_undoable_independent_and_reject_stale_or_locked_targets",
+        "empty_raster_canvases_reserve_their_render_budget_before_allocating_tiles"
+      ],
+      "widgets": [],
+      "keys": [
+        "Clear",
+        "DuplicateLayer",
+        "New",
+        "Paint",
+        "Raster",
+        "SetLocked"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/scene_edit.rs",
+      "lines": 228,
+      "sha256": "4d82441f4a4cd19f0a995b82790b39189d04a00ce81dc5549b45172de769bd6d",
+      "types": [
+        "SceneEdit"
+      ],
+      "functions": [
+        "from",
+        "prepare_scene",
+        "prune",
+        "duplicate"
+      ],
+      "widgets": [],
+      "keys": [
+        "Depth",
+        "Enable3D",
+        "Geometry",
+        "Pose3D",
+        "Scene",
+        "Set"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/text_edit.rs",
+      "lines": 117,
+      "sha256": "180f6c5e9aad0e99eb66f4eb97cd919c842f44e85523450243c3c636a0adffd7",
+      "types": [
+        "TextEdit"
+      ],
+      "functions": [
+        "from",
+        "create"
+      ],
+      "widgets": [],
+      "keys": [
+        "ConvertToOutlines",
+        "Create",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/texture_mesh_edit.rs",
+      "lines": 464,
+      "sha256": "d81d2a0024c92157f4fb5223867b79cc0945ff6ce0b09e837120c751f9a4d4c3",
+      "types": [
+        "TextureMeshEdit"
+      ],
+      "functions": [
+        "from",
+        "source_editable",
+        "orient",
+        "triangulate",
+        "create"
+      ],
+      "widgets": [],
+      "keys": [
+        "AutoWeights",
+        "Create",
+        "Flip",
+        "Insert",
+        "MeshVertex",
+        "Pose",
+        "RemoveVertex",
+        "Source",
+        "TextureMesh",
+        "Weights"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/topology_edit.rs",
+      "lines": 496,
+      "sha256": "2fe183cd5a2ff271a6c7edfd2aeaa1ffa797f450d9f1aae9d524618c48e5a8a7",
+      "types": [
+        "TopologyEdit",
+        "TopologyImpact"
+      ],
+      "functions": [
+        "from",
+        "topology_impact",
+        "repair_binding",
+        "create",
+        "fixture",
+        "weighted_and_alternate_bindings_are_repaired_and_undo_is_exact",
+        "point_animation_cleanup_is_explicit_complete_reversible_and_alias_locks_apply"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "CreateBone",
+        "Draw",
+        "DuplicateLayer",
+        "New",
+        "NewControl",
+        "PointOffset",
+        "SetAnimationKey",
+        "SetLocked",
+        "SetSkinBinding",
+        "Topology"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing/tracking_edit.rs",
+      "lines": 662,
+      "sha256": "d69a922d97421b1be09b8c9f4a16e681a12ec6aa4da17621d7ad9c09009b4882",
+      "types": [
+        "DecodedVideo",
+        "TrackingEdit"
+      ],
+      "functions": [
+        "from",
+        "prepare_tracking",
+        "bake",
+        "prune",
+        "duplicate",
+        "bake_transform"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "Batch",
+        "DeleteDraft",
+        "Import",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "New",
+        "QuadCorner",
+        "SetAnimationKey",
+        "Tracking",
+        "UpdateDraft",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/editing.rs",
+      "lines": 1834,
+      "sha256": "34f3d36b3f98b8134fad9e12c25d65728ca2b32c3be8a7efa24f9828571cf5e5",
+      "types": [
+        "Edit",
+        "Patch",
+        "Entry",
+        "Transaction",
+        "History"
+      ],
+      "functions": [
+        "editable",
+        "prepare",
+        "remap_node",
+        "apply",
+        "run",
+        "same_target",
+        "default",
+        "unsaved",
+        "is_dirty",
+        "revision",
+        "in_transaction",
+        "transaction_label",
+        "undo_label",
+        "redo_label",
+        "undo_len",
+        "mark_saved",
+        "begin",
+        "execute",
+        "commit",
+        "cancel",
+        "undo",
+        "redo",
+        "trim",
+        "trim_raster",
+        "node_bytes",
+        "bytes",
+        "raster_history_budget_discards_old_entries_but_keeps_latest_undo_redo"
+      ],
+      "widgets": [],
+      "keys": [
+        "Action",
+        "Art",
+        "Batch",
+        "BoneAngle",
+        "CameraDistance",
+        "Character",
+        "CreateBone",
+        "CurverPoint",
+        "Delete",
+        "DeleteBone",
+        "DeleteControl",
+        "DeleteLayer",
+        "DeleteSet",
+        "DeleteTree",
+        "Duplicate",
+        "DuplicateLayer",
+        "EditAnimationKeys",
+        "Effects",
+        "Exposures",
+        "KeyPose",
+        "LayerDepth",
+        "Media",
+        "MeshVertex",
+        "Motion",
+        "MovePoint",
+        "New",
+        "NewControl",
+        "NewGroup",
+        "Paint",
+        "PinPosition",
+        "PointOffset",
+        "QuadCorner",
+        "Raster",
+        "RenameLayer",
+        "RenameProject",
+        "ReparentBone",
+        "ReparentLayer",
+        "ResizeCanvas",
+        "Scene",
+        "SetAnimationKey",
+        "SetBinding",
+        "SetBoneKey",
+        "SetBonePose",
+        "SetColorOutput",
+        "SetControls",
+        "SetFill",
+        "SetKey",
+        "SetLocked",
+        "SetOpacity",
+        "SetPointWeights",
+        "SetPose",
+        "SetRig",
+        "SetRotationPath",
+        "SetShot",
+        "SetSkinBinding",
+        "SetTransform",
+        "SetVisible",
+        "Text",
+        "TextureMesh",
+        "Topology",
+        "Tracking",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/effects.rs",
+      "lines": 210,
+      "sha256": "2f462c28ac21fb4cd0cc7937ed5e078a9a651f08f8ba22d31e2b961d3b0705e9",
+      "types": [
+        "MaskMode",
+        "EffectParam",
+        "EffectKind",
+        "LayerEffect"
+      ],
+      "functions": [
+        "label",
+        "scalar_limits",
+        "valid",
+        "label",
+        "parameters",
+        "value",
+        "set",
+        "identity",
+        "validate",
+        "validate_filters",
+        "layer_effect",
+        "effect_stack",
+        "effect_value"
+      ],
+      "widgets": [],
+      "keys": [
+        "Effect"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/exposure.rs",
+      "lines": 180,
+      "sha256": "3c3f285390852e3bbff3295c64eba7ff4d5b9dcf1684ec215d213eaa94edd5e3",
+      "types": [
+        "ExposureMark",
+        "ExposureColumn",
+        "ExposureClipboard"
+      ],
+      "functions": [
+        "exposure_clipboard",
+        "validate",
+        "magnetic_exposure_frames"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/flood.rs",
+      "lines": 195,
+      "sha256": "ce84acbb7f7879a436a3f82587de2e085677f854586627776f32400e94742913",
+      "types": [
+        "RasterFlood"
+      ],
+      "functions": [
+        "begin",
+        "done",
+        "step",
+        "change",
+        "flood_is_incremental_four_connected_and_produces_sparse_atomic_changes",
+        "tolerance_reads_frozen_source_even_when_replacement_matches_seed"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/geometry.rs",
+      "lines": 348,
+      "sha256": "ad5884aa572b0b685ce88c5854cf70298f9f98f2b1c1efbd35668148b4ed57d9",
+      "types": [
+        "Ids",
+        "CurveCommand",
+        "Curve",
+        "PointRole",
+        "ControlPoint",
+        "SegmentKind",
+        "Segment",
+        "Contour",
+        "Geometry"
+      ],
+      "functions": [
+        "point",
+        "default",
+        "allocate",
+        "path",
+        "from_curve",
+        "add",
+        "path",
+        "all_ids",
+        "validate",
+        "remapped",
+        "move_targets"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/lib.rs",
+      "lines": 55,
+      "sha256": "48a134ea3b9c03f95af06bed8bd927872d5d440fe350db4c948ba0f7396f28bf",
+      "types": [],
+      "functions": [],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/lip_sync.rs",
+      "lines": 154,
+      "sha256": "872d9edc8c76cddc64c87aa673fd5b05f29e2d5e7ea59fd692442a776fa6ee05",
+      "types": [
+        "Viseme",
+        "VisemeSpan",
+        "MediaOrigin"
+      ],
+      "functions": [
+        "label",
+        "retain_originals",
+        "lip_sync_draft",
+        "clip_wav"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/media.rs",
+      "lines": 457,
+      "sha256": "8af99512160c6bc576288b391302bd6d94dca93b7b9af85f842b118ce7e1a4e9",
+      "types": [
+        "WavInfo",
+        "AudioClip",
+        "MouthCue",
+        "Media"
+      ],
+      "functions": [
+        "wav_info",
+        "pcm16_wav",
+        "sample",
+        "validate",
+        "validate_assets",
+        "clip_end",
+        "apply_cues",
+        "mix",
+        "amplitude",
+        "artwork_fragment",
+        "unbind"
+      ],
+      "widgets": [],
+      "keys": [
+        "LayerVisible"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/motion/evaluate.rs",
+      "lines": 184,
+      "sha256": "5d4c0a8f0550cdb1a566af9a1abbb6d5b8d052e96a1a649dcc76726f294b6d55",
+      "types": [],
+      "functions": [
+        "apply_variants",
+        "apply_boils",
+        "finish"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoilAmount",
+        "CurverPoint",
+        "PathProgress",
+        "QuadCorner",
+        "RigVariant"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/motion/simulation.rs",
+      "lines": 279,
+      "sha256": "135684a3f64a1ea70dfe9dd3a115c60978d998e7b7ce807252c8bb5b93547c01",
+      "types": [
+        "Spring",
+        "Mass"
+      ],
+      "functions": [
+        "desired",
+        "parent_angle",
+        "simulate",
+        "particles_at",
+        "boil_offsets"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "RigVariant"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/motion/warp.rs",
+      "lines": 267,
+      "sha256": "4cb7150def8df334d7909b87dd058540d855b8e5c15d7ed81fef03a6eaa2d57d",
+      "types": [
+        "ArcCurve",
+        "CurveMap",
+        "ProjectiveMap",
+        "QuadMap"
+      ],
+      "functions": [
+        "new",
+        "sample",
+        "cubic",
+        "curve_sample",
+        "new",
+        "warp",
+        "new",
+        "project",
+        "unproject",
+        "apply",
+        "new",
+        "warp",
+        "flatten_contours",
+        "polyline_sample"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/motion.rs",
+      "lines": 564,
+      "sha256": "674704b59bb6327c5563cd9729ebb969a70d9a139354e768e291d18e0b0c4889",
+      "types": [
+        "Curver",
+        "QuadWarp",
+        "RigVariant",
+        "AlternateRig",
+        "CombineOp",
+        "ShapeCombination",
+        "PathFollower",
+        "BoneDynamics",
+        "PhysicsBody",
+        "ParticleEmitter",
+        "LineBoil",
+        "ParticleSample",
+        "Motion",
+        "MotionKind"
+      ],
+      "functions": [
+        "is_empty",
+        "validate",
+        "prune",
+        "set_enabled",
+        "noise"
+      ],
+      "widgets": [],
+      "keys": [
+        "LayerPosition",
+        "PointOffset"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/raster.rs",
+      "lines": 498,
+      "sha256": "6ce2f49bd49016e124090a3880cd6416417396987f402811fad5c32e895b5d12",
+      "types": [
+        "RasterSurface",
+        "RasterTexture",
+        "RasterBlend",
+        "RasterBrush",
+        "RasterChange",
+        "RasterStroke"
+      ],
+      "functions": [
+        "new",
+        "columns",
+        "canvas_bytes",
+        "tile_origin",
+        "validate",
+        "pixel",
+        "rgba",
+        "default",
+        "validate",
+        "begin",
+        "push",
+        "finish_tip",
+        "change",
+        "dab",
+        "validate_sample",
+        "composite",
+        "sample",
+        "sparse_stroke_tracks_dirty_tiles_pressure_and_copy_on_write",
+        "blending_erasing_and_textures_are_deterministic",
+        "budgets_and_invalid_samples_preserve_last_valid_preview"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/rig.rs",
+      "lines": 194,
+      "sha256": "d3eb67af68d7ef4ba434d4c66f790afdfe780532b6ba6d16bd0899362a982bb7",
+      "types": [
+        "Pose",
+        "Rig",
+        "Key"
+      ],
+      "functions": [
+        "validate",
+        "joints",
+        "weight",
+        "deform",
+        "solve_ik",
+        "evaluated_path",
+        "rig",
+        "rest_pose_is_identity_and_weights_are_bounded",
+        "ik_reaches_target_with_both_bend_directions",
+        "unreachable_and_coincident_ik_targets_stay_finite",
+        "curve_sampling_preserves_closed_contours"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/rig_package.rs",
+      "lines": 559,
+      "sha256": "1408429592443fa6014294f67b26c2873d5b03af589d73875c448f175a4dca61",
+      "types": [],
+      "functions": [
+        "character_package",
+        "insert_character",
+        "shift_ids",
+        "map",
+        "pose",
+        "value",
+        "binding",
+        "node",
+        "track",
+        "shift_channel"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "BoilAmount",
+        "BoneAngle",
+        "CameraAperture",
+        "CameraDistance",
+        "CameraFocus",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "CurverPoint",
+        "Effect",
+        "FillColor",
+        "GroupOpacity",
+        "IkPosition",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerScaleZ",
+        "LayerVisible",
+        "LayerYaw",
+        "MeshVertex",
+        "PathProgress",
+        "PinPosition",
+        "PointOffset",
+        "QuadCorner",
+        "RigVariant",
+        "SwitchChild"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/scene.rs",
+      "lines": 267,
+      "sha256": "81240b1c32370251469f51c98345907be41c25577f3407357c453198a5ed26e9",
+      "types": [
+        "Camera",
+        "DepthPlane",
+        "SceneSettings"
+      ],
+      "functions": [
+        "default",
+        "default",
+        "default",
+        "validate",
+        "projection",
+        "plane_owner",
+        "validate",
+        "validate_compositing",
+        "evaluate",
+        "prune",
+        "projection",
+        "projected_point",
+        "ordered_children"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraAperture",
+        "CameraDistance",
+        "CameraFocus",
+        "CameraPosition",
+        "CameraRoll",
+        "CameraZoom",
+        "LayerDepth",
+        "LayerPitch",
+        "LayerScaleZ",
+        "LayerYaw"
+      ]
+    },
+    {
+      "file": "crates/scene-core/src/skeleton.rs",
+      "lines": 702,
+      "sha256": "39c99f04c767a0c8f766060ccf9ed5da51e504f45c64b9d77a0b2bb152ab7e0f",
+      "types": [
+        "Bone",
+        "Influence",
+        "Binding",
+        "BoneKey",
+        "Skeleton",
+        "Skin"
+      ],
+      "functions": [
+        "clamped",
+        "normalize_weights",
+        "frames",
+        "frame",
+        "rest_frames",
+        "skin_matrices",
+        "sample",
+        "validate",
+        "validate_binding",
+        "solve_ik",
+        "auto_binding",
+        "adopt_legacy_rig_exact",
+        "adopt_legacy_rig",
+        "blend",
+        "point_matrix",
+        "point",
+        "influences_at",
+        "mix",
+        "segment_ids",
+        "coefficients",
+        "path",
+        "warped_outline"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/spatial.rs",
+      "lines": 412,
+      "sha256": "21aea42ea986c2c6161bef3eb8dd2746c142c43ae1a985ff5f7bd3c709e46546",
+      "types": [
+        "Pose3D",
+        "Geometry3D",
+        "Focus3D",
+        "Scene3D",
+        "PlaneProjection"
+      ],
+      "functions": [
+        "cross3",
+        "sub3",
+        "default",
+        "cube",
+        "validate",
+        "default",
+        "default",
+        "validate",
+        "camera_point",
+        "screen",
+        "project",
+        "unproject",
+        "spatial_active",
+        "plane_projection",
+        "unprojected_point"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/text.rs",
+      "lines": 181,
+      "sha256": "da6eb46a4f374dee61b0d3d7b685e7fe2f68d21df25861a34ebcc03605f0a77f",
+      "types": [
+        "TextAlign",
+        "TextSource",
+        "TextFont",
+        "TextObject",
+        "PreparedText"
+      ],
+      "functions": [
+        "default",
+        "validate",
+        "text_curve_hash",
+        "text_geometry_curve",
+        "validate"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/texture_mesh.rs",
+      "lines": 325,
+      "sha256": "e8864a9a530d1c339cbb857893ca18a6e302ae9469e608514e37077dd0cab2c3",
+      "types": [
+        "TextureMapping"
+      ],
+      "functions": [
+        "texture_size",
+        "triangle_area",
+        "barycentric",
+        "crossing",
+        "edges",
+        "no_crossings",
+        "validate_texture",
+        "validate_texture_pose",
+        "texture_identity",
+        "texture_source",
+        "texture_vertex_position",
+        "finish_texture_meshes"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/topology.rs",
+      "lines": 864,
+      "sha256": "0a86b85619ba5b684b9c59404e7122c12b81f299d09a479f362d871cf85378fc",
+      "types": [
+        "TopologyOp",
+        "TopologyEdge",
+        "TopologyChange"
+      ],
+      "functions": [
+        "path_segment",
+        "topology_edges",
+        "xy",
+        "same_edge",
+        "referenced",
+        "clean",
+        "reverse",
+        "endpoint",
+        "join",
+        "alias",
+        "topology_change",
+        "vector_fill_region",
+        "cubic_subdivision_is_exact_and_splits_reversed_shared_edges_once",
+        "delete_join_weld_and_repair_keep_valid_surviving_identities",
+        "region_fill_respects_holes_islands_open_boundaries_and_limits",
+        "overlapping_and_adjacent_closed_contours_remain_separate_fill_cells"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/src/tracking.rs",
+      "lines": 437,
+      "sha256": "9b0a21299c2e21f7a0a453da425f59d36df51d407bddea5ca332321c69043972",
+      "types": [
+        "VideoReference",
+        "Review",
+        "TrackingModel",
+        "TrackingSignal",
+        "TrackingRegion",
+        "TrackingTransform",
+        "TrackingSample",
+        "TrackingDraft",
+        "Tracking"
+      ],
+      "functions": [
+        "frame_at",
+        "end_frame",
+        "signature",
+        "can_accept",
+        "is_current",
+        "asset_refs",
+        "validate",
+        "validate_assets",
+        "setup",
+        "evaluate",
+        "prune",
+        "video_point",
+        "video_pixel",
+        "tracked_target_position"
+      ],
+      "widgets": [],
+      "keys": []
+    },
+    {
+      "file": "crates/scene-core/tests/animation.rs",
+      "lines": 693,
+      "sha256": "6b6f9b109a93e01b89cdc87cf3b605a8688c9f516f19e35a2910ca398a770708",
+      "types": [],
+      "functions": [
+        "layer_scale_composes_after_rotation_and_preserves_reflected_rest_axes",
+        "scene",
+        "key",
+        "ids",
+        "rational_samples_have_exact_endpoints_and_random_seek_determinism",
+        "step_smooth_and_shortest_angles_have_declared_semantics",
+        "all_layer_value_types_evaluate_without_mutating_authored_resources",
+        "wrong_types_invalid_targets_and_invalid_shots_roll_back",
+        "auto_key_anchors_and_manual_key_policy_are_explicit",
+        "pose_drag_is_one_undo_and_cancellation_restores_tracks",
+        "key_move_collision_is_atomic_and_move_duplicate_delete_undo_keep_ids",
+        "multi_track_collisions_and_negative_moves_do_not_partially_apply",
+        "node_copy_deletion_and_bone_branch_undo_restore_animation_dependencies",
+        "rational_fps_playback_has_no_accumulated_drift_and_ranges_are_half_open",
+        "trimming_a_shot_keeps_off_range_keys_and_round_trips",
+        "animated_root_moves_bound_artwork_and_rig_together_under_nonuniform_base_transform"
+      ],
+      "widgets": [],
+      "keys": [
+        "BoneAngle",
+        "CreateBone",
+        "DeleteBone",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "EditAnimationKeys",
+        "FillColor",
+        "GroupOpacity",
+        "KeyPose",
+        "LayerPosition",
+        "LayerRotation",
+        "LayerScale",
+        "LayerVisible",
+        "NewGroup",
+        "SetAnimationKey",
+        "SetRotationPath",
+        "SetShot",
+        "SetSkinBinding",
+        "SetTransform"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/characters.rs",
+      "lines": 837,
+      "sha256": "c86be53c8787cdb7834154f1a18fc75a4c3f5259b00bc9c446652d1d3fe321a2",
+      "types": [],
+      "functions": [
+        "fixture",
+        "action",
+        "registration_and_deletion_are_complete_and_undoable",
+        "copied_sets_have_disjoint_bones_artwork_and_action_ids",
+        "moving_rig_moves_skin_and_bone_handles_together",
+        "package_import_remaps_every_identity_and_preserves_destination",
+        "package_rejects_external_dependencies_and_rate_mismatch_atomically",
+        "draft_edits_leave_shot_untouched_until_one_apply",
+        "draft_structural_and_cross_set_changes_are_rejected",
+        "retargeting_maps_bone_motion_and_preserves_source",
+        "retargeting_reports_missing_duplicate_and_exceeding_limits",
+        "alternate_selection_is_keyable_and_does_not_mutate_source_visibility",
+        "adding_and_removing_bones_updates_ownership_and_undo",
+        "texture_pixels_weights_styles_and_images_travel_with_independent_packages",
+        "set_copy_handles_switch_keys_and_deletion_prunes_dependencies",
+        "deleting_a_parent_group_removes_owned_rigs_and_undo_restores_resources",
+        "adding_an_independent_root_keeps_it_owned_and_undoable",
+        "retargeting_non_bone_tracks_requires_explicit_omission",
+        "ambiguous_target_names_are_never_auto_matched"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddRoot",
+        "AutoWeights",
+        "BoneAngle",
+        "Create",
+        "CreateBone",
+        "DeleteBone",
+        "DeleteLayer",
+        "DeleteSet",
+        "Duplicate",
+        "DuplicateSet",
+        "LayerPosition",
+        "New",
+        "NewGroup",
+        "Register",
+        "ReparentLayer",
+        "Retarget",
+        "SetAnimationKey",
+        "SetBonePose",
+        "SetSkinBinding",
+        "SetTransform",
+        "SwitchChild",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/color.rs",
+      "lines": 28,
+      "sha256": "08a2bae8adf1098d52cd575ebe2c4e7526ce46e0072268f32b32fc1881ef7e27",
+      "types": [],
+      "functions": [
+        "output_defaults_are_reversible_without_touching_artwork_or_ids",
+        "unknown_profile_or_format_is_rejected_by_the_schema"
+      ],
+      "widgets": [],
+      "keys": [
+        "SetColorOutput"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/controls.rs",
+      "lines": 878,
+      "sha256": "273a7a586a18de7208547a6d93e27f5e2b8b369e9328ed97aa4b5d18b8ddc4b7",
+      "types": [],
+      "functions": [
+        "scene",
+        "key",
+        "bezier_time_handles_preserve_endpoints_and_reject_nonmonotone_time",
+        "invalid_graph_handles_roll_back_and_bounded_values_clamp_overshoot",
+        "captured_actions_reuse_without_changing_source_tracks_and_support_weight_and_looping",
+        "additive_actions_use_the_captured_reference_pose_and_stable_priority",
+        "action_weight_feedback_and_missing_sources_are_rejected",
+        "corrective_deltas_are_local_and_do_not_change_linked_geometry_or_ids",
+        "mesh_rest_is_identity_and_triangle_warp_preserves_holes_and_root_motion",
+        "folding_mesh_keys_fail_without_leaving_invalid_tracks",
+        "pin_falloff_and_animated_root_share_one_document_coordinate_space",
+        "multi_bone_ik_reaches_targets_respects_limits_and_stretches_without_mutating_rest",
+        "persistent_ik_runs_before_correctives_and_overlapping_constraints_are_rejected",
+        "switch_keys_are_discrete_and_select_only_direct_children",
+        "point_tracks_and_controls_survive_deep_copy_and_structural_undo",
+        "deleting_actions_prunes_clip_weight_tracks_and_undo_restores_ids",
+        "advanced_evaluation_is_stateless_and_preserves_authored_data",
+        "persistent_chain_bend_preference_prevents_elbow_side_flips"
+      ],
+      "widgets": [],
+      "keys": [
+        "ActionWeight",
+        "BoneAngle",
+        "CreateBone",
+        "DeleteBone",
+        "DeleteControl",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "GroupOpacity",
+        "LayerPosition",
+        "LayerRotation",
+        "MeshVertex",
+        "NewControl",
+        "PinPosition",
+        "PointOffset",
+        "SetAnimationKey",
+        "SetControls",
+        "SetShot",
+        "SwitchChild",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/drawing.rs",
+      "lines": 457,
+      "sha256": "82014ae9125b9f56eabb7a7daff12d4d2e8d2794ea7dc924336890b1051bfae6",
+      "types": [],
+      "functions": [
+        "run",
+        "rect",
+        "drawing_tools_allocate_editable_ids_and_undo_cleans_resources",
+        "exposures_hold_blank_before_first_and_subframes_do_not_mutate_source",
+        "exposure_retime_collision_rolls_back_and_deleting_a_cell_blanks_its_holds",
+        "linked_styles_apply_before_animation_detach_keeps_appearance_and_locks_are_respected",
+        "masks_validate_ancestry_and_duplicate_remaps_sources_and_exposures",
+        "drawing_switch_conflicts_and_nonfinite_geometry_are_rejected",
+        "copying_a_drawing_layer_remaps_cells_and_exposure_ids_and_keeps_styles_shared"
+      ],
+      "widgets": [],
+      "keys": [
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "Effect",
+        "FillColor",
+        "LinkStyle",
+        "MakeDrawing",
+        "MoveExposure",
+        "NewCell",
+        "NewControl",
+        "NewDrawing",
+        "NewGroup",
+        "NewStyle",
+        "SetAnimationKey",
+        "SetExposure",
+        "SetLocked",
+        "UpdateStyle"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/editing.rs",
+      "lines": 479,
+      "sha256": "6804255193dd123c406372db84bb491b8a446e2484a8e5c39b0b1c57b69923b8",
+      "types": [],
+      "functions": [
+        "scene",
+        "point_ids_survive_movement_reordering_and_serialization",
+        "pointer_transaction_is_one_undo_entry_and_cancel_preserves_redo",
+        "deleting_shared_geometry_keeps_other_shape_and_undo_restores_exact_ids",
+        "independent_copy_and_redo_keep_their_own_stable_ids",
+        "reparent_preserves_world_transform_and_undo_restores_local_matrix",
+        "cycles_locks_and_invalid_batches_do_not_damage_document",
+        "locked_alias_protects_shared_geometry",
+        "saved_state_is_correct_across_undo_redo_and_noop",
+        "returning_a_drag_to_its_start_does_not_create_a_dirty_undo_entry",
+        "sibling_reorder_undo_and_redo_preserve_identity_and_placement"
+      ],
+      "widgets": [],
+      "keys": [
+        "Batch",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "MovePoint",
+        "NewGroup",
+        "RenameLayer",
+        "ReparentLayer",
+        "SetLocked",
+        "SetRig",
+        "SetTransform"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/effects.rs",
+      "lines": 544,
+      "sha256": "21d9f487d43ca6b8f2f45d8f1de9cd23d80dcf7647a94dc31308aef4b6a6b6ad",
+      "types": [],
+      "functions": [
+        "fixture",
+        "add",
+        "key",
+        "ordered_effect_commands_keep_identities_and_undo_redo",
+        "invalid_parameters_duplicate_ids_locks_and_capacity_are_atomic",
+        "typed_channels_sample_parameters_and_clamp_overshooting_curves",
+        "removing_a_filter_prunes_shot_action_and_clip_dependencies_with_exact_undo",
+        "layer_duplication_remaps_effect_keys_and_mixed_action_tracks",
+        "luminance_masks_keep_existing_hierarchy_rules",
+        "complete_rig_packages_preserve_filter_ids_keys_and_scope_on_import",
+        "deleting_filtered_layers_releases_effect_tracks_and_undo_restores_stack",
+        "locked_effect_key_and_curve_edits_are_atomic"
+      ],
+      "widgets": [],
+      "keys": [
+        "Add",
+        "Art",
+        "CreateBone",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "EditAnimationKeys",
+        "Effect",
+        "LayerPosition",
+        "Move",
+        "New",
+        "NewControl",
+        "NewGroup",
+        "Register",
+        "Remove",
+        "ReparentLayer",
+        "SetAnimationKey",
+        "SetSkinBinding",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/exposures.rs",
+      "lines": 474,
+      "sha256": "66d86b2e4ffb899ce50b01ea41fcc67f49fe5c4a5b442d73d8bd635ed277321f",
+      "types": [],
+      "functions": [
+        "fixture",
+        "samples",
+        "generating_cells_is_atomic_independent_and_preserves_following_exposure",
+        "bounded_fill_clear_and_clipboard_restore_the_right_hand_hold",
+        "paste_reuses_or_independently_copies_cells_and_rejects_stale_foreign_clipboards",
+        "moving_overlapping_spans_matches_a_dense_oracle_and_keeps_moved_key_ids",
+        "reverse_retime_insert_and_delete_frames_match_dense_timing",
+        "locked_columns_and_overflow_are_atomic_and_magnetic_samples_follow_distinct_cells"
+      ],
+      "widgets": [],
+      "keys": [
+        "DeleteFrames",
+        "Fill",
+        "InsertFrames",
+        "Move",
+        "NewCell",
+        "NewCells",
+        "NewDrawing",
+        "Paste",
+        "Retime",
+        "Reverse",
+        "SetExposure"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/media.rs",
+      "lines": 303,
+      "sha256": "96743b66d035c3961c1fbe01eb226b0abcec38b8c1d3295f90b5d71cbb8959b6",
+      "types": [],
+      "functions": [
+        "wave",
+        "add",
+        "source",
+        "wav_parser_checks_riff_lengths_format_padding_and_block_alignment",
+        "mix_places_trims_resamples_and_clamps_gain_at_exact_rational_time",
+        "mono_stereo_mute_and_mix_are_deterministic_without_authored_changes",
+        "mouth",
+        "mouth_cues_override_switch_choices_only_inside_their_half_open_ranges",
+        "moving_audio_moves_cues_and_delete_undo_restores_asset_and_cue_identities",
+        "removing_switch_or_child_prunes_cues_and_undo_restores_them",
+        "amplitude_draft_uses_original_signal_and_rejects_overlapping_edits",
+        "artwork_library_fragments_remap_ids_preserve_images_and_undo_as_one_edit"
+      ],
+      "widgets": [],
+      "keys": [
+        "Cue",
+        "DeleteClip",
+        "DeleteControl",
+        "DeleteLayer",
+        "DraftLip",
+        "Draw",
+        "ImportAudio",
+        "InsertArtwork",
+        "NewControl",
+        "NewGroup",
+        "UpdateClip"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/media_expansion.rs",
+      "lines": 392,
+      "sha256": "d1e03f04edc67a830aabe899744192369244907a799c84ac01322bf06926018d",
+      "types": [],
+      "functions": [
+        "fixture",
+        "spans",
+        "mapping",
+        "cues",
+        "phonetic_draft_uses_trim_relative_seconds_rational_shot_time_and_half_open_ranges",
+        "unmapped_invalid_nonfinite_overlapping_and_wrong_child_spans_are_rejected",
+        "applying_review_allocates_ids_once_and_undo_redo_preserves_labels_and_source",
+        "replacement_is_explicit_keeps_other_group_cues_and_rejects_locked_or_conflicting_plans",
+        "rejected_review_is_atomic_when_a_later_row_has_bad_ranges",
+        "source_hashes_and_owners_validate_and_last_clip_deletion_restores_bytes_through_undo",
+        "trim_and_clip_move_keep_phonetic_labels_and_shift_absolute_cues",
+        "artwork_originals_follow_copy_fragment_insertion_and_deletion"
+      ],
+      "widgets": [],
+      "keys": [
+        "ApplyLipSync",
+        "DeleteClip",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "ImportDecodedAudio",
+        "InsertArtwork",
+        "NewControl",
+        "NewGroup",
+        "UpdateClip"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/motion.rs",
+      "lines": 833,
+      "sha256": "435372df3974358bf04d194b284137d058b2784d0ff991520063f588a60051dd",
+      "types": [],
+      "functions": [
+        "scene",
+        "shape",
+        "new",
+        "set",
+        "key",
+        "path",
+        "close",
+        "straight_curver_is_identity_and_arc_mode_preserves_length",
+        "quad_homography_roundtrips_and_rejects_crossed_corners",
+        "invalid_quad_key_rolls_back_without_history_change",
+        "booleans_compute_area_and_keep_authored_sources",
+        "combination_bakes_static_result_and_delete_restores_sources",
+        "keyed_curve_survives_copy_delete_undo_and_random_seek",
+        "property_drag_back_to_start_is_clean_and_cancel_restores",
+        "path_following_handles_parent_transform_and_bakes_positions_and_angles",
+        "physics_is_seek_independent_bounded_and_bakes_reversibly",
+        "dynamics_replay_subframes_and_bake_match",
+        "particles_seed_lifetime_copy_and_bake_keep_samples",
+        "line_boil_holds_and_bakes_with_existing_offsets",
+        "alternate_rigs_capture_pose_bindings_and_prune_deleted_bone",
+        "invalid_driver_conflict_and_long_simulation_are_explicit_errors",
+        "deep_copy_preserves_boil_pattern_and_adjacent_cubic_handle_deltas",
+        "alternate_branch_delete_prunes_choice_keys_and_undo_restores_exact_capture",
+        "deleting_combination_input_removes_generated_outputs_and_undo_restores_everything",
+        "copying_alternate_rig_remaps_branch_choices_and_captured_bindings"
+      ],
+      "widgets": [],
+      "keys": [
+        "Bake",
+        "BoneAngle",
+        "CreateBone",
+        "CurverPoint",
+        "Delete",
+        "DeleteBone",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "New",
+        "NewGroup",
+        "PathProgress",
+        "PointOffset",
+        "QuadCorner",
+        "ReparentLayer",
+        "RigVariant",
+        "Set",
+        "SetAnimationKey",
+        "SetLocked",
+        "SetSkinBinding"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/scene.rs",
+      "lines": 432,
+      "sha256": "d41af2c52e9ab283344bd1a0e4cb3bed12382df9b2b1e21a67c79b14edf2a422",
+      "types": [],
+      "functions": [
+        "scene",
+        "set",
+        "key",
+        "near",
+        "neutral_camera_is_identity_and_disabled_camera_ignores_projection",
+        "preserved_size_planes_match_neutral_layout_but_pan_has_parallax",
+        "projection_inverse_handles_roll_dolly_zoom_and_root_space",
+        "depth_order_is_stable_and_world_edit_retains_authored_order",
+        "camera_and_depth_channels_interpolate_full_ranges_and_seek_without_mutation",
+        "near_limit_invalid_keys_rollback_and_projection_defaults_validate",
+        "plane_duplicate_delete_and_depth_removal_restore_keys_and_defaults",
+        "scene_settings_cancel_and_noop_drag_preserve_saved_state",
+        "locked_planes_and_nested_depth_are_rejected_without_mutation",
+        "camera_action_blending_keeps_nonunit_scalar_ranges",
+        "cross_plane_boolean_and_root_clip_cameras_fail_explicitly"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraDistance",
+        "CameraZoom",
+        "DeleteLayer",
+        "Depth",
+        "Draw",
+        "DuplicateLayer",
+        "LayerDepth",
+        "New",
+        "NewControl",
+        "Set",
+        "SetAnimationKey",
+        "SetControls",
+        "SetLocked"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/skeleton.rs",
+      "lines": 574,
+      "sha256": "33db7db12b1bb57756f19b17a91c161f78eb7815326f8d20883b19c600a40303",
+      "types": [],
+      "functions": [
+        "scene",
+        "add",
+        "bind",
+        "approx",
+        "arbitrary_hierarchies_use_stable_ids_and_rest_frames",
+        "bind_pose_identity_survives_nested_mirrored_artwork",
+        "rigid_binding_is_exact_under_mirror_and_nonuniform_scale",
+        "fk_propagates_parent_rotation_and_limits_are_enforced",
+        "ik_reaches_both_bends_under_rotated_ancestor_and_nonzero_rest_angles",
+        "ik_unreachable_coincident_and_limited_targets_stay_finite",
+        "reparent_preserves_rest_placement_and_cycles_rollback",
+        "parent_length_moves_attached_joints_and_undo_restores_them",
+        "manual_weights_normalize_follow_handles_and_keep_linked_shapes_independent",
+        "deep_copy_remaps_weighted_point_references_and_structural_undo_preserves_bindings",
+        "bone_branch_deletion_cleans_and_restores_binding_and_key_dependencies",
+        "pose_drags_cancel_and_undo_without_geometry_snapshots",
+        "pose_keys_are_deterministic_for_random_seeks_and_serialization",
+        "invalid_bindings_and_locked_shape_edits_roll_back"
+      ],
+      "widgets": [],
+      "keys": [
+        "CreateBone",
+        "DeleteBone",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "NewGroup",
+        "ReparentBone",
+        "ReparentLayer",
+        "SetBoneKey",
+        "SetBonePose",
+        "SetLocked",
+        "SetPointWeights",
+        "SetSkinBinding",
+        "SetTransform",
+        "UpdateBone"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/spatial.rs",
+      "lines": 273,
+      "sha256": "2a0a2229f3eb3db862ef0eb4061c0e9bc1f17ef9f142c4a8f35ee92a620b5ab4",
+      "types": [],
+      "functions": [
+        "fixture",
+        "plane_projection_matches_legacy_when_tilt_is_zero_and_inverts_tilted_points",
+        "spatial_channels_key_sample_actions_and_remove_with_pose",
+        "invalid_geometry_and_oversized_canvas_fail_without_ids_or_resources",
+        "copying_geometry_remaps_pose_channels_and_source_ownership",
+        "near_clipping_is_allowed_but_invalid_clip_configuration_is_atomic",
+        "original_obj_bytes_are_retained_and_library_capture_is_explicitly_rejected",
+        "typed_rotation_and_focus_ranges_reject_nonfinite_or_wrong_values"
+      ],
+      "widgets": [],
+      "keys": [
+        "CameraAperture",
+        "CameraFocus",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "Geometry",
+        "LayerPitch",
+        "LayerScaleZ",
+        "LayerYaw",
+        "Pose3D",
+        "Set",
+        "SetAnimationKey"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/text.rs",
+      "lines": 220,
+      "sha256": "a025c136b29c0c3de4b8d3321395767feda3ef2ab114abb4834d07f3aa6e4211",
+      "types": [],
+      "functions": [
+        "prepared",
+        "create",
+        "text_reshape_undo_conversion_preserve_layer_identity_and_animation",
+        "text_duplicates_are_independent_and_deletion_restores_editable_source",
+        "cached_text_rejects_point_changes_bad_caches_and_locked_updates_without_history"
+      ],
+      "widgets": [],
+      "keys": [
+        "ConvertToOutlines",
+        "Create",
+        "DeleteLayer",
+        "DuplicateLayer",
+        "LayerPosition",
+        "MovePoint",
+        "PointOffset",
+        "SetAnimationKey",
+        "Update"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/texture_mesh.rs",
+      "lines": 534,
+      "sha256": "8c7f3da486fa5f29f90b9089a9e421d20fa93bc7cbe81c8946518e50b891513e",
+      "types": [],
+      "functions": [
+        "fixture",
+        "middle",
+        "grid_uvs_identity_inverse_and_capacity_are_validated_atomically",
+        "insertion_splits_shared_edges_and_faces_and_undo_restores_topology",
+        "interior_fan_removal_and_edge_flip_keep_source_coverage_and_surviving_ids",
+        "source_edit_keeps_uv_identity_and_rejects_crossings_boundaries_and_animated_topology",
+        "pose_is_one_undo_exact_redo_with_fold_autokey_and_lock_guards",
+        "normalized_bone_weights_drive_raster_vertices_and_prune_with_bone_undo",
+        "pins_compose_and_duplicates_reidentify_uv_weights_tracks_and_cleanup",
+        "combined_deformed_surface_budget_rejects_a_fifth_four_megapixel_mesh"
+      ],
+      "widgets": [],
+      "keys": [
+        "AutoWeights",
+        "BoneAngle",
+        "Create",
+        "CreateBone",
+        "DeleteBone",
+        "DeleteControl",
+        "DuplicateLayer",
+        "Flip",
+        "Insert",
+        "MeshVertex",
+        "New",
+        "NewControl",
+        "PinPosition",
+        "Pose",
+        "RemoveVertex",
+        "SetAnimationKey",
+        "SetControls",
+        "Source"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/tracking.rs",
+      "lines": 549,
+      "sha256": "454d1a57103c75dc796d6c1d6ed876612e766626289d15b3035495518d4bb872",
+      "types": [],
+      "functions": [
+        "source",
+        "scene",
+        "draft",
+        "add",
+        "import_deduplicates_frames_and_undo_redo_has_no_asset_leaks",
+        "footage_samples_rational_rate_and_hides_outside_trim_without_mutation",
+        "deletion_removes_all_video_frames_and_undo_restores_review_target_and_ids",
+        "source_copy_shares_frames_remaps_drafts_and_clears_external_target",
+        "reference_timing_changes_make_reviews_stale_and_block_bake",
+        "unreviewed_or_rejected_gaps_never_create_partial_keys",
+        "baked_positions_match_video_pixels_and_undo_keeps_ordinary_keys",
+        "camera_planes_root_motion_and_quad_are_included_in_bake",
+        "target_deletion_retains_review_and_source_undo_restores_link",
+        "invalid_targets_locks_and_reference_child_reparent_rollback",
+        "trimmed_setup_uses_in_frame_and_malformed_import_leaves_no_resources",
+        "preserve_offset_retains_placement_and_extra_offset_is_in_target_parent_units",
+        "bake_preserves_outside_keys_and_source_deletion_retains_baked_animation"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "Import",
+        "LayerPosition",
+        "New",
+        "ReparentLayer",
+        "Set",
+        "SetAnimationKey",
+        "SetLocked",
+        "SetShot",
+        "SetTransform",
+        "UpdateDraft",
+        "UpdateVideo"
+      ]
+    },
+    {
+      "file": "crates/scene-core/tests/tracking_expansion.rs",
+      "lines": 436,
+      "sha256": "b1fd55eccef9862d176a4228e19a990c278a270ae3822e05510cc50ecdb50f68",
+      "types": [],
+      "functions": [
+        "edit",
+        "fixture",
+        "bake",
+        "similarity_bakes_three_channels_exactly_and_undo_redo_preserves_identity",
+        "planar_bakes_four_corners_with_camera_depth_and_parent_animation",
+        "planar_preserve_offset_keeps_initial_artwork_and_existing_outside_keys",
+        "pending_rejected_stale_locked_and_missing_samples_fail_atomically",
+        "malformed_region_diagnostics_and_false_similarity_fail_without_allocating",
+        "corrections_reset_review_and_analysis_metrics_cannot_be_rewritten",
+        "similarity_refuses_camera_parent_shear_instead_of_dropping_it",
+        "copies_remap_drafts_and_target_deletion_retains_review",
+        "similarity_rotation_unwraps_across_pi_and_preserves_outside_rotation_keys"
+      ],
+      "widgets": [],
+      "keys": [
+        "AddDraft",
+        "Bake",
+        "CameraRoll",
+        "CameraZoom",
+        "DeleteLayer",
+        "Draw",
+        "DuplicateLayer",
+        "Import",
+        "LayerDepth",
+        "LayerRotation",
+        "LayerScale",
+        "New",
+        "QuadCorner",
+        "Set",
+        "SetAnimationKey",
+        "SetTransform",
+        "UpdateDraft"
+      ]
+    }
+  ],
+  "source_files": 164,
+  "source_lines": 91324
+}

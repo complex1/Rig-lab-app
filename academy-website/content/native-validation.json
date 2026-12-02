@@ -1,0 +1,592 @@
+{
+  "method": "Native project_io::load, Document::validate and evaluate_frame at all saved key times plus shot endpoints; inputs remain byte-identical.",
+  "passed": true,
+  "projects": 73,
+  "results": [
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "8d11e20a57e9c1e2683ef77ed1b06250ad9b2e8fefe1ec83857fb86ae945196d",
+      "src": "assets/projects/acting/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 6,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "629286cf652f8eef8e202d85e031b979f57fd886ace8659e4781053ad87c595d",
+      "src": "assets/projects/acting/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "23ddc79198090f5210675e66361cdb7826628ab4327df22d8ee4a924d6a3d81b",
+      "src": "assets/projects/acting/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · two-bone practice",
+      "passed": true,
+      "sha256": "ba297828e436d5a265e76a4478e0df16292350ea089fbbff524583ca4d948700",
+      "src": "assets/projects/arm-rig/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · two-bone practice",
+      "passed": true,
+      "sha256": "139d5627ec93c558a83928e674b9a49f0fb05fcc32ee589c531302f4e7bfd259",
+      "src": "assets/projects/arm-rig/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
+      "src": "assets/projects/arm-rig/start.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "e04f27d2fb4d4ba7446d0a4043b894b167c5fd29cf45e4f11a769a4002a517a9",
+      "src": "assets/projects/blinking-eyes/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 6,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "ce6de4b3fdcd4305e6ea9c34b294adc53369fdcb1b1b191e9fa3db821483ada4",
+      "src": "assets/projects/blinking-eyes/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "9e13e4b97118a9fd8129c8c4ab53eed7c212cf16dd5fa7e296c51e0e0b8ffd87",
+      "src": "assets/projects/blinking-eyes/start.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Bouncing ball · spacing study",
+      "passed": true,
+      "sha256": "53db1b7bc67d5124038b12edea4b5a190374fa3d778c1ab6752eb313c1ba61c6",
+      "src": "assets/projects/bouncing-ball/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 8,
+      "loadedSchema": 20,
+      "name": "Bouncing ball · spacing study",
+      "passed": true,
+      "sha256": "47d39b59ebc7f049af7f69731ad9d2513fd49375dab94d4b14b150632d9939d4",
+      "src": "assets/projects/bouncing-ball/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Bouncing ball · spacing study",
+      "passed": true,
+      "sha256": "64db53b7d61abe5238bc757b32fd8178f3875562e9a27015d7bf9b60aaf9be8d",
+      "src": "assets/projects/bouncing-ball/start.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Nova · 24-frame walk study",
+      "passed": true,
+      "sha256": "f6ef1f6bb0040c2cccabb0983d9c9cbdfef98cea0966cf88a775144452fa2c1d",
+      "src": "assets/projects/camera-scene/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Nova · 24-frame walk study",
+      "passed": true,
+      "sha256": "6db348b11d7a0ec5117fb842e5bb90d85a35a2411595defe07709e8e748ca025",
+      "src": "assets/projects/camera-scene/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Nova · 24-frame walk study",
+      "passed": true,
+      "sha256": "efd795bdc351443e2797fbf3dfc8fb0940b18e04a70ab794b001913626873025",
+      "src": "assets/projects/camera-scene/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "f4da40d5d2866c576f335a271a80b32699068a6d74b0c83ccb117db6bba353c4",
+      "src": "assets/projects/cartoon-character/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "0ffd82e92041080d2e119d1a63b2bda2b126c160f125fee9b2a90e20df67e422",
+      "src": "assets/projects/cartoon-character/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "dd44409ce6d966b73bb7be68114e7770ce01908dfb175d2e87688c4db9689e10",
+      "src": "assets/projects/cartoon-character/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "229f2ada49aeeb8e0ff4f39a4a73be6c9f9e01b3a302523720016ed856defa9f",
+      "src": "assets/projects/conversation/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "aebacda6ce5bcfaff4e532a6a8bb28bac699e9fa33540d53534bc920676baaa2",
+      "src": "assets/projects/conversation/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "9d45ce74c27f3a69bac14f45c036f0b4dab1c5f9bad805e3cd95d53da4ee62fc",
+      "src": "assets/projects/conversation/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "7e63032a49de4fe8d53a1abb3fb9dc431cb23f17878cf84dec355ac22f6959b1",
+      "src": "assets/projects/facial-correctives/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "4c9c73da3d99380e47a1b17553759af4f25598bfd934fe10a2803cade0c27f53",
+      "src": "assets/projects/facial-correctives/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "417afe1c03e1f8434269843032692d67958f33dc62b2b035b5e587f4b1d564a9",
+      "src": "assets/projects/facial-correctives/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · expressions",
+      "passed": true,
+      "sha256": "9ef326761fe12a9ea993464e298ab5abdaa65a02fcebc281ba02a1a93cf471ea",
+      "src": "assets/projects/facial-expressions/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 5,
+      "loadedSchema": 20,
+      "name": "Mira · expressions",
+      "passed": true,
+      "sha256": "b268b844c7feea7c05110284da3792fd98cf103c01718404fa9d5ff0f6ad1b40",
+      "src": "assets/projects/facial-expressions/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · expressions",
+      "passed": true,
+      "sha256": "682733040fc050f94923ef7f2f2380b1d8cfa129af51244011f57ce892c35758",
+      "src": "assets/projects/facial-expressions/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "914a55d8bd43c439bb8f27d12c97ac0064e13777133af4598410aad960e9ff67",
+      "src": "assets/projects/full-body-skeleton/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
+      "src": "assets/projects/full-body-skeleton/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
+      "src": "assets/projects/full-body-skeleton/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · drawn head turn",
+      "passed": true,
+      "sha256": "f1e3d3760b72fc20651c5746f81e767b369c15f219ef1558aa9cf8983c7faf90",
+      "src": "assets/projects/head-turn/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 5,
+      "loadedSchema": 20,
+      "name": "Nova · drawn head turn",
+      "passed": true,
+      "sha256": "cf526cb701611abe11848eb479a9b2da93cc0718489cb212a35ab04111ad0185",
+      "src": "assets/projects/head-turn/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · drawn head turn",
+      "passed": true,
+      "sha256": "21ddead6c254e5ec64d01020c9511b4c6d80e50c5483fcc27387769324e83cef",
+      "src": "assets/projects/head-turn/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "583c811fa5c1f859e2083cacc90777cc5a44d48c240fdfdf1862a5e240dab990",
+      "src": "assets/projects/leg-rig/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "598b2c5aa6354f7f628ea8e693cd6b21d545c9f7e0c3f0618a426dad45898149",
+      "src": "assets/projects/leg-rig/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
+      "src": "assets/projects/leg-rig/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "f5eb28e85eee8e60f276a14403bdc401fd1fa9636b98d5b07cf6a8a77464350b",
+      "src": "assets/projects/limb-mesh/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "c21cc0e280247507004a568a3b198594e985cc80464c042b14ff74a0b95156fd",
+      "src": "assets/projects/limb-mesh/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · character construction",
+      "passed": true,
+      "sha256": "cd88cdfabdb47547c28d5d17bf3165dac0b34e27e4d5f6e30c685fae6fc19e1a",
+      "src": "assets/projects/limb-mesh/start.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "19c91501bd39978d6e5b1b8da6ddd6a57e18df817120a15997694de5357fb614",
+      "src": "assets/projects/mouth-switches/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 5,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "4cc99064ea00b48b3ef6c9e4cf7f7f246a9f0d4c1bdf560982bf0f515d7e9234",
+      "src": "assets/projects/mouth-switches/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "01b99ef5fdc6e643f099e9ef8da6e55661533549f831340e432ea0ec6c467397",
+      "src": "assets/projects/mouth-switches/start.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Pendulum · a fixed pivot",
+      "passed": true,
+      "sha256": "941d76d9e749eaaa1ff608006567a54a51ec093321cc650c9a7b50e034d94627",
+      "src": "assets/projects/pendulum/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Pendulum · a fixed pivot",
+      "passed": true,
+      "sha256": "894162d816bf8ce3bc950d2235881660d0197a0ddd568e116194a77c1aadd231",
+      "src": "assets/projects/pendulum/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Pendulum · a fixed pivot",
+      "passed": true,
+      "sha256": "be8b199e7e7981682c0fb615bc7aaf41be12978683f77326a3534ce7b9333960",
+      "src": "assets/projects/pendulum/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "3b8f5c5a02081c17a84f105b360fafcf1bec6959710d5a003bbc1cc066b28d0c",
+      "src": "assets/projects/reusable-rig/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "afb6cab6cd601d6b57c62f2ca06ee081dd912e4d74f0b3f194e0293e9ab0ec76",
+      "src": "assets/projects/reusable-rig/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
+      "src": "assets/projects/reusable-rig/start.riglab"
+    },
+    {
+      "evaluatedFrames": 6,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "ce18d559ad8692f0ddb9eda2974c3b9bbeff2e36f447cc335ee2b1b34b93a03a",
+      "src": "assets/projects/run-cycle/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "1ccb53e9d36ddf4f843e41516fd4b8a11f30ae95169b7d7ec78751eb37a51ac7",
+      "src": "assets/projects/run-cycle/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
+      "src": "assets/projects/run-cycle/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "b5842fdda55597762fb0b2fa1a18854bd263d727ba7c23c1adaf569752a5a079",
+      "src": "assets/projects/simple-face/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "50c3a60ec3e5420ab3afb60f7575b722c90d34386749b724a44a103e53762fc0",
+      "src": "assets/projects/simple-face/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "ff12cd4016e7dc5e9943aa2257d66841a260719873c31a5184a3765c53db5cff",
+      "src": "assets/projects/simple-face/start.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "669da572d98a306b0a0ab794ebc8d546e1b7db740aece9bcfd6fa6006ded9c2b",
+      "src": "assets/projects/talking-character/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "2e7d73020e61917ce471a4d38d149472cba505d5b20a2d191293b4cb0c7cc9b6",
+      "src": "assets/projects/talking-character/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Mira · face study",
+      "passed": true,
+      "sha256": "4752113ab88cf1bd8b5fe93eb1f9e6e43cb03fa78649ca581291dd39f3a318cb",
+      "src": "assets/projects/talking-character/start.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Nova · 24-frame walk study",
+      "passed": true,
+      "sha256": "3ff7e9be44796487ca0152e88c136bfbec481ead19458ece3b66e714ff6706c9",
+      "src": "assets/projects/walk-cycle/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Nova · 24-frame walk study",
+      "passed": true,
+      "sha256": "d57f9cfef72ad7e91f8529e2bdddb778363863cfb96637b5fecb24b975b55605",
+      "src": "assets/projects/walk-cycle/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "d54e51148d5e2540149122d81ffee8ad80d316799e328dfb618136df8199aa61",
+      "src": "assets/projects/walk-cycle/start.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "ed2c28796df75b41ff8d9e6e881d86c5602e180fea911c1a7160eecffb5c8a9f",
+      "src": "assets/projects/waving-hand/checkpoint.riglab"
+    },
+    {
+      "evaluatedFrames": 7,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "89f2e877a9c04eb8fcb0f3dc860e7906913d0e99d1f040af3a8adb3b22a00eed",
+      "src": "assets/projects/waving-hand/finished.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Nova · complete learning rig",
+      "passed": true,
+      "sha256": "6f27aa58d34a7705e47669c809bfb32f65cec2b4c423c60c9913598397438f39",
+      "src": "assets/projects/waving-hand/start.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Character Studio",
+      "passed": true,
+      "sha256": "21798804d742a467ef662b87368204845380f443b2ef873e49eb839353e3282c",
+      "src": "assets/studies/c1-character-studio.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Type Studio",
+      "passed": true,
+      "sha256": "77cba7b4e60143e0922730622f7dbf8a407ef420ff79c5fb6c3b813dc4491c82",
+      "src": "assets/studies/d4-text.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Light & shade",
+      "passed": true,
+      "sha256": "d3aa6377373e285c8e9aff9d98915f43659d6ef6ab07f2cc2fa6e94ba59b7a57",
+      "src": "assets/studies/e1-light-and-shade.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Timing Studio",
+      "passed": true,
+      "sha256": "eb20d7cc2cb998dc0863ec0407d2f5680fbd4689977ca97fb9f7eef5be3d5317",
+      "src": "assets/studies/f1-timing.riglab"
+    },
+    {
+      "evaluatedFrames": 10,
+      "loadedSchema": 20,
+      "name": "Courier · procedural motion",
+      "passed": true,
+      "sha256": "5e12551ef4c008988e215b32a2d1c36b6f356fe201534d016a33b68fae474ef8",
+      "src": "assets/studies/m7-motion.riglab"
+    },
+    {
+      "evaluatedFrames": 2,
+      "loadedSchema": 20,
+      "name": "Dialogue Studio",
+      "passed": true,
+      "sha256": "d681ab080108ba2128a4bcce677ad34a74aa1141f8f016dc7d27518960eb6029",
+      "src": "assets/studies/md1-dialogue-studio.riglab"
+    },
+    {
+      "evaluatedFrames": 3,
+      "loadedSchema": 20,
+      "name": "Woven Motion",
+      "passed": true,
+      "sha256": "56502b33d1b38db21d29e048e7f454f76b136a681f5b90e76beb254e307c093b",
+      "src": "assets/studies/r1-woven-motion.riglab"
+    },
+    {
+      "evaluatedFrames": 5,
+      "loadedSchema": 20,
+      "name": "Depth Studio",
+      "passed": true,
+      "sha256": "c295bde9254641f39f762143ed464346eb2aa9837983378cb1914fcf47e10bdd",
+      "src": "assets/studies/sc1-depth-studio.riglab"
+    },
+    {
+      "evaluatedFrames": 36,
+      "loadedSchema": 20,
+      "name": "Surface Studio",
+      "passed": true,
+      "sha256": "26cba09e3a1ab634e0363f6c579811659ce07a0e6bd73d7f109e05b61da84c50",
+      "src": "assets/studies/tr1-surface-studio.riglab"
+    },
+    {
+      "evaluatedFrames": 4,
+      "loadedSchema": 20,
+      "name": "Workspace Studio",
+      "passed": true,
+      "sha256": "f2bc2b3e7f3daa28312639d7c92dcb26cba52d5606990b1347e2d748140ea625",
+      "src": "assets/studies/workflow-studio.riglab"
+    }
+  ],
+  "version": "0.33.0"
+}

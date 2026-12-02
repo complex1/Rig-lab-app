@@ -1,0 +1,934 @@
+{
+  "container": 2,
+  "defaults": {
+    "drawing": {
+      "closed": false,
+      "fill": false,
+      "fillRgba": [
+        0.949999988079071,
+        0.47999998927116394,
+        0.23999999463558197,
+        1.0
+      ],
+      "fromCenter": false,
+      "lineWidth": 4.0,
+      "onionCount": 1,
+      "onionSpacing": 12,
+      "pressure": true,
+      "smooth": true,
+      "square": false,
+      "stroke": true,
+      "strokeRgba": [
+        0.1599999964237213,
+        0.3499999940395355,
+        0.3199999928474426,
+        1.0
+      ]
+    },
+    "ink": {
+      "diameter": 12.0,
+      "minimum": 0.1,
+      "response": 1.0,
+      "smoothing": 0.35,
+      "taperEnd": 0.0,
+      "taperStart": 0.0
+    },
+    "raster": {
+      "blend": "Normal",
+      "color": [
+        0.12999999523162842,
+        0.3499999940395355,
+        0.3199999928474426,
+        1.0
+      ],
+      "diameter": 32.0,
+      "erase": false,
+      "flow": 1.0,
+      "hardness": 0.8,
+      "minimum": 0.2,
+      "spacing": 0.2,
+      "texture": "Solid"
+    },
+    "scene": {
+      "camera": {
+        "distance": 1000.0,
+        "enabled": false,
+        "position": [
+          0.0,
+          0.0
+        ],
+        "roll": 0.0,
+        "zoom": 1.0
+      },
+      "planes": {},
+      "sort_depth": true
+    },
+    "shot": {
+      "end": 120,
+      "fps_den": 1,
+      "fps_num": 24,
+      "start": 0
+    },
+    "text": {
+      "align": "Start",
+      "family": "Ubuntu",
+      "italic": false,
+      "letter_spacing": 0.0,
+      "line_height": 1.25,
+      "size": 48.0,
+      "text": "New text",
+      "weight": 300,
+      "wrap_width": null
+    },
+    "workspace": {
+      "active": {
+        "Bottom": "Timeline",
+        "Hierarchy": "Layers",
+        "Inspector": "Style"
+      },
+      "collapsed": [],
+      "dock_width": 310.0,
+      "order": [
+        "Tools",
+        "Layers",
+        "Style",
+        "Timeline",
+        "Actions",
+        "Library",
+        "Audio",
+        "Effects",
+        "Camera",
+        "Tracking",
+        "Deformation",
+        "Characters",
+        "Delivery",
+        "Output",
+        "Skeleton",
+        "LayerSettings"
+      ],
+      "panels": {
+        "Actions": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            160.0,
+            140.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "Audio": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            230.0,
+            110.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Bottom"
+        },
+        "Camera": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            160.0,
+            170.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "Characters": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            265.0,
+            170.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Hierarchy"
+        },
+        "Deformation": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            230.0,
+            140.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "Delivery": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            160.0,
+            110.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Bottom"
+        },
+        "Effects": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            265.0,
+            140.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "LayerSettings": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            265.0,
+            110.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "Layers": {
+          "collapsed": false,
+          "placement": "Docked",
+          "position": [
+            195.0,
+            140.0
+          ],
+          "size": [
+            310.0,
+            380.0
+          ],
+          "slot": "Hierarchy"
+        },
+        "Library": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            195.0,
+            170.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Hierarchy"
+        },
+        "Output": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            195.0,
+            140.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        },
+        "Skeleton": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            230.0,
+            170.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Hierarchy"
+        },
+        "Style": {
+          "collapsed": false,
+          "placement": "Docked",
+          "position": [
+            230.0,
+            170.0
+          ],
+          "size": [
+            330.0,
+            350.0
+          ],
+          "slot": "Inspector"
+        },
+        "Timeline": {
+          "collapsed": false,
+          "placement": "Docked",
+          "position": [
+            265.0,
+            110.0
+          ],
+          "size": [
+            960.0,
+            260.0
+          ],
+          "slot": "Bottom"
+        },
+        "Tools": {
+          "collapsed": false,
+          "placement": "Docked",
+          "position": [
+            160.0,
+            110.0
+          ],
+          "size": [
+            110.0,
+            560.0
+          ],
+          "slot": "Inspector"
+        },
+        "Tracking": {
+          "collapsed": false,
+          "placement": "Hidden",
+          "position": [
+            195.0,
+            110.0
+          ],
+          "size": [
+            380.0,
+            580.0
+          ],
+          "slot": "Inspector"
+        }
+      },
+      "preset": "Standard",
+      "style_height": 260.0,
+      "version": 2
+    }
+  },
+  "menus": [
+    {
+      "commands": [
+        {
+          "id": "New",
+          "label": "New",
+          "shortcut": "Cmd+N"
+        },
+        {
+          "id": "Open",
+          "label": "Open…",
+          "shortcut": "Cmd+O"
+        },
+        {
+          "id": "CloseTab",
+          "label": "Close Document",
+          "shortcut": "Cmd+W"
+        },
+        {
+          "id": "Save",
+          "label": "Save",
+          "shortcut": "Cmd+S"
+        },
+        {
+          "id": "SaveAs",
+          "label": "Save As…",
+          "shortcut": "Shift+Cmd+S"
+        },
+        {
+          "id": "Import",
+          "label": "Import…",
+          "shortcut": "Shift+Cmd+Y"
+        },
+        {
+          "id": "Shot",
+          "label": "Project Settings…",
+          "shortcut": "Shift+Cmd+P"
+        },
+        {
+          "id": "Export",
+          "label": "Export Animation…",
+          "shortcut": "Cmd+E"
+        },
+        {
+          "id": "Information",
+          "label": "Project Information…",
+          "shortcut": null
+        }
+      ],
+      "name": "File"
+    },
+    {
+      "commands": [
+        {
+          "id": "Undo",
+          "label": "Undo",
+          "shortcut": "Cmd+Z"
+        },
+        {
+          "id": "Redo",
+          "label": "Redo",
+          "shortcut": "Shift+Cmd+Z"
+        },
+        {
+          "id": "Duplicate",
+          "label": "Duplicate Layers",
+          "shortcut": null
+        },
+        {
+          "id": "Delete",
+          "label": "Delete Selection",
+          "shortcut": null
+        }
+      ],
+      "name": "Edit"
+    },
+    {
+      "commands": [
+        {
+          "id": "NewGroup",
+          "label": "New Group",
+          "shortcut": null
+        },
+        {
+          "id": "NewDrawing",
+          "label": "New Drawing Layer",
+          "shortcut": null
+        },
+        {
+          "id": "NewRaster",
+          "label": "New Paint Layer",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Style)",
+          "label": "Style / Properties",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Library)",
+          "label": "Library",
+          "shortcut": "Shift+Cmd+L"
+        }
+      ],
+      "name": "Draw"
+    },
+    {
+      "commands": [
+        {
+          "id": "Panel(Actions)",
+          "label": "Actions",
+          "shortcut": "Cmd+K"
+        },
+        {
+          "id": "Panel(Characters)",
+          "label": "Characters",
+          "shortcut": null
+        },
+        {
+          "id": "Bones",
+          "label": "Show Bones",
+          "shortcut": null
+        },
+        {
+          "id": "Weights",
+          "label": "Show Weights",
+          "shortcut": null
+        },
+        {
+          "id": "Cages",
+          "label": "Show Deformers",
+          "shortcut": null
+        }
+      ],
+      "name": "Bone"
+    },
+    {
+      "commands": [
+        {
+          "id": "Play",
+          "label": "Play / Stop",
+          "shortcut": "Space"
+        },
+        {
+          "id": "KeyPose",
+          "label": "Insert Pose Keys",
+          "shortcut": null
+        },
+        {
+          "id": "Setup",
+          "label": "Setup",
+          "shortcut": null
+        },
+        {
+          "id": "Animate",
+          "label": "Animate",
+          "shortcut": null
+        },
+        {
+          "id": "Channels",
+          "label": "Channels",
+          "shortcut": null
+        },
+        {
+          "id": "Graph",
+          "label": "Motion Graph",
+          "shortcut": null
+        },
+        {
+          "id": "Exposures",
+          "label": "Exposures",
+          "shortcut": null
+        },
+        {
+          "id": "ActionClips",
+          "label": "Action Clips",
+          "shortcut": null
+        }
+      ],
+      "name": "Animation"
+    },
+    {
+      "commands": [
+        {
+          "id": "Fit",
+          "label": "Fit Canvas",
+          "shortcut": "Home"
+        },
+        {
+          "id": "GpuPreview",
+          "label": "GPU Preview",
+          "shortcut": null
+        },
+        {
+          "id": "CpuPreview",
+          "label": "CPU Preview",
+          "shortcut": null
+        },
+        {
+          "id": "Bones",
+          "label": "Show Bones",
+          "shortcut": null
+        },
+        {
+          "id": "Weights",
+          "label": "Show Weights",
+          "shortcut": null
+        },
+        {
+          "id": "Cages",
+          "label": "Show Deformers",
+          "shortcut": null
+        }
+      ],
+      "name": "View"
+    },
+    {
+      "commands": [
+        {
+          "id": "Panel(Tools)",
+          "label": "Tools",
+          "shortcut": "Shift+Cmd+E"
+        },
+        {
+          "id": "Panel(Layers)",
+          "label": "Layers",
+          "shortcut": "Shift+Cmd+K"
+        },
+        {
+          "id": "Panel(Style)",
+          "label": "Style / Properties",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Timeline)",
+          "label": "Timeline",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Actions)",
+          "label": "Actions",
+          "shortcut": "Cmd+K"
+        },
+        {
+          "id": "Panel(Library)",
+          "label": "Library",
+          "shortcut": "Shift+Cmd+L"
+        },
+        {
+          "id": "Panel(Audio)",
+          "label": "Audio / Recording",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Effects)",
+          "label": "Effects",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Camera)",
+          "label": "Camera / 3D",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Tracking)",
+          "label": "Tracking",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Deformation)",
+          "label": "Deformation",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Characters)",
+          "label": "Characters",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Delivery)",
+          "label": "Delivery",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Output)",
+          "label": "Output settings",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(Skeleton)",
+          "label": "Skeleton",
+          "shortcut": null
+        },
+        {
+          "id": "Panel(LayerSettings)",
+          "label": "Layer Settings",
+          "shortcut": null
+        },
+        {
+          "id": "ResetLayout",
+          "label": "Restore Default Layout",
+          "shortcut": null
+        }
+      ],
+      "name": "Window"
+    },
+    {
+      "commands": [
+        {
+          "id": "Academy",
+          "label": "Learning Academy…",
+          "shortcut": null
+        },
+        {
+          "id": "Guide",
+          "label": "Workflow Guide",
+          "shortcut": null
+        },
+        {
+          "id": "Shortcuts",
+          "label": "Keyboard Shortcuts",
+          "shortcut": null
+        },
+        {
+          "id": "Recovery",
+          "label": "Recovery Files…",
+          "shortcut": null
+        }
+      ],
+      "name": "Help"
+    }
+  ],
+  "panels": [
+    {
+      "dockedByDefault": true,
+      "id": "Tools",
+      "name": "Tools"
+    },
+    {
+      "dockedByDefault": true,
+      "id": "Layers",
+      "name": "Layers"
+    },
+    {
+      "dockedByDefault": true,
+      "id": "Style",
+      "name": "Style / Properties"
+    },
+    {
+      "dockedByDefault": true,
+      "id": "Timeline",
+      "name": "Timeline"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Actions",
+      "name": "Actions"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Library",
+      "name": "Library"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Audio",
+      "name": "Audio / Recording"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Effects",
+      "name": "Effects"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Camera",
+      "name": "Camera / 3D"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Tracking",
+      "name": "Tracking"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Deformation",
+      "name": "Deformation"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Characters",
+      "name": "Characters"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Delivery",
+      "name": "Delivery"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Output",
+      "name": "Output settings"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "Skeleton",
+      "name": "Skeleton"
+    },
+    {
+      "dockedByDefault": false,
+      "id": "LayerSettings",
+      "name": "Layer Settings"
+    }
+  ],
+  "schema": 20,
+  "tools": [
+    {
+      "group": "Draw",
+      "hint": "Drag anchors or Bezier handles · Shift constrains · Alt keeps handles",
+      "icon": "Points",
+      "id": "EditPoints",
+      "key": "T",
+      "name": "Edit Points"
+    },
+    {
+      "group": "Draw",
+      "hint": "Click an existing edge to insert an anchor",
+      "icon": "Plus",
+      "id": "InsertAnchor",
+      "key": null,
+      "name": "Insert Anchor"
+    },
+    {
+      "group": "Draw",
+      "hint": "Click anchors · Enter finishes · Escape cancels",
+      "icon": "Pen",
+      "id": "Pen",
+      "key": "A",
+      "name": "Pen Path"
+    },
+    {
+      "group": "Draw",
+      "hint": "Draw a uniform-width path · release commits",
+      "icon": "Pen",
+      "id": "Freehand",
+      "key": "F",
+      "name": "Freehand"
+    },
+    {
+      "group": "Draw",
+      "hint": "Draw variable-width vector ink · release commits",
+      "icon": "Brush",
+      "id": "Ink",
+      "key": null,
+      "name": "Pressure Ink"
+    },
+    {
+      "group": "Draw",
+      "hint": "Drag rectangle · Shift square · Alt from center",
+      "icon": "Rectangle",
+      "id": "Rectangle",
+      "key": "S",
+      "name": "Draw Shape / Rectangle"
+    },
+    {
+      "group": "Draw",
+      "hint": "Drag ellipse · Shift circle · Alt from center",
+      "icon": "Ellipse",
+      "id": "Ellipse",
+      "key": null,
+      "name": "Draw Shape / Ellipse"
+    },
+    {
+      "group": "Draw",
+      "hint": "Paint on the selected raster layer",
+      "icon": "Brush",
+      "id": "RasterPaint",
+      "key": null,
+      "name": "Raster Paint"
+    },
+    {
+      "group": "Draw",
+      "hint": "Erase on the selected raster layer",
+      "icon": "Eraser",
+      "id": "RasterErase",
+      "key": null,
+      "name": "Raster Eraser"
+    },
+    {
+      "group": "Fill",
+      "hint": "Select artwork · selected paints appear in Style",
+      "icon": "Pointer",
+      "id": "SelectShape",
+      "key": "Q",
+      "name": "Select Shape"
+    },
+    {
+      "group": "Fill",
+      "hint": "Choose a closed boundary · click a region · review before Finish",
+      "icon": "Bucket",
+      "id": "VectorFill",
+      "key": "P",
+      "name": "Vector Region Fill"
+    },
+    {
+      "group": "Fill",
+      "hint": "Fill connected raster pixels · review before Finish",
+      "icon": "Bucket",
+      "id": "RasterFill",
+      "key": null,
+      "name": "Raster Bucket"
+    },
+    {
+      "group": "Bone",
+      "hint": "Draw rest bone head to tip · Alt creates a root",
+      "icon": "Plus",
+      "id": "AddBone",
+      "key": null,
+      "name": "Add Bone"
+    },
+    {
+      "group": "Bone",
+      "hint": "Select bones and drag their tips · FK / two-bone IK",
+      "icon": "Bone",
+      "id": "PoseBones",
+      "key": null,
+      "name": "Pose Bones"
+    },
+    {
+      "group": "Bone",
+      "hint": "Temporary rest-pose deformation · changing tools restores the rig",
+      "icon": "Play",
+      "id": "TestBones",
+      "key": null,
+      "name": "Test Bones"
+    },
+    {
+      "group": "Bone",
+      "hint": "Select a bound point to inspect its bone influences",
+      "icon": "Weight",
+      "id": "Weights",
+      "key": null,
+      "name": "Point Weights"
+    },
+    {
+      "group": "Bone",
+      "hint": "Drag corrective points on the canvas",
+      "icon": "Curve",
+      "id": "Corrective",
+      "key": null,
+      "name": "Corrective Sculpt"
+    },
+    {
+      "group": "Layer",
+      "hint": "Drag artwork or axis handles · Shift constrains",
+      "icon": "Move",
+      "id": "MoveLayer",
+      "key": null,
+      "name": "Move Layer"
+    },
+    {
+      "group": "Layer",
+      "hint": "Drag around pivot · Shift snaps 15 degrees",
+      "icon": "Rotate",
+      "id": "RotateLayer",
+      "key": null,
+      "name": "Rotate Layer"
+    },
+    {
+      "group": "Layer",
+      "hint": "Drag scale handles · Shift keeps proportions",
+      "icon": "Scale",
+      "id": "ScaleLayer",
+      "key": null,
+      "name": "Scale Layer"
+    },
+    {
+      "group": "Layer",
+      "hint": "Click to place editable text",
+      "icon": "Text",
+      "id": "Text",
+      "key": null,
+      "name": "Insert Text"
+    },
+    {
+      "group": "Camera",
+      "hint": "Drag in Camera view to key camera position",
+      "icon": "Camera",
+      "id": "CameraPan",
+      "key": null,
+      "name": "Pan Camera"
+    },
+    {
+      "group": "Workspace",
+      "hint": "Drag to pan · right-drag is available with any tool",
+      "icon": "Hand",
+      "id": "PanView",
+      "key": null,
+      "name": "Pan Workspace"
+    },
+    {
+      "group": "Workspace",
+      "hint": "Drag horizontally to zoom · Shift + right-drag with any tool",
+      "icon": "Search",
+      "id": "ZoomView",
+      "key": null,
+      "name": "Zoom Workspace"
+    }
+  ],
+  "version": "0.33.0"
+}

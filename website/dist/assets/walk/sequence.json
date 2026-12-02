@@ -1,0 +1,25 @@
+{
+  "alpha": true,
+  "color_output": {
+    "format": "Png8",
+    "profile": "UntaggedSrgb"
+  },
+  "document_id": "b78bb351-00a9-4e71-a08b-a1aebc9408e2",
+  "encoding": "encoded straight RGBA",
+  "filename_pattern": "frame_%06d.png",
+  "format": "rig-lab-png-sequence",
+  "fps": {
+    "denominator": 1,
+    "numerator": 24
+  },
+  "frame_count": 24,
+  "height": 720,
+  "range": {
+    "in": 0,
+    "out_exclusive": 24
+  },
+  "renderer": "cpu",
+  "shot_name": "Nova · 24-frame walk study",
+  "width": 960,
+  "working_space": "8-bit encoded sRGB SDR"
+}

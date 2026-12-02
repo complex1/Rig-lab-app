@@ -1,0 +1,12 @@
+/target/
+**/target/
+.DS_Store
+*.log
+/prototypes/rig-lab/output/
+/output/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+/website/.openai/

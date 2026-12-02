@@ -1,0 +1,92 @@
+[
+  {
+    "crate": "i_overlay",
+    "version": "9.2.0",
+    "license": "MIT OR Apache-2.0",
+    "authors": [
+      "Nail Sharipov <nailxsharipov@gmail.com>"
+    ],
+    "repository": "https://github.com/iShape-Rust/iOverlay",
+    "commit": "955096214d8c0d54bcd4a650ab0b117be9928018",
+    "files": [
+      {
+        "file": "LICENSE-MIT",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/iOverlay/955096214d8c0d54bcd4a650ab0b117be9928018/LICENSE-MIT",
+        "sha256": "260cc580f53a756821a0f35475e2cd6da790f8fed0efc058252fe1bed8f2689e"
+      },
+      {
+        "file": "LICENSE-APACHE",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/iOverlay/955096214d8c0d54bcd4a650ab0b117be9928018/LICENSE-APACHE",
+        "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+      }
+    ]
+  },
+  {
+    "crate": "i_float",
+    "version": "5.0.0",
+    "license": "MIT",
+    "authors": [
+      "Nail Sharipov <nailxsharipov@gmail.com>"
+    ],
+    "repository": "https://github.com/iShape-Rust/iFloat",
+    "commit": "1f3c41ef54bcdd2a7aa8b85b60e2c52c4ffdd543",
+    "files": [
+      {
+        "file": "LICENSE",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/iFloat/1f3c41ef54bcdd2a7aa8b85b60e2c52c4ffdd543/LICENSE",
+        "sha256": "260cc580f53a756821a0f35475e2cd6da790f8fed0efc058252fe1bed8f2689e"
+      }
+    ]
+  },
+  {
+    "crate": "i_tree",
+    "version": "0.20.0",
+    "license": "MIT",
+    "authors": [
+      "Nail Sharipov <nailxsharipov@gmail.com>"
+    ],
+    "repository": "https://github.com/iShape-Rust/iTree",
+    "commit": "9563ed41d7f81c2b3503554895160af4c3985054",
+    "files": [
+      {
+        "file": "LICENSE",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/iTree/9563ed41d7f81c2b3503554895160af4c3985054/LICENSE",
+        "sha256": "47e00f18b265d350a2860d3899f17dd1c7689b966545e929df8ffa7033f5acdc"
+      }
+    ]
+  },
+  {
+    "crate": "i_key_sort",
+    "version": "0.12.0",
+    "license": "MIT",
+    "authors": [
+      "Nail Sharipov <nailxsharipov@gmail.com>"
+    ],
+    "repository": "https://github.com/iShape-Rust/iKeySort",
+    "commit": "688424e09b7758d04e62e350160d164c7384f54b",
+    "files": [
+      {
+        "file": "LICENSE",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/iKeySort/688424e09b7758d04e62e350160d164c7384f54b/LICENSE",
+        "sha256": "47e00f18b265d350a2860d3899f17dd1c7689b966545e929df8ffa7033f5acdc"
+      }
+    ]
+  },
+  {
+    "crate": "i_shape",
+    "version": "5.0.0",
+    "license": "MIT",
+    "authors": [
+      "Nail Sharipov <nailxsharipov@gmail.com>"
+    ],
+    "repository": "https://github.com/iShape-Rust/i_shape",
+    "commit": "761e9400bce203b27e916e4a5cee56d8b5714d54",
+    "files": [
+      {
+        "file": "LICENSE",
+        "source": "https://raw.githubusercontent.com/iShape-Rust/i_shape/761e9400bce203b27e916e4a5cee56d8b5714d54/LICENSE",
+        "sha256": "260cc580f53a756821a0f35475e2cd6da790f8fed0efc058252fe1bed8f2689e"
+      }
+    ]
+  }
+]

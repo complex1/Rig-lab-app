@@ -1,0 +1,24 @@
+[package]
+name = "rig-lab"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+description = "Private SVG rigging and renderer feasibility prototype"
+
+[dependencies]
+anyhow = "1"
+eframe = { version = "=0.37.0", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "wgpu"] }
+vello_cpu = { version = "=0.4.0", default-features = false, features = ["std", "png", "u8_pipeline"] }
+vello_gpu = { version = "=0.4.0", default-features = false, features = ["wgpu", "wgpu_default", "full_image_support"] }
+usvg = { version = "=0.50.0", default-features = false }
+resvg = { version = "=0.50.0", default-features = false, features = ["raster-images"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+pollster = "0.4"
+rfd = "0.15"
+png = "0.18"
+
+[profile.release]
+debug = 1
+

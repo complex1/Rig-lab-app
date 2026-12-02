@@ -1,0 +1,443 @@
+{
+  "select": {
+    "src": "assets/screens/select.png",
+    "caption": "Select tool and layer transform properties",
+    "alt": "Select tool and layer transform properties",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "742ce3702feb8508e67909aaa3d2603deebc9d1b90e65544240cce0d27457e20"
+  },
+  "move": {
+    "src": "assets/screens/move.png",
+    "caption": "Move tool and layer transform properties",
+    "alt": "Move tool and layer transform properties",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "f07e47a2ae26f75ead63fb125b1e43ec3af556c3de0ab350b7373c7d62f88008"
+  },
+  "rotate": {
+    "src": "assets/screens/rotate.png",
+    "caption": "Rotate tool and layer transform properties",
+    "alt": "Rotate tool and layer transform properties",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "cb83326fe038aa6a000421aac4e1726ab7bb1cdd84cc12a435b8117dd5cc0870"
+  },
+  "scale": {
+    "src": "assets/screens/scale.png",
+    "caption": "Scale tool and layer transform properties",
+    "alt": "Scale tool and layer transform properties",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "a5619e3121f9e35a954d95ae780701f029c7f684f8a50b0ebcb525b04072848a"
+  },
+  "workspace": {
+    "src": "assets/screens/workspace.png",
+    "caption": "The five-workspace layout in Rig Lab 0.13",
+    "alt": "The five-workspace layout in Rig Lab 0.13",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "f07e47a2ae26f75ead63fb125b1e43ec3af556c3de0ab350b7373c7d62f88008"
+  },
+  "layers": {
+    "src": "assets/screens/layers.png",
+    "caption": "Layer hierarchy, visibility, locks and selected-layer properties",
+    "alt": "Layer hierarchy, visibility, locks and selected-layer properties",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "4c2d12636fd2daa5d22dbfe7e5edac10e663980250231917d630005191ee5424"
+  },
+  "points": {
+    "src": "assets/screens/points.png",
+    "caption": "Setup point editing: square anchors and round handles",
+    "alt": "Setup point editing: square anchors and round handles",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "2ff12cb245ba7dfd07189ffcdab8695860df38e674ceccac468c79faff73d62a"
+  },
+  "drawing": {
+    "src": "assets/screens/drawing.png",
+    "caption": "Draw workspace / Drawing inspector",
+    "alt": "Draw workspace / Drawing inspector",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m5-drawing.riglab",
+    "sha256": "e84809e970f9c5374fc20b33ad89094502a6a2fdf98167cf4babc4c9b54f3be3"
+  },
+  "exposures": {
+    "src": "assets/screens/exposures.png",
+    "caption": "Draw workspace / Exposures inspector",
+    "alt": "Draw workspace / Exposures inspector",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m5-drawing.riglab",
+    "sha256": "10c959c1ebf5e20942992f81e1df963cb9799281e6552187bcf31cb446aadea4"
+  },
+  "styles": {
+    "src": "assets/screens/styles.png",
+    "caption": "Draw workspace / Styles inspector",
+    "alt": "Draw workspace / Styles inspector",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m5-drawing.riglab",
+    "sha256": "b83d843bb75fcd1a275cfa5bf4ac3c876100095593961580b27f9b2792aa53e5"
+  },
+  "compositing": {
+    "src": "assets/screens/compositing.png",
+    "caption": "Draw workspace / Compositing inspector",
+    "alt": "Draw workspace / Compositing inspector",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m5-drawing.riglab",
+    "sha256": "add2106620f5b81dcb1b5029fbdd24f86f5cd19373194a352aee3dd77665537d"
+  },
+  "skeleton": {
+    "src": "assets/screens/skeleton.png",
+    "caption": "Two-bone arm and rest-skeleton properties",
+    "alt": "Two-bone arm and rest-skeleton properties",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-bones.riglab",
+    "sha256": "d62a362018bb3d4d34d31fc4d91a69116d99fd35d3dfd64cc36769d3cd4ec214"
+  },
+  "binding": {
+    "src": "assets/screens/binding.png",
+    "caption": "Rig / Binding and the selected arm-front-upper artwork",
+    "alt": "Rig / Binding and the selected arm-front-upper artwork",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-bound.riglab",
+    "sha256": "aa7254a3e50395def8bf8cd17208895ca4a5b82ce12e978900366595cca56613"
+  },
+  "weights": {
+    "src": "assets/screens/weights.png",
+    "caption": "Rig / Binding and the selected arm-front-lower artwork",
+    "alt": "Rig / Binding and the selected arm-front-lower artwork",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-bound.riglab",
+    "sha256": "39009746492971e5fee16675728c3d5e9ac653ac427d6895c48b372dce9e6991"
+  },
+  "actions": {
+    "src": "assets/screens/actions.png",
+    "caption": "Character controls / Actions",
+    "alt": "Character controls / Actions",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "4201dadd14e4bc05c802123b5bb72e87def02c583495ee419d213b2a3a027278"
+  },
+  "correctives": {
+    "src": "assets/screens/correctives.png",
+    "caption": "Character controls / Correctives",
+    "alt": "Character controls / Correctives",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "fa677cfb73990a5ac8b01afb7689ee4a2a8b62ce83be3b16d430eda586af0d36"
+  },
+  "mesh": {
+    "src": "assets/screens/mesh.png",
+    "caption": "Character controls / Mesh",
+    "alt": "Character controls / Mesh",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "5d985ecfdf373254bb5b27d51ff41af2fc12341c8a5ec542fa01c3fdc3a6a0b8"
+  },
+  "ik": {
+    "src": "assets/screens/ik.png",
+    "caption": "Character controls / Ik",
+    "alt": "Character controls / Ik",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "aa0ad6f70f5079b1e0833d25b8e04e4d6120c0f5ae29d52504967f734329fc75"
+  },
+  "switches": {
+    "src": "assets/screens/switches.png",
+    "caption": "Character controls / Switches",
+    "alt": "Character controls / Switches",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "26e7af5e2417798c74af26dee9aa3a085f95f19a08080331153ee0116d481ee9"
+  },
+  "timeline": {
+    "src": "assets/screens/timeline.png",
+    "caption": "The walk study and its ordinary bone-angle channels",
+    "alt": "The walk study and its ordinary bone-angle channels",
+    "frame": 6,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "73e39cf4a3b3863ddc2367378004a6572dae974a32df6e2e3494cf2c819bb7c9"
+  },
+  "shot": {
+    "src": "assets/screens/shot.png",
+    "caption": "Timeline transport and shot settings gear; the practice range is 0\u201323",
+    "alt": "Timeline transport and shot settings gear; the practice range is 0\u201323",
+    "frame": 6,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "73e39cf4a3b3863ddc2367378004a6572dae974a32df6e2e3494cf2c819bb7c9"
+  },
+  "curves": {
+    "src": "assets/screens/curves.png",
+    "caption": "Docked curve editor with typed animation tracks",
+    "alt": "Docked curve editor with typed animation tracks",
+    "frame": 60,
+    "version": "0.13.0",
+    "sourceProject": "output/m4-character.riglab",
+    "sha256": "6dfc6731fd1d14d6a0ea2dfe860a89e22ee304aebfbef3b6f353bcbd5cde2ad6"
+  },
+  "motion-deform": {
+    "src": "assets/screens/motion-deform.png",
+    "caption": "Procedural motion inspector / tab 1",
+    "alt": "Procedural motion inspector / tab 1",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m7-motion.riglab",
+    "sha256": "0d93906ee96e757274479c36078197703caaeee77e0e2c8068377b3848dd1f06"
+  },
+  "motion-rigs": {
+    "src": "assets/screens/motion-rigs.png",
+    "caption": "Procedural motion inspector / tab 2",
+    "alt": "Procedural motion inspector / tab 2",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m7-motion.riglab",
+    "sha256": "c917367eba2f14a184e34d1dec8ffa001055dc0cfe310e6f214852c246f3138f"
+  },
+  "motion-path": {
+    "src": "assets/screens/motion-path.png",
+    "caption": "Procedural motion inspector / tab 3",
+    "alt": "Procedural motion inspector / tab 3",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m7-motion.riglab",
+    "sha256": "21cd786586005cf97b880502aa247f27e924ccb5113e77735241ff5ee57fc284"
+  },
+  "particles": {
+    "src": "assets/screens/particles.png",
+    "caption": "Procedural motion inspector / tab 4",
+    "alt": "Procedural motion inspector / tab 4",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m7-motion.riglab",
+    "sha256": "d3137957d2112dcfc02bcd4cb464a7ed4f10a5e0418732c02227bc7462456813"
+  },
+  "audio": {
+    "src": "assets/screens/audio.png",
+    "caption": "Production media / Audio",
+    "alt": "Production media / Audio",
+    "frame": 18,
+    "version": "0.13.0",
+    "sourceProject": "output/m6-media.riglab",
+    "sha256": "0ed1b2e1d30720ec315e2c7a0e58621250daa644313af177959960333d746e13"
+  },
+  "lipsync": {
+    "src": "assets/screens/lipsync.png",
+    "caption": "Production media / Lip Sync",
+    "alt": "Production media / Lip Sync",
+    "frame": 18,
+    "version": "0.13.0",
+    "sourceProject": "output/m6-media.riglab",
+    "sha256": "a892c89ca392448b5cfc645e00e10d5031a0c6ffb833104d715f7415dff7a2e0"
+  },
+  "assets": {
+    "src": "assets/screens/assets.png",
+    "caption": "Production media / Assets",
+    "alt": "Production media / Assets",
+    "frame": 18,
+    "version": "0.13.0",
+    "sourceProject": "output/m6-media.riglab",
+    "sha256": "f682db0c80327f620749fcd5fc552adb9453a840b1b447f71dc2dba52b9dee37"
+  },
+  "queue": {
+    "src": "assets/screens/queue.png",
+    "caption": "Production media / Queue",
+    "alt": "Production media / Queue",
+    "frame": 18,
+    "version": "0.13.0",
+    "sourceProject": "output/m6-media.riglab",
+    "sha256": "bb41a93181bf2b06ba3f30de57acf744d341dda8d4640dc049198fa6dcd6003b"
+  },
+  "camera": {
+    "src": "assets/screens/camera.png",
+    "caption": "Scene / Camera and multiplane controls",
+    "alt": "Scene / Camera and multiplane controls",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m8a-camera.riglab",
+    "sha256": "c128d7bf10517fd23a9f59a69da2261d9966c845433cbba612e710275d2f4e76"
+  },
+  "camera-world": {
+    "src": "assets/screens/camera-world.png",
+    "caption": "World editing view retains the authored export camera",
+    "alt": "World editing view retains the authored export camera",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/m8a-camera.riglab",
+    "sha256": "82941969b07ac15da2a07d0d6ccdfd3d7f83d86d9a6398210aa30e7740d54875"
+  },
+  "tracking-import": {
+    "src": "assets/screens/tracking-import.png",
+    "caption": "Video reference import and translation analysis controls",
+    "alt": "Video reference import and translation analysis controls",
+    "frame": 46,
+    "version": "0.13.0",
+    "sourceProject": "output/m8b-tracking.riglab",
+    "sha256": "13df79e83aeabfa8617c77405856ad6d778e0b914c5ffb27c68d4791404e57b4"
+  },
+  "tracking-review": {
+    "src": "assets/screens/tracking-review.png",
+    "caption": "Explicit tracking review, correction and bake controls",
+    "alt": "Explicit tracking review, correction and bake controls",
+    "frame": 46,
+    "version": "0.13.0",
+    "sourceProject": "output/m8b-tracking.riglab",
+    "sha256": "c93c29940d2cdd7df4cd0ffc7a1e44c8b6afdc92087f0b397c687a0e5e8588b1"
+  },
+  "output": {
+    "src": "assets/screens/output.png",
+    "caption": "Deliver / Output profile, format and sequence controls",
+    "alt": "Deliver / Output profile, format and sequence controls",
+    "frame": 46,
+    "version": "0.13.0",
+    "sourceProject": "output/m8c-color.riglab",
+    "sha256": "0cbb057e770bf013cd111824d2ef789420ee8fda9c48d0e4ad33d0f96501d649"
+  },
+  "components": {
+    "src": "assets/screens/components.png",
+    "caption": "The live Graphite component and original icon library",
+    "alt": "The live Graphite component and original icon library",
+    "frame": 40,
+    "version": "0.13.0",
+    "sourceProject": "output/ux2-transforms/ux2-studio.riglab",
+    "sha256": "8296cb3cccae8db51683f8179e90d7ff193e159dc5c1679c03d1c28847e9d36a"
+  },
+  "character-shapes": {
+    "src": "assets/screens/character-shapes.png",
+    "caption": "Nova practice project / shapes stage",
+    "alt": "Nova practice project / shapes stage",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-shapes.riglab",
+    "sha256": "4f54b2cbbd69a926ecfc8bdef56448a15b745965a2b311971f7ea270261ed666"
+  },
+  "character-art": {
+    "src": "assets/screens/character-art.png",
+    "caption": "Nova practice project / art stage",
+    "alt": "Nova practice project / art stage",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-art.riglab",
+    "sha256": "93b55ad47013fe3e92c2bf0e8981da5fc0137f4eb6e8049432f6dc47e568a5a0"
+  },
+  "character-bones": {
+    "src": "assets/screens/character-bones.png",
+    "caption": "Nova practice project / bones stage",
+    "alt": "Nova practice project / bones stage",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-bones.riglab",
+    "sha256": "e59449c1610448307c66d4c4c2c152b0ef01f73a4ffbfcfd42960ff01d1ee1bf"
+  },
+  "character-bound": {
+    "src": "assets/screens/character-bound.png",
+    "caption": "Nova practice project / bound stage",
+    "alt": "Nova practice project / bound stage",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-bound.riglab",
+    "sha256": "39009746492971e5fee16675728c3d5e9ac653ac427d6895c48b372dce9e6991"
+  },
+  "walk-contact": {
+    "src": "assets/screens/walk-contact.png",
+    "caption": "Nova in-place walk study / frame 0",
+    "alt": "Nova in-place walk study / frame 0",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "8b78c09b34096778c65e97d10118cfeec3151b6ed61ad5aba94f6ade752f68b8"
+  },
+  "walk-passing": {
+    "src": "assets/screens/walk-passing.png",
+    "caption": "Nova in-place walk study / frame 6",
+    "alt": "Nova in-place walk study / frame 6",
+    "frame": 6,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "56abb71d7fa71181b2e1cc3f357ecaa50b7e8f141c570f231e02046a737591d2"
+  },
+  "walk-opposite": {
+    "src": "assets/screens/walk-opposite.png",
+    "caption": "Nova in-place walk study / frame 12",
+    "alt": "Nova in-place walk study / frame 12",
+    "frame": 12,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "4c828cc9cc02a9552c6d8d1dd0d1dd1b033851e401e665e110c3cca683fcea52"
+  },
+  "walk-timeline": {
+    "src": "assets/screens/walk-timeline.png",
+    "caption": "Nova in-place walk study / frame 18",
+    "alt": "Nova in-place walk study / frame 18",
+    "frame": 18,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/walk-cycle.riglab",
+    "sha256": "aed3e4231f907ad8689fe206721dcf3b7e2ee6a4b777cf2c518e64bb9d4de4b3"
+  },
+  "turn-front": {
+    "src": "assets/screens/turn-front.png",
+    "caption": "Head views switch / front drawing",
+    "alt": "Head views switch / front drawing",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-turn.riglab",
+    "sha256": "143f9b973fcfeeee8d22d6f56a4b10b484f8a18a23bd372d85c3c78981308548"
+  },
+  "turn-quarter": {
+    "src": "assets/screens/turn-quarter.png",
+    "caption": "Head views switch / quarter drawing",
+    "alt": "Head views switch / quarter drawing",
+    "frame": 8,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-turn.riglab",
+    "sha256": "b41f876f63306f421f42c4a29dba37bb1370acc27ec7a0d54bc775b2418f6e49"
+  },
+  "turn-side": {
+    "src": "assets/screens/turn-side.png",
+    "caption": "Head views switch / side drawing",
+    "alt": "Head views switch / side drawing",
+    "frame": 16,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/character-turn.riglab",
+    "sha256": "0314e4e4438df23b354c9eef3d11760b8a3f1556499cf4df188b819d79401cbf"
+  },
+  "texture-import": {
+    "src": "assets/screens/texture-import.png",
+    "caption": "Practice grain PNG before masking",
+    "alt": "Practice grain PNG before masking",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/texture-import.riglab",
+    "sha256": "405d122465599a78c94fefc011babdb9b389fea0e97366ee8682bbe4c85a78cd"
+  },
+  "texture-mask": {
+    "src": "assets/screens/texture-mask.png",
+    "caption": "Jacket texture with Multiply and a direct-child alpha mask",
+    "alt": "Jacket texture with Multiply and a direct-child alpha mask",
+    "frame": 0,
+    "version": "0.13.0",
+    "sourceProject": "website/dist/assets/projects/texture-art.riglab",
+    "sha256": "2ef23338d6dcc9ddefba0ace528a8d4c792dc3914c0b4fc51f33ff0d2dec3a03"
+  }
+}

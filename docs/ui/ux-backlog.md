@@ -1,0 +1,26 @@
+# UX backlog after the workspace foundation
+
+> Navigation in 0.31.0: earlier workspace/page names in this guide map to tools and named windows in the Window menu. See the [persistent workspace guide](persistent-workspace.md). Earlier captures show the interface at their recorded milestone.
+
+The UX foundation is delivered. The user has now prioritized the [complete feature expansion program](../plan/feature-expansion.md), starting with pressure/variable-width drawing brushes. UX1 has implemented the design system, original icons, workspace hierarchy, docked tool content, layer filtering/disclosure, selection following, timeline mode organization, interface guide, and independent workspace preferences. UX2 delivers [single-layer selection and transforms](transforms.md). UX3 now delivers [guided rigging](rigging.md); detailed Moho feature/interaction parity remains ongoing. UX4 now delivers [timeline and curve usability](timeline.md). [UX5 delivers drawing and point usability](drawing.md). [UX6 delivers consistent property forms](properties.md). [UX7 delivers asset/audio context and source feedback](assets-audio.md). [UX8 delivers delivery history and output review](delivery.md). Keyboard/accessibility coverage and physical input acceptance remain tracked alongside the feature program.
+
+| Priority | Workflow | Next concrete improvement | Acceptance |
+| --- | --- | --- | --- |
+| Delivered UX2 | Selection and transforms | Single-layer/group handles, numeric fields, coordinate axes, pivots, snapping, scale tracks, and atomic history/keying | [Results and scope](../research/ux2-results.md); canvas transforms for multiple layers, alignment and animated shear remain future work; [layer-panel multi-selection](layers.md) is delivered |
+| Delivered UX3 | Rigging | Skeleton → Binding → temporary Test pose; scoped allowed bones, weight feedback, contextual guidance and keyed reset fix | [Results and scope](../research/ux3-results.md); physical input/accessibility acceptance remains open |
+| Delivered UX4 | Timeline and curves | Object/controller groups, box selection, channel actions, retiming/duplicate previews, time navigation, value graph and shared easing editor | [Results and scope](../research/ux4-results.md); physical input/accessibility acceptance remains open |
+| Delivered UX5 | Drawing | Tool-specific options, pending drafts, anchor/handle guides, safe point previews and held-cell/blank states | [Results and scope](../research/ux5-results.md); [D1](brushes.md) adds a macOS pressure adapter; physical tablet acceptance and tangent modes remain open; [D3](fill-topology.md) now adds topology editing |
+| Delivered UX6 | Feature forms | Shared rows, units, summaries, compact layout and secondary disclosures across camera, motion, controls, audio, tracking and output | [Results and scope](../research/ux6-results.md); full accessibility and physical input acceptance remain open |
+| Delivered UX7 | Assets and audio | Thumbnail collections, staged import reviews, source details and waveform/cue navigation | [Results and scope](../research/ux7-results.md); physical audio output acceptance remains open |
+| Delivered UX8 | Delivery | Persistent per-job history, snapshot/settings summaries, outcomes and saved-output review | [Results and scope](../research/ux8-results.md); physical playback/calibrated review remain open |
+| Delivered 0.19.1 | Layers repair | Drag/drop hierarchy editing, selection sets, pinned controls, current-frame visibility and bulk deletion | [Results](../research/layers-results.md); multi-layer canvas transforms remain future work |
+| P1 | Keyboard/accessibility | Full keyboard traversal, macOS IME/VoiceOver and physical input acceptance | Complete the reference workflows with target input/accessibility tools |
+| P3 | Workspace customization | Saved user presets and more flexible docking after workflow validation | Reset/reopen/customize layouts without losing documents or hiding essential actions |
+
+Priorities describe follow-up work, not completed features. Implement each change through the [design system](design-system.md), existing document commands, and [workflow acceptance scenarios](workflows.md). UI captions/catalog icons must never imply an unimplemented tool works.
+
+D4 adds [editable text](editable-text.md) in 0.23.0, including a Text icon, font availability/replacement feedback, multiline content and native draft controls. Synthetic IME checks cover candidate composition/commit; physical input-method operation and advanced bidirectional caret/accessibility behavior remain acceptance items.
+
+F1 adds the [exposure sheet](frame-by-frame.md) in 0.24.0, with rectangular range selection, bounded timing commands, magnetic cell-entry onions and independent view-only Shift & Trace. Keyboard actions follow sheet/text focus; pending drawing edits protect destinations. Physical input/accessibility acceptance remains tracked.
+
+R1 adds [raster mesh authoring](raster-deformation.md) in 0.25.0, using source/pose modes, per-tab mesh selection, bone-weight forms and canvas preview/release/cancel. Source topology protects existing vertex keys; folded/crossing previews remain uncommitted. Physical input and accessibility acceptance remain open.

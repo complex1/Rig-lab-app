@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "version": "0.13.0",
+  "htmlPages": 65,
+  "localLinksAndFragments": 5197,
+  "screenshots": 49,
+  "articles": 54,
+  "propertyRows": 388,
+  "tutorials": 7,
+  "steps": 60,
+  "walkFrames": 24,
+  "staticChecksPassed": true,
+  "applicationSourceIncludedInSite": false
+}

@@ -1,0 +1,906 @@
+{
+  "version": "0.33.0",
+  "pages": [
+    {
+      "id": "welcome",
+      "url": "manual/welcome.html",
+      "kind": "guide",
+      "title": "Meet Rig Lab"
+    },
+    {
+      "id": "install-launch",
+      "url": "manual/install-launch.html",
+      "kind": "guide",
+      "title": "Install and launch"
+    },
+    {
+      "id": "workspace",
+      "url": "manual/workspace.html",
+      "kind": "guide",
+      "title": "Stable layouts, resizing and docking"
+    },
+    {
+      "id": "project-files",
+      "url": "manual/project-files.html",
+      "kind": "guide",
+      "title": "Create, open and save projects"
+    },
+    {
+      "id": "project-settings",
+      "url": "manual/project-settings.html",
+      "kind": "guide",
+      "title": "Project size and shot timing"
+    },
+    {
+      "id": "setup-and-frame-zero",
+      "url": "manual/setup-and-frame-zero.html",
+      "kind": "guide",
+      "title": "Setup, Animate and frame zero"
+    },
+    {
+      "id": "canvas-navigation",
+      "url": "manual/canvas-navigation.html",
+      "kind": "guide",
+      "title": "Navigate the canvas"
+    },
+    {
+      "id": "vector-basics",
+      "url": "manual/vector-basics.html",
+      "kind": "guide",
+      "title": "Vector artwork from anchors and curves"
+    },
+    {
+      "id": "tool-select-shape",
+      "url": "manual/tool-select-shape.html",
+      "kind": "tool",
+      "title": "Select Shape"
+    },
+    {
+      "id": "tool-edit-points",
+      "url": "manual/tool-edit-points.html",
+      "kind": "tool",
+      "title": "Edit Points"
+    },
+    {
+      "id": "tool-insert-anchor",
+      "url": "manual/tool-insert-anchor.html",
+      "kind": "tool",
+      "title": "Insert Anchor"
+    },
+    {
+      "id": "tool-pen",
+      "url": "manual/tool-pen.html",
+      "kind": "tool",
+      "title": "Pen Path"
+    },
+    {
+      "id": "tool-freehand",
+      "url": "manual/tool-freehand.html",
+      "kind": "tool",
+      "title": "Freehand"
+    },
+    {
+      "id": "tool-ink",
+      "url": "manual/tool-ink.html",
+      "kind": "tool",
+      "title": "Pressure Ink"
+    },
+    {
+      "id": "tool-rectangle",
+      "url": "manual/tool-rectangle.html",
+      "kind": "tool",
+      "title": "Draw Shape / Rectangle"
+    },
+    {
+      "id": "tool-ellipse",
+      "url": "manual/tool-ellipse.html",
+      "kind": "tool",
+      "title": "Draw Shape / Ellipse"
+    },
+    {
+      "id": "tool-raster-paint",
+      "url": "manual/tool-raster-paint.html",
+      "kind": "tool",
+      "title": "Raster Paint"
+    },
+    {
+      "id": "tool-raster-erase",
+      "url": "manual/tool-raster-erase.html",
+      "kind": "tool",
+      "title": "Raster Eraser"
+    },
+    {
+      "id": "tool-vector-fill",
+      "url": "manual/tool-vector-fill.html",
+      "kind": "tool",
+      "title": "Vector Region Fill"
+    },
+    {
+      "id": "tool-raster-fill",
+      "url": "manual/tool-raster-fill.html",
+      "kind": "tool",
+      "title": "Raster Bucket"
+    },
+    {
+      "id": "tool-move-layer",
+      "url": "manual/tool-move-layer.html",
+      "kind": "tool",
+      "title": "Move Layer"
+    },
+    {
+      "id": "tool-rotate-layer",
+      "url": "manual/tool-rotate-layer.html",
+      "kind": "tool",
+      "title": "Rotate Layer"
+    },
+    {
+      "id": "tool-scale-layer",
+      "url": "manual/tool-scale-layer.html",
+      "kind": "tool",
+      "title": "Scale Layer"
+    },
+    {
+      "id": "tool-text",
+      "url": "manual/tool-text.html",
+      "kind": "tool",
+      "title": "Insert Text"
+    },
+    {
+      "id": "tool-pan-view",
+      "url": "manual/tool-pan-view.html",
+      "kind": "tool",
+      "title": "Pan Workspace"
+    },
+    {
+      "id": "tool-zoom-view",
+      "url": "manual/tool-zoom-view.html",
+      "kind": "tool",
+      "title": "Zoom Workspace"
+    },
+    {
+      "id": "tool-camera-pan",
+      "url": "manual/tool-camera-pan.html",
+      "kind": "tool",
+      "title": "Pan Camera"
+    },
+    {
+      "id": "tool-add-bone",
+      "url": "manual/tool-add-bone.html",
+      "kind": "tool",
+      "title": "Add Bone"
+    },
+    {
+      "id": "tool-pose-bones",
+      "url": "manual/tool-pose-bones.html",
+      "kind": "tool",
+      "title": "Pose Bones"
+    },
+    {
+      "id": "tool-test-bones",
+      "url": "manual/tool-test-bones.html",
+      "kind": "tool",
+      "title": "Test Bones"
+    },
+    {
+      "id": "tool-weights",
+      "url": "manual/tool-weights.html",
+      "kind": "tool",
+      "title": "Point Weights"
+    },
+    {
+      "id": "tool-corrective",
+      "url": "manual/tool-corrective.html",
+      "kind": "tool",
+      "title": "Corrective Sculpt"
+    },
+    {
+      "id": "first-animation",
+      "url": "manual/first-animation.html",
+      "kind": "guide",
+      "title": "Animate your first moving shape"
+    },
+    {
+      "id": "fill-stroke-styles",
+      "url": "manual/fill-stroke-styles.html",
+      "kind": "guide",
+      "title": "Fill, stroke and reusable styles"
+    },
+    {
+      "id": "topology",
+      "url": "manual/topology.html",
+      "kind": "guide",
+      "title": "Split, close, join, weld and repair curves"
+    },
+    {
+      "id": "layer-types",
+      "url": "manual/layer-types.html",
+      "kind": "guide",
+      "title": "Understand layer types"
+    },
+    {
+      "id": "layer-management",
+      "url": "manual/layer-management.html",
+      "kind": "guide",
+      "title": "Organize, parent and reorder layers"
+    },
+    {
+      "id": "layer-transforms",
+      "url": "manual/layer-transforms.html",
+      "kind": "guide",
+      "title": "Transform layers and place pivots"
+    },
+    {
+      "id": "masking-blending",
+      "url": "manual/masking-blending.html",
+      "kind": "guide",
+      "title": "Mask artwork and blend groups"
+    },
+    {
+      "id": "skeletal-basics",
+      "url": "manual/skeletal-basics.html",
+      "kind": "guide",
+      "title": "Bones from the beginning"
+    },
+    {
+      "id": "bone-hierarchy",
+      "url": "manual/bone-hierarchy.html",
+      "kind": "guide",
+      "title": "Parent bones and connect joints"
+    },
+    {
+      "id": "binding",
+      "url": "manual/binding.html",
+      "kind": "guide",
+      "title": "Attach artwork: rigid or weighted"
+    },
+    {
+      "id": "point-binding",
+      "url": "manual/point-binding.html",
+      "kind": "guide",
+      "title": "Correct point and handle influences"
+    },
+    {
+      "id": "constraints-fk-ik",
+      "url": "manual/constraints-fk-ik.html",
+      "kind": "guide",
+      "title": "Angle limits, FK and IK"
+    },
+    {
+      "id": "tool-options",
+      "url": "manual/tool-options.html",
+      "kind": "reference",
+      "title": "Read tool options and disabled reasons"
+    },
+    {
+      "id": "timeline",
+      "url": "manual/timeline.html",
+      "kind": "reference",
+      "title": "Timeline modes and playback"
+    },
+    {
+      "id": "key-selection-retiming",
+      "url": "manual/key-selection-retiming.html",
+      "kind": "reference",
+      "title": "Select, move and duplicate keys"
+    },
+    {
+      "id": "curves",
+      "url": "manual/curves.html",
+      "kind": "reference",
+      "title": "Motion Graph: edit values and time"
+    },
+    {
+      "id": "interpolation",
+      "url": "manual/interpolation.html",
+      "kind": "reference",
+      "title": "Interpolation, easing and full turns"
+    },
+    {
+      "id": "actions",
+      "url": "manual/actions.html",
+      "kind": "reference",
+      "title": "Capture reusable actions"
+    },
+    {
+      "id": "action-editor",
+      "url": "manual/action-editor.html",
+      "kind": "guide",
+      "title": "Author an action in local time"
+    },
+    {
+      "id": "action-clips",
+      "url": "manual/action-clips.html",
+      "kind": "reference",
+      "title": "Arrange and mix action clips"
+    },
+    {
+      "id": "character-library",
+      "url": "manual/character-library.html",
+      "kind": "reference",
+      "title": "Reusable complete characters"
+    },
+    {
+      "id": "alternate-skeletons",
+      "url": "manual/alternate-skeletons.html",
+      "kind": "reference",
+      "title": "Independent alternate bone sets"
+    },
+    {
+      "id": "retargeting",
+      "url": "manual/retargeting.html",
+      "kind": "guide",
+      "title": "Review bone-motion retargeting"
+    },
+    {
+      "id": "smart-bone-correctives",
+      "url": "manual/smart-bone-correctives.html",
+      "kind": "reference",
+      "title": "Angle-driven corrective shapes"
+    },
+    {
+      "id": "vector-mesh-pins",
+      "url": "manual/vector-mesh-pins.html",
+      "kind": "reference",
+      "title": "Vector cages and radial pins"
+    },
+    {
+      "id": "switches",
+      "url": "manual/switches.html",
+      "kind": "reference",
+      "title": "Switch drawings and visibility holds"
+    },
+    {
+      "id": "raster-brush",
+      "url": "manual/raster-brush.html",
+      "kind": "reference",
+      "title": "Paint and erase editable pixels"
+    },
+    {
+      "id": "raster-textures",
+      "url": "manual/raster-textures.html",
+      "kind": "reference",
+      "title": "Texture, presets and stroke blending"
+    },
+    {
+      "id": "raster-bucket",
+      "url": "manual/raster-bucket.html",
+      "kind": "reference",
+      "title": "Contiguous raster bucket fill"
+    },
+    {
+      "id": "editable-text",
+      "url": "manual/editable-text.html",
+      "kind": "reference",
+      "title": "Create and reshape editable text"
+    },
+    {
+      "id": "text-portability",
+      "url": "manual/text-portability.html",
+      "kind": "reference",
+      "title": "Fonts, missing faces and outlines"
+    },
+    {
+      "id": "exposure-sheet",
+      "url": "manual/exposure-sheet.html",
+      "kind": "reference",
+      "title": "Drawing cells, holds and blanks"
+    },
+    {
+      "id": "exposure-retiming",
+      "url": "manual/exposure-retiming.html",
+      "kind": "reference",
+      "title": "Copy, repeat and ripple exposures"
+    },
+    {
+      "id": "onion-shift-trace",
+      "url": "manual/onion-shift-trace.html",
+      "kind": "reference",
+      "title": "Onion skins and Shift & Trace"
+    },
+    {
+      "id": "raster-mesh",
+      "url": "manual/raster-mesh.html",
+      "kind": "reference",
+      "title": "Source topology for image and paint meshes"
+    },
+    {
+      "id": "raster-mesh-pins",
+      "url": "manual/raster-mesh-pins.html",
+      "kind": "reference",
+      "title": "Pose raster vertices, weights and pins"
+    },
+    {
+      "id": "layer-effects",
+      "url": "manual/layer-effects.html",
+      "kind": "reference",
+      "title": "Ordered blur, shadow and color effects"
+    },
+    {
+      "id": "luminance-masks",
+      "url": "manual/luminance-masks.html",
+      "kind": "reference",
+      "title": "Alpha and linear-luminance masks"
+    },
+    {
+      "id": "audio-clips",
+      "url": "manual/audio-clips.html",
+      "kind": "reference",
+      "title": "Audio clips, source trim and waveform"
+    },
+    {
+      "id": "voice-recording",
+      "url": "manual/voice-recording.html",
+      "kind": "guide",
+      "title": "Record and review a voice take"
+    },
+    {
+      "id": "phonetic-lip-sync",
+      "url": "manual/phonetic-lip-sync.html",
+      "kind": "guide",
+      "title": "Phonetic lip sync and mouth-cue review"
+    },
+    {
+      "id": "asset-import-review",
+      "url": "manual/asset-import-review.html",
+      "kind": "reference",
+      "title": "Artwork import, library captures and original sources"
+    },
+    {
+      "id": "video-reference",
+      "url": "manual/video-reference.html",
+      "kind": "reference",
+      "title": "Import, trim and place a video reference"
+    },
+    {
+      "id": "point-tracking",
+      "url": "manual/point-tracking.html",
+      "kind": "reference",
+      "title": "Track a point in reference footage"
+    },
+    {
+      "id": "region-tracking",
+      "url": "manual/region-tracking.html",
+      "kind": "reference",
+      "title": "Track rotation, scale or a planar surface"
+    },
+    {
+      "id": "tracking-review-bake",
+      "url": "manual/tracking-review-bake.html",
+      "kind": "guide",
+      "title": "Review, correct and bake tracked attachments"
+    },
+    {
+      "id": "camera",
+      "url": "manual/camera.html",
+      "kind": "reference",
+      "title": "Camera pan, zoom, roll and distance"
+    },
+    {
+      "id": "multiplane",
+      "url": "manual/multiplane.html",
+      "kind": "reference",
+      "title": "Depth planes and parallax"
+    },
+    {
+      "id": "spatial-rotation",
+      "url": "manual/spatial-rotation.html",
+      "kind": "guide",
+      "title": "Rotate artwork in 3D space"
+    },
+    {
+      "id": "geometry-3d",
+      "url": "manual/geometry-3d.html",
+      "kind": "reference",
+      "title": "Cubes, solid materials and OBJ review"
+    },
+    {
+      "id": "spatial-focus",
+      "url": "manual/spatial-focus.html",
+      "kind": "reference",
+      "title": "Depth of field, focus picking and clipping"
+    },
+    {
+      "id": "output-color",
+      "url": "manual/output-color.html",
+      "kind": "reference",
+      "title": "Image formats, profiles and alpha"
+    },
+    {
+      "id": "delivery-history",
+      "url": "manual/delivery-history.html",
+      "kind": "reference",
+      "title": "Render queue snapshots and delivery history"
+    },
+    {
+      "id": "export-images-video",
+      "url": "manual/export-images-video.html",
+      "kind": "guide",
+      "title": "Export a frame, image sequence or MP4"
+    },
+    {
+      "id": "procedural-deformers",
+      "url": "manual/procedural-deformers.html",
+      "kind": "reference",
+      "title": "Curvers, perspective quads and live shape combinations"
+    },
+    {
+      "id": "procedural-motion",
+      "url": "manual/procedural-motion.html",
+      "kind": "reference",
+      "title": "Path following, angular springs and point-mass motion"
+    },
+    {
+      "id": "particles",
+      "url": "manual/particles.html",
+      "kind": "reference",
+      "title": "Seeded particles and editable actor baking"
+    },
+    {
+      "id": "line-boil",
+      "url": "manual/line-boil.html",
+      "kind": "reference",
+      "title": "Held line boil and point-key baking"
+    },
+    {
+      "id": "simple-face",
+      "url": "academy/projects/simple-face.html",
+      "kind": "tutorial",
+      "title": "Draw a simple face"
+    },
+    {
+      "id": "cartoon-character",
+      "url": "academy/projects/cartoon-character.html",
+      "kind": "tutorial",
+      "title": "Construct a complete cartoon character"
+    },
+    {
+      "id": "bouncing-ball",
+      "url": "academy/projects/bouncing-ball.html",
+      "kind": "tutorial",
+      "title": "Animate a bouncing ball"
+    },
+    {
+      "id": "blinking-eyes",
+      "url": "academy/projects/blinking-eyes.html",
+      "kind": "tutorial",
+      "title": "Make a character blink"
+    },
+    {
+      "id": "waving-hand",
+      "url": "academy/projects/waving-hand.html",
+      "kind": "tutorial",
+      "title": "Animate a friendly wave"
+    },
+    {
+      "id": "pendulum",
+      "url": "academy/projects/pendulum.html",
+      "kind": "tutorial",
+      "title": "Animate a pendulum swing"
+    },
+    {
+      "id": "arm-rig",
+      "url": "academy/projects/arm-rig.html",
+      "kind": "tutorial",
+      "title": "Build a two-bone arm"
+    },
+    {
+      "id": "leg-rig",
+      "url": "academy/projects/leg-rig.html",
+      "kind": "tutorial",
+      "title": "Build and test a leg rig"
+    },
+    {
+      "id": "full-body-skeleton",
+      "url": "academy/projects/full-body-skeleton.html",
+      "kind": "tutorial",
+      "title": "Rig Nova’s full body"
+    },
+    {
+      "id": "walk-cycle",
+      "url": "academy/projects/walk-cycle.html",
+      "kind": "tutorial",
+      "title": "Create an in-place walk cycle"
+    },
+    {
+      "id": "head-turn",
+      "url": "academy/projects/head-turn.html",
+      "kind": "tutorial",
+      "title": "Author a readable head turn"
+    },
+    {
+      "id": "facial-expressions",
+      "url": "academy/projects/facial-expressions.html",
+      "kind": "tutorial",
+      "title": "Create a library of facial expressions"
+    },
+    {
+      "id": "mouth-switches",
+      "url": "academy/projects/mouth-switches.html",
+      "kind": "tutorial",
+      "title": "Build a mouth-switch rig"
+    },
+    {
+      "id": "talking-character",
+      "url": "academy/projects/talking-character.html",
+      "kind": "tutorial",
+      "title": "Make a talking character"
+    },
+    {
+      "id": "reusable-rig",
+      "url": "academy/projects/reusable-rig.html",
+      "kind": "tutorial",
+      "title": "Package a reusable character rig"
+    },
+    {
+      "id": "facial-correctives",
+      "url": "academy/projects/facial-correctives.html",
+      "kind": "tutorial",
+      "title": "Sculpt a bone-driven facial corrective"
+    },
+    {
+      "id": "limb-mesh",
+      "url": "academy/projects/limb-mesh.html",
+      "kind": "tutorial",
+      "title": "Deform a flexible limb with a vector cage"
+    },
+    {
+      "id": "run-cycle",
+      "url": "academy/projects/run-cycle.html",
+      "kind": "tutorial",
+      "title": "Design an energetic run cycle"
+    },
+    {
+      "id": "acting",
+      "url": "academy/projects/acting.html",
+      "kind": "tutorial",
+      "title": "Animate a short acting beat"
+    },
+    {
+      "id": "conversation",
+      "url": "academy/projects/conversation.html",
+      "kind": "tutorial",
+      "title": "Stage a two-character conversation"
+    },
+    {
+      "id": "camera-scene",
+      "url": "academy/projects/camera-scene.html",
+      "kind": "tutorial",
+      "title": "Build a complete camera scene"
+    },
+    {
+      "id": "menus",
+      "url": "manual/menus.html",
+      "kind": "reference",
+      "title": "Every menu command"
+    },
+    {
+      "id": "shortcuts",
+      "url": "manual/shortcuts.html",
+      "kind": "reference",
+      "title": "Keyboard and mouse reference"
+    },
+    {
+      "id": "channels",
+      "url": "manual/channels.html",
+      "kind": "reference",
+      "title": "All animation channels"
+    },
+    {
+      "id": "formats",
+      "url": "manual/formats.html",
+      "kind": "reference",
+      "title": "Formats and compatibility"
+    },
+    {
+      "id": "glossary",
+      "url": "manual/glossary.html",
+      "kind": "reference",
+      "title": "Animation glossary"
+    },
+    {
+      "id": "troubleshooting",
+      "url": "manual/troubleshooting.html",
+      "kind": "reference",
+      "title": "Troubleshooting and common questions"
+    },
+    {
+      "id": "controller-workflows",
+      "url": "manual/controller-workflows.html",
+      "kind": "reference",
+      "title": "Build controller-based characters"
+    },
+    {
+      "id": "visual-references",
+      "url": "manual/visual-references.html",
+      "kind": "reference",
+      "title": "Read the supplied character references"
+    },
+    {
+      "id": "workspace-fundamentals",
+      "url": "academy/workspace-fundamentals.html",
+      "kind": "level",
+      "title": "Workspace Fundamentals"
+    },
+    {
+      "id": "vector-drawing",
+      "url": "academy/vector-drawing.html",
+      "kind": "level",
+      "title": "Vector Drawing"
+    },
+    {
+      "id": "character-construction",
+      "url": "academy/character-construction.html",
+      "kind": "level",
+      "title": "Character Construction"
+    },
+    {
+      "id": "basic-bone-rigging",
+      "url": "academy/basic-bone-rigging.html",
+      "kind": "level",
+      "title": "Basic Bone Rigging"
+    },
+    {
+      "id": "advanced-character-rigging",
+      "url": "academy/advanced-character-rigging.html",
+      "kind": "level",
+      "title": "Advanced Character Rigging"
+    },
+    {
+      "id": "animation-fundamentals",
+      "url": "academy/animation-fundamentals.html",
+      "kind": "level",
+      "title": "Animation Fundamentals"
+    },
+    {
+      "id": "character-acting",
+      "url": "academy/character-acting.html",
+      "kind": "level",
+      "title": "Character Acting"
+    },
+    {
+      "id": "complete-scene-production",
+      "url": "academy/complete-scene-production.html",
+      "kind": "level",
+      "title": "Complete Scene Production"
+    },
+    {
+      "id": "demo-points",
+      "url": "examples/demo-points.html",
+      "kind": "demo",
+      "title": "Vector anchors"
+    },
+    {
+      "id": "demo-curves",
+      "url": "examples/demo-curves.html",
+      "kind": "demo",
+      "title": "Bézier handles"
+    },
+    {
+      "id": "demo-transforms",
+      "url": "examples/demo-transforms.html",
+      "kind": "demo",
+      "title": "Shape transformations"
+    },
+    {
+      "id": "demo-bones",
+      "url": "examples/demo-bones.html",
+      "kind": "demo",
+      "title": "Bone construction"
+    },
+    {
+      "id": "demo-parenting",
+      "url": "examples/demo-parenting.html",
+      "kind": "demo",
+      "title": "Bone parenting"
+    },
+    {
+      "id": "demo-rotation",
+      "url": "examples/demo-rotation.html",
+      "kind": "demo",
+      "title": "Pose and rest angles"
+    },
+    {
+      "id": "demo-influence",
+      "url": "examples/demo-influence.html",
+      "kind": "demo",
+      "title": "Bone influence"
+    },
+    {
+      "id": "demo-fk",
+      "url": "examples/demo-fk.html",
+      "kind": "demo",
+      "title": "Forward kinematics"
+    },
+    {
+      "id": "demo-ik",
+      "url": "examples/demo-ik.html",
+      "kind": "demo",
+      "title": "Inverse kinematics"
+    },
+    {
+      "id": "demo-binding",
+      "url": "examples/demo-binding.html",
+      "kind": "demo",
+      "title": "Rigid and weighted binding"
+    },
+    {
+      "id": "demo-point-binding",
+      "url": "examples/demo-point-binding.html",
+      "kind": "demo",
+      "title": "Point weights"
+    },
+    {
+      "id": "demo-mesh",
+      "url": "examples/demo-mesh.html",
+      "kind": "demo",
+      "title": "Mesh deformation"
+    },
+    {
+      "id": "demo-smart-bone",
+      "url": "examples/demo-smart-bone.html",
+      "kind": "demo",
+      "title": "Angle-driven corrective"
+    },
+    {
+      "id": "demo-timeline",
+      "url": "examples/demo-timeline.html",
+      "kind": "demo",
+      "title": "Keyframes and playhead"
+    },
+    {
+      "id": "demo-interpolation",
+      "url": "examples/demo-interpolation.html",
+      "kind": "demo",
+      "title": "Animation interpolation"
+    },
+    {
+      "id": "demo-motion-curves",
+      "url": "examples/demo-motion-curves.html",
+      "kind": "demo",
+      "title": "Motion curves"
+    },
+    {
+      "id": "demo-masking",
+      "url": "examples/demo-masking.html",
+      "kind": "demo",
+      "title": "Layer masking"
+    },
+    {
+      "id": "demo-camera",
+      "url": "examples/demo-camera.html",
+      "kind": "demo",
+      "title": "Camera framing"
+    },
+    {
+      "id": "demo-parallax",
+      "url": "examples/demo-parallax.html",
+      "kind": "demo",
+      "title": "Parallax depth"
+    },
+    {
+      "id": "control-index",
+      "url": "manual/control-index.html",
+      "kind": "reference",
+      "title": "Control and option index"
+    },
+    {
+      "id": "studio-studies",
+      "url": "manual/studio-studies.html",
+      "kind": "reference",
+      "title": "Studio example files"
+    }
+  ],
+  "coverage": {
+    "tools": 24,
+    "toolsDocumented": 24,
+    "pages": 148,
+    "authoredOptionRows": 645,
+    "controlOccurrences": 780,
+    "matchedOptionOccurrences": 285,
+    "workflowContextOccurrences": 495,
+    "semanticLimitation": "Lexical control matching is a maintenance aid; workflow-context coverage is reported separately and must not be represented as a field-by-field proof."
+  },
+  "projectFiles": 63,
+  "currentScreenshots": 117,
+  "previews": 21
+}

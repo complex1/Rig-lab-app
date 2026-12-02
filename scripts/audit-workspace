@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Run the packaged editor's UI regression checks with an isolated recovery directory."""
+from pathlib import Path
+import argparse
+import json
+import subprocess
+import tempfile
+
+root = Path(__file__).resolve().parent.parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--project", type=Path, default=root / "output/sc1-depth-studio.riglab")
+parser.add_argument("--output-parent", type=Path, default=root / "output/audits")
+args = parser.parse_args()
+app = root / "output/Rig Lab Editor.app/Contents/MacOS/rig-lab-editor"
+if not app.is_file():
+    parser.error("Build the app with scripts/package-editor first")
+if not args.project.is_file():
+    parser.error("The practice project is missing")
+args.output_parent.mkdir(parents=True, exist_ok=True)
+run = Path(tempfile.mkdtemp(prefix="workspace-", dir=args.output_parent))
+areas = [
+    "tabs", "workspaces", "transforms", "rigging", "timeline", "drawing", "forms",
+    "assets", "delivery", "layers", "brush", "raster", "topology", "text", "fbf",
+    "raster-mesh", "characters", "effects", "media-expansion", "tracking-expansion",
+    "spatial", "workflow", "layout",
+]
+command = [str(app), "--project", str(args.project.resolve()), "--smoke-test", str(run / "native.png"),
+           "--recovery-dir", str(run / "Recovery"), "--window-size", "1320", "940"]
+command.extend("--audit-" + area for area in areas)
+with (run / "native.log").open("w") as log:
+    result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, timeout=420, check=False)
+if result.returncode:
+    print((run / "native.log").read_text()[-6000:])
+    raise SystemExit(result.returncode)
+counts = {}
+for file in run.glob("native.tabs.*.json"):
+    report = json.loads(file.read_text())
+    if "cases" in report:
+        cases = report["cases"]
+        if not cases or not all(case["passed"] for case in cases):
+            raise SystemExit(f"Failed checks: {file}")
+        counts[file.name.removeprefix("native.tabs.").removesuffix(".json")] = len(cases)
+print(json.dumps({"directory": str(run), "native_checks_passed": sum(counts.values()), "areas": counts}, indent=2))

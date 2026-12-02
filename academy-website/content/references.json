@@ -1,0 +1,23 @@
+[
+  {
+    "id": "character-breakdown",
+    "src": "assets/references/character-breakdown.png",
+    "caption": "User-provided reference: assembled character, separated parts, expressions and hand alternatives.",
+    "sha256": "5582c02f3e8bb6fb2ee1c275ab768ba9b12fd75376106297b400fb25d8a0589e",
+    "provenance": "User-provided learning reference; not a Rig Lab application screenshot or generated native sample."
+  },
+  {
+    "id": "walk-poses",
+    "src": "assets/references/walk-poses.png",
+    "caption": "User-provided reference: contact, down, passing and up walk poses.",
+    "sha256": "598ff87d194a7cbff3b1eac4ab545537a385ad0480d687ee1c31a3bed556d58e",
+    "provenance": "User-provided learning reference; not a Rig Lab application screenshot or generated native sample."
+  },
+  {
+    "id": "face-controls",
+    "src": "assets/references/face-controls.png",
+    "caption": "User-provided reference: facial controls around eyes, mouth, hair and head.",
+    "sha256": "4454bef908b059d0b2a215a91bc6ed9b98951550669384308fb75472eaf393cf",
+    "provenance": "User-provided learning reference; not a Rig Lab application screenshot or generated native sample."
+  }
+]
